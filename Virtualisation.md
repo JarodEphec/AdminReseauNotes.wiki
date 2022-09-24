@@ -1,5 +1,5 @@
 # Installation des deux machines virtuelles
-Photo
+![image](https://user-images.githubusercontent.com/93135833/192105915-faaa00d5-4c8b-4947-bf05-998681040dac.png)
 # Configurez le vswitch de votre hyperviseur afin d’avoir deux ports groups (VLANs)
 Pour cela, nous allons dans l'onglet "Mise en réseau" -> "Commutateurs virtuels" -> "Ajouter un commutateur standard". Là, on en a créé 2: "vlan_serveurs" contenant le serveur WEB et un "vlan_ordis" contenant l'ordinateur de l'utilisateur.
 ![image](https://user-images.githubusercontent.com/93135833/192103268-cd3c00ad-59f9-495a-99dc-f3863b9a1aa6.png)
