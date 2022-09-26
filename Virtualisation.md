@@ -28,5 +28,7 @@ Pour cela, il suffit d'aller dans les paramètres de la machine serveur web et d
 - ![image](https://user-images.githubusercontent.com/93135833/192370108-1df7a86e-7ec4-4929-873e-6a5ab76d0a5f.png)
 - ![image](https://user-images.githubusercontent.com/93135833/192370171-8377870a-6d0f-4c50-9d4f-e9223b658580.png)  
 # Assurez vous que vous pouvez afficher la page web du serveur depuis le client
+![image](https://user-images.githubusercontent.com/93135833/192371645-78dbdd39-cb25-4d4e-988c-edd4b94a044f.png)  
+ATTENTION: À la fin de tout, il faut tout redémarrer.
 
 
