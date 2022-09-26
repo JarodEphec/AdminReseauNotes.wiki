@@ -45,3 +45,6 @@ Pour finir, nous adressons des IPs fixes ainsi qu'une passerelle:
 ATTENTION: À la fin de tout, il faut tout redémarrer.
 
 
+_Jarod Boulanger-Flémal et Kevin Keurvels_
+
+
