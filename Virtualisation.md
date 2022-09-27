@@ -36,9 +36,10 @@ Nous atterrissons sur ce menu:
 Là, nous sélectionnons l'interface réseau:  
 ![image](https://user-images.githubusercontent.com/93135833/192372974-8b24c343-9065-4597-8c4c-ca68a6762102.png)  
 Pour finir, nous adressons des IPs fixes ainsi qu'une passerelle:  
-![image](https://user-images.githubusercontent.com/93135833/192373144-41674be8-f24b-440f-980b-96296dfbb754.png)  
+![image](https://user-images.githubusercontent.com/93135833/192373144-41674be8-f24b-440f-980b-96296dfbb754.png)   
 
-
+ATTENTION: Il ne faut pas oublier d'ouvrir le port 80 du serveur web (fermé de base à cause du firewall):  
+```firewall-cmd --zone=public --add-port=80/tcp --permanent```
 
 # S'assurer qu'on puisse afficher la page web du serveur depuis le client
 ![image](https://user-images.githubusercontent.com/93135833/192371645-78dbdd39-cb25-4d4e-988c-edd4b94a044f.png)  
