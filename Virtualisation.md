@@ -13,9 +13,15 @@ ATTENTION: Sur les captures, c'est en rouge car nous les avons déjà créé.
 # Créer une troisième machine virtuelle qui servira de routeur entre ces deux ports groups
 Même procédure que pour les deux d'en haut pour créer la machine virtuelle. Une fois que c'est fait, on va pouvoir tout configurer.  
 Tout d'abord, on met les commandes suivantes pour pouvoir activer le routage sur la machine:
--  net.ipv4.ip_forward = 1 dans le fichier se trouvant "/etc/sysctl.conf"
-- sysctl -p /etc/sysctl.conf
-- service network restart
+```
+net.ipv4.ip_forward = 1 dans le fichier se trouvant "/etc/sysctl.conf"
+```  
+```
+sysctl -p /etc/sysctl.conf
+```   
+```
+service network restart
+```   
 
 Une fois arrivé ici, le routage est actif, ce qui veut dire que la machine peut fonctionner "comme un routeur".
 
@@ -30,7 +36,9 @@ Pour cela, il suffit d'aller dans les paramètres de la machine serveur web et d
 
 # Adresser des adresses IP 
 Nous avons adressé des IP fixe pour les 2 machines ainsi que pour les 2 interfaces du routeur (nous avons rajouté une deuxième pour en mettre une dans chaque VLAN). Pour cela, il faut taper la commande suivante dans les terminales de chaque machine:  
-`sudo nmtui`  
+```
+sudo nmtui
+```  
 Nous atterrissons sur ce menu:  
 ![image](https://user-images.githubusercontent.com/93135833/192372856-3c3583fd-d966-4663-96d6-387ad3f5487d.png)  
 Là, nous sélectionnons l'interface réseau:  
@@ -39,7 +47,9 @@ Pour finir, nous adressons des IPs fixes ainsi qu'une passerelle:
 ![image](https://user-images.githubusercontent.com/93135833/192373144-41674be8-f24b-440f-980b-96296dfbb754.png)   
 
 ATTENTION: Il ne faut pas oublier d'ouvrir le port 80 du serveur web (fermé de base à cause du firewall):  
-```firewall-cmd --zone=public --add-port=80/tcp --permanent```
+```
+firewall-cmd --zone=public --add-port=80/tcp --permanent
+```
 
 # S'assurer qu'on puisse afficher la page web du serveur depuis le client
 ![image](https://user-images.githubusercontent.com/93135833/192371645-78dbdd39-cb25-4d4e-988c-edd4b94a044f.png)  
