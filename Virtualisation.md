@@ -64,4 +64,4 @@ _Jarod Boulanger-Flémal et Kevin Keurvels_
 # Labo 2
 
 
-
+_Jarod Boulanger-Flémal, Alexandre Doneux, Ikram A. et Kevin Keurvels_
