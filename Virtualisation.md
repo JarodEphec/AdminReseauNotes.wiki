@@ -79,5 +79,16 @@ ATTENTION: il ne faut pas oublier de cocher sur "connected" pour le hard drive.
 Et finalement on clique sur "Finish".
 
 ## Allumer la machine virtuelle
-On fait un clic droit sur la machine virtuelle, puis on va dans "Action" puis dans "Power".
+On fait un clic droit sur la machine virtuelle, puis on va dans "Action" puis dans "Power".  
+
+## Mettre les paramètres IP
+
+## Créer le cluster
+On fait un clique droit sur et on clique sur "créer un cluster".  
+
+On active vSphere DRS et vSphere HA.
+
+## Installer les 2 hôtes
+On fait un clic droit sur le cluster et puis on clique sur "Ajouter un hôte".
+
 _Jarod Boulanger-Flémal, Alexandre Doneux, Ikram A. et Kevin Keurvels_
