@@ -63,32 +63,41 @@ _Jarod Boulanger-Flémal et Kevin Keurvels_
 
 # Labo 2
 ## Créer une machine virtuelle
-Tout d'abord, il faut faire un clic droit sur l'onglet "Labo".  
+Tout d'abord, il faut faire un clic droit sur l'onglet "Labo" et cliquer sur "Nouvelle machine virtuelle".
+![image](https://user-images.githubusercontent.com/93135833/195136685-cad25a76-dcc7-42e0-aa8d-fa05597b1dc8.png)
+Mettre ensuite le folder sur "Students". 
+![image](https://user-images.githubusercontent.com/93135833/195139595-5bc22e60-404b-4153-b406-54eb71cba446.png)
+On va mettre le "disque dur" de la machine virtuelle dans le dossier "vsaDatastore".  
+![image](https://user-images.githubusercontent.com/93135833/195139790-85ff76c2-349c-4b8a-a507-e7013d9bc6bc.png)
 
-Ensuite cliquer sur "créer une machine virtuelle".  
+On fait "Next" puis on nous montre plusieurs paramètres. On va mettre chercher l'image dans "Other" puis on choisit "VmWare 7.0 or later".
+![image](https://user-images.githubusercontent.com/93135833/195139916-98192f61-df64-4cca-9102-f535dac6fe12.png)
 
-Mettre ensuite le folder sur "student".  
-
-On va mettre le "disque dur" de la machine virtuelle dans le dossier "vsaDataStore".  
-
-On fait "Next" puis on nous montre plusieurs paramètres. On va mettre chercher l'image dans "Other" puis on choisit "VmWare 7.0 or later".  
-
-On va lui mettre 4 coeurs, 4GB de mémoire, "Infrastructure" comme nouveau réseau et on va choisir l'ISO en allant dans "Datastore/Vsan/ISO/Vmare".  
+On va lui mettre 4 coeurs, 4GB de mémoire, "Infrastructure" comme nouveau réseau on laisse "Infrastructure" et on va choisir l'ISO en allant dans "Datastore/Vsan/ISO".  
 ATTENTION: il ne faut pas oublier de cocher sur "connected" pour le hard drive.
-
+![image](https://user-images.githubusercontent.com/93135833/195140035-2d731712-7822-48a4-bb2a-0d4c5cc39dfb.png)
+![image](https://user-images.githubusercontent.com/93135833/195140200-2d04e037-de2e-4596-aa62-aa59d6706f0c.png)
 Et finalement on clique sur "Finish".
 
-## Allumer la machine virtuelle
-On fait un clic droit sur la machine virtuelle, puis on va dans "Action" puis dans "Power".  
-
+Enfin, on peut lancer la machine virtuelle.  
+![image](https://user-images.githubusercontent.com/93135833/195140637-af62e3a5-26c2-460b-a037-023e8c394806.png)
+ 
 ## Mettre les paramètres IP
+Quand on a démarré sur ESX, on appuie sur F2 et on fait ceci:  
+![image](https://user-images.githubusercontent.com/93135833/195141019-4206ed96-5d38-422f-813f-cc7be8cfc1eb.png)
+![image](https://user-images.githubusercontent.com/93135833/195141088-2b8adf34-c586-4223-8b1b-a138571e7769.png)
+![image](https://user-images.githubusercontent.com/93135833/195141103-9f7352ce-6f91-4ccc-86e1-3b688dd93f99.png)
+
 
 ## Créer le cluster
 On fait un clique droit sur et on clique sur "créer un cluster".  
+![image](https://user-images.githubusercontent.com/93135833/195141213-49779b61-46a4-4320-a0b7-ed577776e2fe.png)  
 
 On active vSphere DRS et vSphere HA.
 
 ## Installer les 2 hôtes
 On fait un clic droit sur le cluster et puis on clique sur "Ajouter un hôte".
+![image](https://user-images.githubusercontent.com/93135833/195141275-ddb5c1b1-91e7-4533-b782-e5ff658ae24d.png)
+
 
 _Jarod Boulanger-Flémal, Alexandre Doneux, Ikram A. et Kevin Keurvels_
