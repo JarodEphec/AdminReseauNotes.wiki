@@ -74,9 +74,10 @@ On va mettre le "disque dur" de la machine virtuelle dans le dossier "vsaDataSto
 On fait "Next" puis on nous montre plusieurs paramètres. On va mettre chercher l'image dans "Other" puis on choisit "VmWare 7.0 or later".  
 
 On va lui mettre 4 coeurs, 4GB de mémoire, "Infrastructure" comme nouveau réseau et on va choisir l'ISO en allant dans "Datastore/Vsan/ISO/Vmare".  
+ATTENTION: il ne faut pas oublier de cocher sur "connected" pour le hard drive.
 
 Et finalement on clique sur "Finish".
 
 ## Allumer la machine virtuelle
-
+On fait un clic droit sur la machine virtuelle, puis on va dans "Action" puis dans "Power".
 _Jarod Boulanger-Flémal, Alexandre Doneux, Ikram A. et Kevin Keurvels_
