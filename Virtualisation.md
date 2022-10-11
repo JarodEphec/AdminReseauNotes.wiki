@@ -76,7 +76,6 @@ On fait "Next" puis on nous montre plusieurs paramètres. On va mettre chercher 
 On va lui mettre 4 coeurs, 4GB de mémoire, "Infrastructure" comme nouveau réseau on laisse "Infrastructure" et on va choisir l'ISO en allant dans "Datastore/Vsan/ISO".  
 ATTENTION: il ne faut pas oublier de cocher sur "connected" pour le hard drive.
 ![image](https://user-images.githubusercontent.com/93135833/195140035-2d731712-7822-48a4-bb2a-0d4c5cc39dfb.png)
-![image](https://user-images.githubusercontent.com/93135833/195140200-2d04e037-de2e-4596-aa62-aa59d6706f0c.png)
 Et finalement on clique sur "Finish".
 
 Enfin, on peut lancer la machine virtuelle.  
@@ -93,7 +92,9 @@ Quand on a démarré sur ESX, on appuie sur F2 et on fait ceci:
 On fait un clique droit sur et on clique sur "créer un cluster".  
 ![image](https://user-images.githubusercontent.com/93135833/195141213-49779b61-46a4-4320-a0b7-ed577776e2fe.png)  
 
-On active vSphere DRS et vSphere HA.
+On active vSphere DRS et vSphere HA.  
+ha: si détecte hôte tombe il va prendre les machines virtuelles et les allumer sur d'autres hôtes  
+DRS: va lancer les hôtes sur d'autres machines virtuelles pour faire du load balancing  
 
 ## Installer les 2 hôtes
 On fait un clic droit sur le cluster et puis on clique sur "Ajouter un hôte".
@@ -101,3 +102,4 @@ On fait un clic droit sur le cluster et puis on clique sur "Ajouter un hôte".
 
 
 _Jarod Boulanger-Flémal, Alexandre Doneux, Ikram A. et Kevin Keurvels_
+
