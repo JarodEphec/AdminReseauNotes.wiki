@@ -67,7 +67,7 @@ Tout d'abord, il faut faire un clic droit sur l'onglet "Labo" et cliquer sur "No
 ![image](https://user-images.githubusercontent.com/93135833/195136685-cad25a76-dcc7-42e0-aa8d-fa05597b1dc8.png)
 Mettre ensuite le folder sur "Students". 
 ![image](https://user-images.githubusercontent.com/93135833/195139595-5bc22e60-404b-4153-b406-54eb71cba446.png)
-On va mettre le "disque dur" de la machine virtuelle dans le dossier "vsaDatastore".  
+On va choisir le "disque dur" de la machine virtuelle en prenant le disque "vsaDatastore".  
 ![image](https://user-images.githubusercontent.com/93135833/195139790-85ff76c2-349c-4b8a-a507-e7013d9bc6bc.png)
 
 On fait "Next" puis on nous montre plusieurs paramètres. On va mettre chercher l'image dans "Other" puis on choisit "VmWare 7.0 or later".
