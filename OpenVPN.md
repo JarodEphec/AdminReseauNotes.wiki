@@ -1,4 +1,4 @@
-# Windows
+# Windows/macOS
 
 Nous avons télécharger le client depuis ce [lien](https://openvpn.net/community-downloads/).
 
