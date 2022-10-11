@@ -1,6 +1,7 @@
-# Installation des deux machines virtuelles
+# Labo 1
+## Installation des deux machines virtuelles
 ![image](https://user-images.githubusercontent.com/93135833/192105915-faaa00d5-4c8b-4947-bf05-998681040dac.png)
-# Configurer le vswitch de l'hyperviseur afin d’avoir deux ports groups (VLANs)
+## Configurer le vswitch de l'hyperviseur afin d’avoir deux ports groups (VLANs)
 Pour cela, nous allons dans l'onglet "Networking" -> "Add port group".  
 ![image](https://user-images.githubusercontent.com/93135833/192368579-b7af9a4f-bc33-488d-8834-0b8fe272f7be.png)  
 Là, on a créé 2 VLANS: 
@@ -10,7 +11,7 @@ Là, on a créé 2 VLANS:
 ![image](https://user-images.githubusercontent.com/93135833/192369398-7c7fa898-b773-438d-9bbf-391b497460b3.png)
 
 ATTENTION: Sur les captures, c'est en rouge car nous les avons déjà créé.
-# Créer une troisième machine virtuelle qui servira de routeur entre ces deux ports groups
+## Créer une troisième machine virtuelle qui servira de routeur entre ces deux ports groups
 Même procédure que pour les deux d'en haut pour créer la machine virtuelle. Une fois que c'est fait, on va pouvoir tout configurer.  
 Tout d'abord, on met les commandes suivantes pour pouvoir activer le routage sur la machine:
 ```
@@ -25,16 +26,16 @@ service network restart
 
 Une fois arrivé ici, le routage est actif, ce qui veut dire que la machine peut fonctionner "comme un routeur".
 
-# Déplacer la machine client dans un des port group
+## Déplacer la machine client dans un des port group
 Pour cela, il suffit d'aller dans les paramètres de la machine client et de spécifier dans quel VLAN se trouve la machine:  
 - ![image](https://user-images.githubusercontent.com/93135833/192370335-41341b0d-5829-417a-804e-884f55975e82.png)
 - ![image](https://user-images.githubusercontent.com/93135833/192370375-f518c16e-e325-4bb4-811d-57bab48ae318.png)
-# Déplacer la machine serveur web dans l’autre port group
+## Déplacer la machine serveur web dans l’autre port group
 Pour cela, il suffit d'aller dans les paramètres de la machine serveur web et de spécifier dans quel VLAN se trouve la machine:  
 - ![image](https://user-images.githubusercontent.com/93135833/192370108-1df7a86e-7ec4-4929-873e-6a5ab76d0a5f.png)
 - ![image](https://user-images.githubusercontent.com/93135833/192370171-8377870a-6d0f-4c50-9d4f-e9223b658580.png)  
 
-# Adresser des adresses IP 
+## Adresser des adresses IP 
 Nous avons adressé des IP fixe pour les 2 machines ainsi que pour les 2 interfaces du routeur (nous avons rajouté une deuxième pour en mettre une dans chaque VLAN). Pour cela, il faut taper la commande suivante dans les terminales de chaque machine:  
 ```
 sudo nmtui
@@ -51,7 +52,7 @@ ATTENTION: Il ne faut pas oublier d'ouvrir le port 80 du serveur web (fermé de 
 firewall-cmd --zone=public --add-port=80/tcp --permanent
 ```
 
-# S'assurer qu'on puisse afficher la page web du serveur depuis le client
+## S'assurer qu'on puisse afficher la page web du serveur depuis le client
 ![image](https://user-images.githubusercontent.com/93135833/192371645-78dbdd39-cb25-4d4e-988c-edd4b94a044f.png)  
 ATTENTION: À la fin de tout, il faut tout redémarrer.
 
@@ -59,5 +60,8 @@ ATTENTION: À la fin de tout, il faut tout redémarrer.
 ***
 
 _Jarod Boulanger-Flémal et Kevin Keurvels_
+
+# Labo 2
+
 
 
