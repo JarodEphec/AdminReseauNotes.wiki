@@ -13,3 +13,5 @@ Une fois installé nous avons utilisé cette commande pour nous connecter au ser
 openvpn --config /chemin/vers/le/fichier.ovpn --auth-user-pass
 ```
 L’argument `config` nous permet d'utiliser le fichier `.ovpn` et `auth-user-pass` de préciser un nom d'utilisateur et un mot de passe pour la connexion.
+
+_Jarod Boulanger-Flémal et Kevin Keurvels_
