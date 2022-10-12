@@ -65,16 +65,16 @@ _Jarod Boulanger-Flémal et Kevin Keurvels_
 ## Créer une machine virtuelle
 Tout d'abord, il faut faire un clic droit sur l'onglet "Labo" et cliquer sur "Nouvelle machine virtuelle".
 ![image](https://user-images.githubusercontent.com/93135833/195136685-cad25a76-dcc7-42e0-aa8d-fa05597b1dc8.png)
-Mettre ensuite le folder sur "Students". 
+Il faut dire dans quel dossier on va mettre la machine virtuelle. Nous l'avons mis dans le dossier "Students". 
 ![image](https://user-images.githubusercontent.com/93135833/195139595-5bc22e60-404b-4153-b406-54eb71cba446.png)
-On va choisir le "disque dur" de la machine virtuelle en prenant le disque "vsaDatastore".  
+Ensuite, il faut choisir le "disque dur" de la machine virtuelle en prenant le disque "vsaDatastore".  
 ![image](https://user-images.githubusercontent.com/93135833/195139790-85ff76c2-349c-4b8a-a507-e7013d9bc6bc.png)
 
-On fait "Next" puis on nous montre plusieurs paramètres. On va mettre chercher l'image dans "Other" puis on choisit "VmWare 7.0 or later".
+On fait "Next" et puis il nous demande où se trouve l'image ISO. On va choisir l'ISO en allant dans "Datastore/Vsan/ISO
 ![image](https://user-images.githubusercontent.com/93135833/195139916-98192f61-df64-4cca-9102-f535dac6fe12.png)
 
-On va lui mettre 4 coeurs, 4GB de mémoire, "Infrastructure" comme nouveau réseau on laisse "Infrastructure" et on va choisir l'ISO en allant dans "Datastore/Vsan/ISO".  
-ATTENTION: il ne faut pas oublier de cocher sur "connected" pour le hard drive.
+Après cela, on nous montre plusieurs paramètres. On va lui mettre 4 coeurs, 4GB de mémoire, "Infrastructure" comme nouveau réseau on laisse "Infrastructure" et on dit qu'on veut une image "VMWare 7.0 or later".  
+ATTENTION: il ne faut pas oublier de cocher sur "connected" pour le CD/DVD.
 ![image](https://user-images.githubusercontent.com/93135833/195140035-2d731712-7822-48a4-bb2a-0d4c5cc39dfb.png)
 Et finalement on clique sur "Finish".
 
@@ -93,13 +93,14 @@ On fait un clique droit sur et on clique sur "créer un cluster".
 ![image](https://user-images.githubusercontent.com/93135833/195141213-49779b61-46a4-4320-a0b7-ed577776e2fe.png)  
 
 On active vSphere DRS et vSphere HA.  
-ha: si détecte hôte tombe il va prendre les machines virtuelles et les allumer sur d'autres hôtes  
-DRS: va lancer les hôtes sur d'autres machines virtuelles pour faire du load balancing  
+vSphere HA: si il détecte qu'un hôte est tombé, il va prendre les machines virtuelles qui étaient dessus et il va les allumer sur d'autres hôtes.  
+vSphere DRS: C'est le même but que vSphere HA sauf qu'il va lancer les hôtes sur d'autres machines virtuelles pour faire du load balancing.  
 
 ## Installer les 2 hôtes
 On fait un clic droit sur le cluster et puis on clique sur "Ajouter un hôte".
-![image](https://user-images.githubusercontent.com/93135833/195141275-ddb5c1b1-91e7-4533-b782-e5ff658ae24d.png)
+![image](https://user-images.githubusercontent.com/93135833/195141275-ddb5c1b1-91e7-4533-b782-e5ff658ae24d.png)  
+Pour finir, il faut juste mettre les adresses IP des machines virtuelles qu'on a mit plus haut.
 
 
-_Jarod Boulanger-Flémal, Alexandre Doneux, Ikram A. et Kevin Keurvels_
+_Jarod Boulanger-Flémal et Kevin Keurvels_
 
