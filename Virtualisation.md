@@ -82,7 +82,11 @@ Enfin, on peut lancer la machine virtuelle.
 ![image](https://user-images.githubusercontent.com/93135833/195140637-af62e3a5-26c2-460b-a037-023e8c394806.png)
  
 ## Mettre les paramètres IP
-Quand on a démarré sur ESX, on appuie sur F2 et on fait ceci:  
+Quand on a démarré sur ESX, on appuie sur F2 et on fait ceci: 
+
+Sélectionner dans le menu, Configure Managment Network > IPv4 Configuration > Set static IPv4 address and network configuration.
+
+Entrée donc l'IPv4, le masque de sous réseaux, et la passerelle par défaut dans les champs prévu a ces effets.
 ![image](https://user-images.githubusercontent.com/93135833/195141019-4206ed96-5d38-422f-813f-cc7be8cfc1eb.png)
 ![image](https://user-images.githubusercontent.com/93135833/195141088-2b8adf34-c586-4223-8b1b-a138571e7769.png)
 ![image](https://user-images.githubusercontent.com/93135833/195141103-9f7352ce-6f91-4ccc-86e1-3b688dd93f99.png)
