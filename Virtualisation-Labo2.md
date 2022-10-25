@@ -92,5 +92,15 @@ fonctions dépendent de vMotion, de quoi s'agit-il ?
 
 Les deux déplacent des VM d'un hôte vers un autre mais HA le fait pour remettre en fonctionnement une VM plus opérationnelle et DRS le fait pour améliorer le fonctionnement global de toutes les VM en faisant du load balancing.
 
+
+# Bibliographie
+
+| N°  | Auteur | Date de rédaction | Date de consultation | Titre | Lien | 
+|---|---|---|---|---|---|
+| 1 |Nick Martin| Décembre 2017| 25 Octobre 2022 | vSphere HA (VMware High Availability) | https://www.techtarget.com/searchvmware/definition/VMware-HA |
+| 2 |VMware| Octobre 2016 | 25 Octobre 2022 | Understanding vSphere DRS performance | https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/techpaper/vsphere6-drs-perf.pdf |
+| 3 |VMware | - | 25 Octobre 2022 | Distributed Resource Scheduler, Distributed Power Management | https://www.vmware.com/be/products/vsphere/drs-dpm.html |
+
 _A. Ikram, B. Jarod, D. Alexandre et K. Kevin_
+
 
