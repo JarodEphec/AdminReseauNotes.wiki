@@ -1,6 +1,22 @@
 # Labo 2
-## 1. Créer une machine virtuelle
-Tout d'abord, il faut faire un clic droit sur l'onglet "Infra-Stu" et cliquer sur "Nouvelle machine virtuelle".
+
+## 1. Accès à vcenter
+
+On va pour la suite des labos créer nos ESXi et machines virtuelles sur un serveur se trouvant à l'EPHEC. On doit dans un premier temps démarrer une connexion OpenVPN. Vous pouvez trouver la manière dont la mettre en place [ici](https://moodle.ephec.be/pluginfile.php/440755/mod_resource/content/0/Configuration%20accès%20labo.pdf). Après avoir activé cette connexion vous pouvez accéder à vcenter en allant sur l'url [https://vcenter.ephec-ti.lab](https://vcenter.ephec-ti.lab). Vous devez ensuite lancer le client HTML5 et vous connecter avec le login adéquat. 
+
+---
+### ⚠️ Problèmes de résolution DNS avec Mac
+
+Si vous utilisez un Mac il est possible que vous ayez des problèmes de résolution DNS pour accéder à vcenter. Pour résoudre cela vous devez aller modifier les fichier `/etc/hosts` et ajouter une entrée DNS statique.
+
+<img width="368" alt="Capture d’écran 2022-10-25 à 11 41 57" src="https://user-images.githubusercontent.com/94830560/197740481-38fc4afa-d2ef-4565-a97e-c515e3f6d29f.png">
+
+Vous pouvez ensuite accéder au site vcenter depuis l'url sans devoir utiliser l'adresse IP.
+
+---
+
+## 2. Créer une machine virtuelle
+Tout d'abord, il faut faire un clic droit sur l'onglet "Infra-Stu" dans "Labo Stu" et cliquer sur "Nouvelle machine virtuelle".
 
 ![image](https://user-images.githubusercontent.com/93135833/195136685-cad25a76-dcc7-42e0-aa8d-fa05597b1dc8.png)
 
@@ -27,11 +43,11 @@ Enfin, on peut lancer la machine virtuelle.
  
 ![image](https://user-images.githubusercontent.com/93135833/195140637-af62e3a5-26c2-460b-a037-023e8c394806.png)
 
-## 2. Créer une deuxième machine virtuelle
+## 3. Créer une deuxième machine virtuelle
 
 La procédure est la même que précédemment 
 
-## 3. Mettre les paramètres IP
+## 4. Mettre les paramètres IP
 Quand on a démarré sur ESX, on appuie sur F2 et on fait ceci: 
 
 On a sélectionné dans le menu: Configure Managment Network > IPv4 Configuration > Set static IPv4 address and network configuration.
@@ -44,7 +60,7 @@ Ensuite, on a entré l'IPv4, le masque de sous-réseaux, et la passerelle par d�
 
 
 
-## 4. Créer le cluster
+## 5. Créer le cluster
 On fait un clique droit sur "DC-Stu" et on clique sur "créer un cluster". 
  
 ![image](https://user-images.githubusercontent.com/93135833/195141213-49779b61-46a4-4320-a0b7-ed577776e2fe.png)  
