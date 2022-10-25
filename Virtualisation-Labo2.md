@@ -74,19 +74,23 @@ On fait un clic droit sur le cluster et puis on clique sur "Ajouter un hôte".
 ![image](https://user-images.githubusercontent.com/93135833/195141275-ddb5c1b1-91e7-4533-b782-e5ff658ae24d.png)  
 Pour finir, il faut juste mettre les adresses IP des machines virtuelles qu'on a mis plus haut.
 
-1. Quelle est la différence entre le clone de machines et les templates dans vCenter?
+# Quelques questions supplémentaires
+
+## 1. Quelle est la différence entre le clone de machines et les templates dans vCenter?
 Pourquoi les templates n'ont pas été utilisés dans ce cas ?
+
 
 Le clone est une copie conforme au moment du processus de clonage, tandis que le template est un modèle, une image de référence avec des configurations prédéfinies qu'il faut ensuite adapter aux besoins de chacun.
 L'utilisation du clone est plus utilisée pour les usages personnels tandis que le template est plus professionnel du fait de son évolution possible.
 
-2. Qu'est-ce que les fonctionnalités DRS et HA que vous avez activé. Ces deux
+## 2. Qu'est-ce que les fonctionnalités DRS et HA que vous avez activé. Ces deux
 fonctions dépendent de vMotion, de quoi s'agit-il ?  
 
-vSphere HA: S'il détecte qu'un hôte est tombé, il va prendre les machines virtuelles qui étaient dessus et il va les allumer sur d'autres hôtes.  
-vSphere DRS: C'est le même but que vSphere HA sauf qu'il va lancer les hôtes sur d'autres machines virtuelles pour faire du load balancing.  
+- vSphere HA ou "High Availability" : Permets de mettre différents hôtes physiques dans un même pool appelé Cluster. Si des VM sont interrompues dû à un problème, vSphere HA va les redémarrer sur un autre hôte physique du même cluster.
 
+- vSphere DRS ou "Distributed Resource Scheduler" : Gère le partage de ressources à travers un cluster. Il fait du load balancing d'hôtes en déplaçant les VM vers de nouveaux hôtes. Son but est d'avoir un équilibre entre l'utilisation des hôtes pour améliorer le fonctionnement de toutes les VM.
 
+Les deux déplacent des VM d'un hôte vers un autre mais HA le fait pour remettre en fonctionnement une VM plus opérationnelle et DRS le fait pour améliorer le fonctionnement global de toutes les VM en faisant du load balancing.
 
 _A. Ikram, B. Jarod, D. Alexandre et K. Kevin_
 
