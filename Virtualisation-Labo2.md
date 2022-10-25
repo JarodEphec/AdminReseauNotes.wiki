@@ -74,6 +74,14 @@ On fait un clic droit sur le cluster et puis on clique sur "Ajouter un hôte".
 ![image](https://user-images.githubusercontent.com/93135833/195141275-ddb5c1b1-91e7-4533-b782-e5ff658ae24d.png)  
 Pour finir, il faut juste mettre les adresses IP des machines virtuelles qu'on a mit plus haut.
 
+1. Quelle est la différence entre le clone de machines et les templates dans vcenter?
+Pourquoi les templates n'ont pas été utilisé dans ce cas?
+
+Le clone est une copie conforme au moment du processus du clonage, tandis que le template est un modèle, une image de référence avec des configurations prédéfinies qu'il faut ensuite adaptés aux besoins de chacun.
+L'utilisation du clone est plus utilisé pour les usages personnels tandis que le template est plus professionnel du fait de son évolution possible.
+
+2. Qu'est ce que les fonctionnalités DRS et HA que vous avez activé. Ces deux
+fonctions dépendent de vMotion, de quoi s'agit il?
 
 
 _A. Ikram, B. Jarod, D. Alexandre et K. Kevin_
