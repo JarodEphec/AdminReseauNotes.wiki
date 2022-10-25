@@ -83,6 +83,8 @@ Pourquoi les templates n'ont pas été utilisés dans ce cas ?
 Le clone est une copie conforme au moment du processus de clonage, tandis que le template est un modèle, une image de référence avec des configurations prédéfinies qu'il faut ensuite adapter aux besoins de chacun.
 L'utilisation du clone est plus utilisée pour les usages personnels tandis que le template est plus professionnel du fait de son évolution possible.
 
+[https://vmarena.com/difference-clone-template-vmware/](https://vmarena.com/difference-clone-template-vmware/)
+
 ## 2. Qu'est-ce que les fonctionnalités DRS et HA que vous avez activé. Ces deux
 fonctions dépendent de vMotion, de quoi s'agit-il ?  
 
