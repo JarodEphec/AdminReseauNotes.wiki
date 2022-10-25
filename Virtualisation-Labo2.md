@@ -1,17 +1,17 @@
 # Labo 2
 
-## 1. Accès à vcenter
+## 1. Accès à vCenter
 
-On va pour la suite des labos créer nos ESXi et machines virtuelles sur un serveur se trouvant à l'EPHEC. On doit dans un premier temps démarrer une connexion OpenVPN. Vous pouvez trouver la manière dont la mettre en place [ici](https://moodle.ephec.be/pluginfile.php/440755/mod_resource/content/0/Configuration%20accès%20labo.pdf). Après avoir activé cette connexion vous pouvez accéder à vcenter en allant sur l'url [https://vcenter.ephec-ti.lab](https://vcenter.ephec-ti.lab). Vous devez ensuite lancer le client HTML5 et vous connecter avec le login adéquat. 
+On va pour la suite des labos créer nos ESXi et machines virtuelles sur un serveur se trouvant à l'EPHEC. On doit dans un premier temps démarrer une connexion OpenVPN. Vous pouvez trouver la manière dont la mettre en place [ici](https://moodle.ephec.be/pluginfile.php/440755/mod_resource/content/0/Configuration%20accès%20labo.pdf). Après avoir activé cette connexion, vous pouvez accéder à vCenter en allant sur l'url [https://vcenter.ephec-ti.lab](https://vcenter.ephec-ti.lab). Vous devez ensuite lancer le client HTML5 et vous connecter avec le login adéquat. 
 
 ---
 ### ⚠️ Problèmes de résolution DNS avec Mac
 
-Si vous utilisez un Mac il est possible que vous ayez des problèmes de résolution DNS pour accéder à vcenter. Pour résoudre cela vous devez aller modifier les fichier `/etc/hosts` et ajouter une entrée DNS statique.
+Si vous utilisez un Mac, il est possible que vous ayez des problèmes de résolution DNS pour accéder à vCenter. Pour résoudre cela, vous devez aller modifier les fichiers `/etc/hosts` et ajouter une entrée DNS statique.
 
 <img width="368" alt="Capture d’écran 2022-10-25 à 11 41 57" src="https://user-images.githubusercontent.com/94830560/197740481-38fc4afa-d2ef-4565-a97e-c515e3f6d29f.png">
 
-Vous pouvez ensuite accéder au site vcenter depuis l'url sans devoir utiliser l'adresse IP.
+Vous pouvez ensuite accéder au site vCenter depuis l'url sans devoir utiliser l'adresse IP.
 
 ---
 
@@ -66,22 +66,25 @@ On fait un clique droit sur "DC-Stu" et on clique sur "créer un cluster".
 ![image](https://user-images.githubusercontent.com/93135833/195141213-49779b61-46a4-4320-a0b7-ed577776e2fe.png)  
 
 On active vSphere DRS et vSphere HA.  
-vSphere HA: si il détecte qu'un hôte est tombé, il va prendre les machines virtuelles qui étaient dessus et il va les allumer sur d'autres hôtes.  
+vSphere HA: S'il détecte qu'un hôte est tombé, il va prendre les machines virtuelles qui étaient dessus et il va les allumer sur d'autres hôtes.  
 vSphere DRS: C'est le même but que vSphere HA sauf qu'il va lancer les hôtes sur d'autres machines virtuelles pour faire du load balancing.  
 
 ## Installer les 2 hôtes
 On fait un clic droit sur le cluster et puis on clique sur "Ajouter un hôte".
 ![image](https://user-images.githubusercontent.com/93135833/195141275-ddb5c1b1-91e7-4533-b782-e5ff658ae24d.png)  
-Pour finir, il faut juste mettre les adresses IP des machines virtuelles qu'on a mit plus haut.
+Pour finir, il faut juste mettre les adresses IP des machines virtuelles qu'on a mis plus haut.
 
-1. Quelle est la différence entre le clone de machines et les templates dans vcenter?
-Pourquoi les templates n'ont pas été utilisé dans ce cas?
+1. Quelle est la différence entre le clone de machines et les templates dans vCenter?
+Pourquoi les templates n'ont pas été utilisés dans ce cas ?
 
-Le clone est une copie conforme au moment du processus du clonage, tandis que le template est un modèle, une image de référence avec des configurations prédéfinies qu'il faut ensuite adaptés aux besoins de chacun.
-L'utilisation du clone est plus utilisé pour les usages personnels tandis que le template est plus professionnel du fait de son évolution possible.
+Le clone est une copie conforme au moment du processus de clonage, tandis que le template est un modèle, une image de référence avec des configurations prédéfinies qu'il faut ensuite adapter aux besoins de chacun.
+L'utilisation du clone est plus utilisée pour les usages personnels tandis que le template est plus professionnel du fait de son évolution possible.
 
-2. Qu'est ce que les fonctionnalités DRS et HA que vous avez activé. Ces deux
-fonctions dépendent de vMotion, de quoi s'agit il?
+2. Qu'est-ce que les fonctionnalités DRS et HA que vous avez activé. Ces deux
+fonctions dépendent de vMotion, de quoi s'agit-il ?  
+vSphere HA: S'il détecte qu'un hôte est tombé, il va prendre les machines virtuelles qui étaient dessus et il va les allumer sur d'autres hôtes.  
+vSphere DRS: C'est le même but que vSphere HA sauf qu'il va lancer les hôtes sur d'autres machines virtuelles pour faire du load balancing.  
+
 
 
 _A. Ikram, B. Jarod, D. Alexandre et K. Kevin_
