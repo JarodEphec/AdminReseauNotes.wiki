@@ -82,6 +82,7 @@ L'utilisation du clone est plus utilisée pour les usages personnels tandis que 
 
 2. Qu'est-ce que les fonctionnalités DRS et HA que vous avez activé. Ces deux
 fonctions dépendent de vMotion, de quoi s'agit-il ?  
+
 vSphere HA: S'il détecte qu'un hôte est tombé, il va prendre les machines virtuelles qui étaient dessus et il va les allumer sur d'autres hôtes.  
 vSphere DRS: C'est le même but que vSphere HA sauf qu'il va lancer les hôtes sur d'autres machines virtuelles pour faire du load balancing.  
 
