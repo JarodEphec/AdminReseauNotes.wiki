@@ -2,7 +2,7 @@ Photos:
 
 
 Contenu:
-# Labo 2
+# Labo 3
 
 ## 1. Désactiver DRS et HA sur le cluster
 Pour faire ceci, nous avons cliqué sur le cluster puis dans Configure et puis nous avons dû aller dans DRS et HA et entrer en mode d'édition pour les désactiver.
