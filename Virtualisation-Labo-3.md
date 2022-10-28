@@ -17,7 +17,7 @@ On indique le nom de la datastore et on dit qu'on veut 250Go. On laisse le reste
 
 ## 3. Configurer les paramètres d’authentification CHAP
 On clique sur **Sharing>Block Shares (iSCSI)**.   
-![image](https://user-images.githubusercontent.com/71373221/198557789-a6e5ede9-de6a-44cf-860b-14ffdfbf88b6.png) 
+![image](https://user-images.githubusercontent.com/71373221/198557789-a6e5ede9-de6a-44cf-860b-14ffdfbf88b6.png)  
 On va dans les **Authorized Access**. On clique dessus et on fait ADD.  
 Là on note le **GROUP ID** ainsi que le **USER ID** et on choisi un mot de passe.  
 ![image](https://user-images.githubusercontent.com/71373221/198557749-381fd940-4e0b-404a-80cb-d8907e969937.png)
