@@ -1,17 +1,13 @@
 Photos:
-<img width="861" alt="Capture d’écran 2022-10-25 à 17 19 02" src="https://user-images.githubusercontent.com/92374656/198550418-7f38f662-4714-43cf-af3d-4539e52341b3.png">
-
-<img width="863" alt="Capture d’écran 2022-10-25 à 17 18 23" src="https://user-images.githubusercontent.com/92374656/198550483-47bd7ee5-48c8-430b-a6aa-ee7ff7d79b1e.png">
-
-<img width="1440" alt="Capture d’écran 2022-10-25 à 17 17 56" src="https://user-images.githubusercontent.com/92374656/198550530-1fe35cd3-9508-4bd0-8699-5c1126d01b28.png">
-
-
 
 Contenu:
 # Labo 3
 
 ## 1. Désactiver DRS et HA sur le cluster
 Pour faire ceci, nous avons cliqué sur le cluster puis dans Configure et puis nous avons dû aller dans DRS et HA et entrer en mode d'édition pour les désactiver.
+<img width="1440" alt="Capture d’écran 2022-10-25 à 17 17 56" src="https://user-images.githubusercontent.com/92374656/198550530-1fe35cd3-9508-4bd0-8699-5c1126d01b28.png">
+<img width="863" alt="Capture d’écran 2022-10-25 à 17 18 23" src="https://user-images.githubusercontent.com/92374656/198550483-47bd7ee5-48c8-430b-a6aa-ee7ff7d79b1e.png">
+<img width="861" alt="Capture d’écran 2022-10-25 à 17 19 02" src="https://user-images.githubusercontent.com/92374656/198550418-7f38f662-4714-43cf-af3d-4539e52341b3.png">
 ## 2. Création du Volume
 On s'est rendu sur trunas.ephec-ti.be et nous nous sommes connectés.  
 Une fois dans TrueNAS, on a été dans Storage>Pools et puis on clique sur les 3 petits points à droite du SAN_Students et finalement on clique sur **Ajouter un Zvol**.  
