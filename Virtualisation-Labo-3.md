@@ -47,6 +47,23 @@ Ensuite, on va dans l'onglet **Properties** et on configure le tout pour le conn
 ![image](https://user-images.githubusercontent.com/71373221/198558448-397a7359-bb47-47b1-b6de-e131bfb14938.png)  
 Puis, on passe à l'onglet suivant qui se nomme **Dynamic discovery** et on ajoute le serveur en inscrivant le FQDN suivant : **truenas.san.ephec-ti.labo**. On regarde aussi si le port est bien le **3260**.   
 ![image](https://user-images.githubusercontent.com/71373221/198558508-e6ea02eb-4ffc-4e4d-81cb-262e269d6c1f.png)
+![image](https://user-images.githubusercontent.com/71373221/198750472-db900d4d-7386-4adc-a415-d7e30aeca39d.png)
+![image](https://user-images.githubusercontent.com/71373221/198750511-cfd4c78c-c0c5-4150-a63a-6e128fda0d68.png)
+Puis choisir LUN13
+![image](https://user-images.githubusercontent.com/71373221/198750683-b3a6b350-bdb6-4329-b226-00a908cf83ce.png)
+![image](https://user-images.githubusercontent.com/71373221/198750727-bbb5713f-643d-47a0-aa05-6ef6dc7e9a3f.png)
+![image](https://user-images.githubusercontent.com/71373221/198750833-db0ec8d3-777f-4319-bc06-e43f4dc08c92.png)
+A faire également pour le 2e hôte
+
+Puis créer une nouvelle VM comme vu dans le labo 1 
+![image](https://user-images.githubusercontent.com/71373221/198752332-0e56d86b-ee4c-4c21-96b2-e9753b2d0fa8.png)
+
+![image](https://user-images.githubusercontent.com/71373221/198752290-5681fbaa-00cd-4e2e-9e03-c82ddff23de4.png)
+
+Installer ensuite centOS sur la VM
+
+
+
 
 
 
