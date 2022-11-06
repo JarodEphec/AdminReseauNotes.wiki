@@ -54,22 +54,20 @@ Puis, on passe à l'onglet suivant qui se nomme **Dynamic discovery** et on ajou
 ![image](https://user-images.githubusercontent.com/93135833/200171920-c046a08d-99b3-43dd-93ce-943232634ed5.png)
 ![image](https://user-images.githubusercontent.com/93135833/200171928-bf9a0350-bbb5-4601-a287-5cb1dc8cd6e6.png)
 
-Pour nous créons la base de données pour le premier hôte. On va du coup sur l'hôte, puis dans Actions -> Storage -> New Datastore.   
+Pour nous créons la base de données pour le premier hôte. On va du coup sur l'hôte, puis dans **Actions>Storage>New Datastore**.   
 ![image](https://user-images.githubusercontent.com/71373221/198750472-db900d4d-7386-4adc-a415-d7e30aeca39d.png)
 Pour la configuration, on choisi juste le type VMFS et on choisi le disque qu'on a créé juste avant. Pour le LUN ID, on a choisi LUN13 vu qu'on est l'équipe L1-3. Pour le reste, on laisse les options par défaut.
 ![image](https://user-images.githubusercontent.com/71373221/198750511-cfd4c78c-c0c5-4150-a63a-6e128fda0d68.png)
 
-Puis choisir LUN13
+Finalement, il faut configurer le vMotion. Cela va permettre de pouvoir partager des disques durs en réseau. Pour faire cela, on va sur l'hôte, puis dans **Configure>Networking VMkernel adapters**.  
 
 ![image](https://user-images.githubusercontent.com/71373221/198750683-b3a6b350-bdb6-4329-b226-00a908cf83ce.png)
 
-![image](https://user-images.githubusercontent.com/71373221/198750727-bbb5713f-643d-47a0-aa05-6ef6dc7e9a3f.png)
-
+![image](https://user-images.githubusercontent.com/71373221/198750727-bbb5713f-643d-47a0-aa05-6ef6dc7e9a3f.png)  
+On fait pareil avec le deuxième hôte.
 ![image](https://user-images.githubusercontent.com/71373221/198750833-db0ec8d3-777f-4319-bc06-e43f4dc08c92.png)
 
-A faire également pour le 2e hôte
-
-Puis créer une nouvelle VM comme vu dans le labo 1 
+Pour tester la migration, on va créer une nouvelle VM comme vu dans le labo 1. 
 
 ![image](https://user-images.githubusercontent.com/71373221/198752332-0e56d86b-ee4c-4c21-96b2-e9753b2d0fa8.png)
 
@@ -77,21 +75,21 @@ Puis créer une nouvelle VM comme vu dans le labo 1
 
 Installer ensuite centOS sur la VM (cf labo 1)
 
-Puis procéder à la migration :
+Finalement, on peut procéder à la migration. On fait un clic droit donc sur la VM qu'on vient de créer et on va dans l'option **Migrate**.  
 
-![image](https://user-images.githubusercontent.com/71373221/200161193-897045cf-5ca7-48e6-a283-1703188d4a4d.png)
-
-![image](https://user-images.githubusercontent.com/71373221/200161198-cadee03d-fc18-403b-9ca1-344218fde21e.png)
-
-![image](https://user-images.githubusercontent.com/71373221/200161202-567c9b85-ca6a-4e3b-b813-862b0313d2ba.png)
-
+![image](https://user-images.githubusercontent.com/71373221/200161193-897045cf-5ca7-48e6-a283-1703188d4a4d.png)  
+On choisit l'option **Change compute resource only**. Cela veut dire qu'on va migrer la VM de place d'un hôte vers un autre hôte.  
+![image](https://user-images.githubusercontent.com/71373221/200161198-cadee03d-fc18-403b-9ca1-344218fde21e.png)  
+On sélectionne l'autre machine.  
+![image](https://user-images.githubusercontent.com/71373221/200161202-567c9b85-ca6a-4e3b-b813-862b0313d2ba.png)  
+Pour le reste, nous  laissons par défaut.  
 ![image](https://user-images.githubusercontent.com/71373221/200161206-720f19db-e4b5-4037-a341-230a33b9c635.png)
 
 ![image](https://user-images.githubusercontent.com/71373221/200161212-fef3e4dc-e31d-4442-82c4-1a082a853558.png)
 
-![image](https://user-images.githubusercontent.com/71373221/200161219-658de9ac-df3a-40b0-aa08-1c3c368c17f4.png)
-
-![image](https://user-images.githubusercontent.com/71373221/200161270-e89fcae0-dc03-46b6-899b-9b4324eab230.png)
+![image](https://user-images.githubusercontent.com/71373221/200161219-658de9ac-df3a-40b0-aa08-1c3c368c17f4.png)  
+Pour comprendre ce que nous faisons, vous pouvez voir ceci comme étant un camion avec une remorque et ce que nous venons de faire va changer, pour la remorque, de camion.  
+![image](https://user-images.githubusercontent.com/71373221/200161270-e89fcae0-dc03-46b6-899b-9b4324eab230.png)  
 
 On voit ici que la VM est déplacée sans interruption.  
 
