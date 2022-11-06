@@ -87,8 +87,9 @@ Puis procéder à la migration :
 
 ![image](https://user-images.githubusercontent.com/71373221/200161270-e89fcae0-dc03-46b6-899b-9b4324eab230.png)
 
-On voit ici que la VM est déplacée sans interruption.
+On voit ici que la VM est déplacée sans interruption.  
 
+_A. Ikram, B. Jarod, D. Alexandre et K. Kevin_
 
 
 
