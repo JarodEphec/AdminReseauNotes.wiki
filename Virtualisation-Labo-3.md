@@ -47,10 +47,16 @@ Ensuite, on va dans l'onglet **Properties** et on configure le tout pour le conn
 ![image](https://user-images.githubusercontent.com/71373221/198558448-397a7359-bb47-47b1-b6de-e131bfb14938.png)  
 Puis, on passe à l'onglet suivant qui se nomme **Dynamic discovery** et on ajoute le serveur en inscrivant le FQDN suivant : **truenas.san.ephec-ti.labo**. On regarde aussi si le port est bien le **3260**.   
 
-![image](https://user-images.githubusercontent.com/71373221/198558508-e6ea02eb-4ffc-4e4d-81cb-262e269d6c1f.png)
+![image](https://user-images.githubusercontent.com/71373221/198558508-e6ea02eb-4ffc-4e4d-81cb-262e269d6c1f.png)  
 
+**ATTENTION:** Nous avons eu un problème à cause de la **Dynamic Discovery**. Nous avons dû l'ajouter manuellement car sinon la connexion à truenas ne s'effectuait pas.  
+
+![image](https://user-images.githubusercontent.com/93135833/200171920-c046a08d-99b3-43dd-93ce-943232634ed5.png)
+![image](https://user-images.githubusercontent.com/93135833/200171928-bf9a0350-bbb5-4601-a287-5cb1dc8cd6e6.png)
+
+Pour nous créons la base de données pour le premier hôte. On va du coup sur l'hôte, puis dans Actions -> Storage -> New Datastore.   
 ![image](https://user-images.githubusercontent.com/71373221/198750472-db900d4d-7386-4adc-a415-d7e30aeca39d.png)
-
+Pour la configuration, on choisi juste le type VMFS et on choisi le disque qu'on a créé juste avant. Pour le LUN ID, on a choisi LUN13 vu qu'on est l'équipe L1-3. Pour le reste, on laisse les options par défaut.
 ![image](https://user-images.githubusercontent.com/71373221/198750511-cfd4c78c-c0c5-4150-a63a-6e128fda0d68.png)
 
 Puis choisir LUN13
