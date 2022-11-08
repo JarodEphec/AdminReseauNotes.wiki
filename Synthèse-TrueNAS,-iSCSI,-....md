@@ -11,6 +11,8 @@ iSCSI est un protocole de stockage en réseau qui permets de relier des stockage
 iSCSI fonctionne directement au-dessus de TCP pour permettre de communiquer des commandes SCSI (Small Computer System Interface), un standard de bus informatique, sur des réseaux LAN, WAN ou via internet. Il transporte des blocs de données entre un initiateur et une cible. Dans le cas de nos labos, les initiateurs sont nos ESX et la cible est la TrueNAS sur lesquels on a mis en place des LUNS. 
 
 
+// à terminer : explication des différents objets (portal, initiation Group, Target, entends, ...)
+
 
 
 
