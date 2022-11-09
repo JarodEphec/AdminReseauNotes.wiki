@@ -11,8 +11,6 @@ Texte:
 
 ## 2. Installation d'un Domain contrôler sur un windows server
 ### Changer en mode trunk
-Tout d'abord, il faut créer la nouvelle VM dans laquelle il y aura Windows Server 2022.  
-![Capture d'écran_20221109_134814](https://user-images.githubusercontent.com/92374656/200834520-b77ee612-bab8-4e13-93b9-6e76637684dd.png)
 <img width="945" alt="Capture d’écran 2022-11-08 à 17 30 17" src="https://user-images.githubusercontent.com/94830560/200626099-20e74e13-7a29-455c-b8f4-20c13fe66e27.png">
 
 Accéder à la modification des paramètres
@@ -25,6 +23,8 @@ Accéder aux différents réseaux
 
 sélectionner ESXstudents -> réseau mis en mode truck par le prof. On mets l'accès en truck
 ### Installation de la machine Windows Server
+Tout d'abord, il faut créer la nouvelle VM dans laquelle il y aura Windows Server 2022.  
+![Capture d'écran_20221109_134814](https://user-images.githubusercontent.com/92374656/200834520-b77ee612-bab8-4e13-93b9-6e76637684dd.png)
 ![Capture d'écran_20221109_132900](https://user-images.githubusercontent.com/92374656/200833413-5a53f966-b527-4373-8fe3-5d2897cf98de.png)
 ![Capture d'écran_20221109_133022](https://user-images.githubusercontent.com/92374656/200833416-f30e2368-0f15-4990-b7df-3d18c6da9b2c.png)
 ![Capture d'écran_20221109_133435](https://user-images.githubusercontent.com/92374656/200833417-56ad97a7-d507-4551-be21-7c36ec99181f.png)
