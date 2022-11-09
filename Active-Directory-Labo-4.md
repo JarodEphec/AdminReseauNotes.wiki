@@ -1,5 +1,15 @@
 Photos:
 
+
+Texte:
+
+
+# Labo 4
+
+## 1. Prérequis
+
+## 2. Installation d'un Domain contrôler sur un windows server
+### Changer en mode trunk
 <img width="945" alt="Capture d’écran 2022-11-08 à 17 30 17" src="https://user-images.githubusercontent.com/94830560/200626099-20e74e13-7a29-455c-b8f4-20c13fe66e27.png">
 
 Accéder à la modification des paramètres
@@ -11,6 +21,7 @@ Accéder aux différents réseaux
 <img width="931" alt="Capture d’écran 2022-11-08 à 17 30 52" src="https://user-images.githubusercontent.com/94830560/200626120-9fd81e94-ad17-420f-8590-8e692a043313.png">
 
 sélectionner ESXstudents -> réseau mis en mode truck par le prof. On mets l'accès en truck
+### Installation de la machine Windows Server
 ![Capture d'écran_20221109_132900](https://user-images.githubusercontent.com/92374656/200833413-5a53f966-b527-4373-8fe3-5d2897cf98de.png)
 ![Capture d'écran_20221109_133022](https://user-images.githubusercontent.com/92374656/200833416-f30e2368-0f15-4990-b7df-3d18c6da9b2c.png)
 ![Capture d'écran_20221109_133435](https://user-images.githubusercontent.com/92374656/200833417-56ad97a7-d507-4551-be21-7c36ec99181f.png)
@@ -29,13 +40,5 @@ sélectionner ESXstudents -> réseau mis en mode truck par le prof. On mets l'ac
 ![Capture d'écran_20221109_133926](https://user-images.githubusercontent.com/92374656/200833446-41f50254-6b05-4387-9dab-c1aac89480b2.png)
 
 
-Texte:
-
-
-# Labo 4
-
-## 1. Prérequis
-
-## 2. Installation d'un Domain contrôler sur un windows server
 
 ## 3. Gestion de l'AD avec la console ADUC
