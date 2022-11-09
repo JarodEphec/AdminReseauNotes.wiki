@@ -26,6 +26,7 @@ sélectionner ESXstudents -> réseau mis en mode truck par le prof. On mets l'ac
 Tout d'abord, il faut créer la nouvelle VM dans laquelle il y aura Windows Server 2022.  
 ![Capture d'écran_20221109_134814](https://user-images.githubusercontent.com/92374656/200834520-b77ee612-bab8-4e13-93b9-6e76637684dd.png)
 ![Capture d'écran_20221109_132900](https://user-images.githubusercontent.com/92374656/200833413-5a53f966-b527-4373-8fe3-5d2897cf98de.png)
+**ATTENTION:**  Dans la capture c'est noté "WinClient" mais le nom est "DC". Ceci est une faute de notre part.  
 ![Capture d'écran_20221109_133022](https://user-images.githubusercontent.com/92374656/200833416-f30e2368-0f15-4990-b7df-3d18c6da9b2c.png)
 ![Capture d'écran_20221109_133435](https://user-images.githubusercontent.com/92374656/200833417-56ad97a7-d507-4551-be21-7c36ec99181f.png)
 ![Capture d'écran_20221109_133539](https://user-images.githubusercontent.com/92374656/200833419-6194a75d-bf85-4376-8ca8-37a4a17a3043.png)
