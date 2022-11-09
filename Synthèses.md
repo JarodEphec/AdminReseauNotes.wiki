@@ -22,6 +22,8 @@ iSCSI est un protocole de stockage en réseau qui permets de relier des stockage
 
 iSCSI fonctionne directement au-dessus de TCP pour permettre de communiquer des commandes SCSI (Small Computer System Interface), un standard de bus informatique, sur des réseaux LAN, WAN ou via internet. Il transporte des blocs de données entre un initiateur et une cible. Dans le cas de nos labos, les initiateurs sont nos ESX et la cible est la TrueNAS sur lesquels on a mis en place des LUNs. 
 
+## Paramétrer une communication iSCSI dans TrueNAS
+
 Pour configurer iSCSI dans TrueNAS on va paramètres plusieurs choses : 
 - l'IP/port sur lequel TrueNAS écoute des requêtes entrantes
 - l'accès en fonction : des id et IP des hôtes et des logins user/mot de passe
@@ -44,6 +46,8 @@ Ce paramètre se fait au moyens de plusieurs objets :
 ## Pendant le Labo
 
 Pendant le [labo 3](https://moodle.ephec.be/pluginfile.php/458088/mod_resource/content/0/vCenter%20clusters%20et%20iSCSi.pdf) nous avons créé et paramètré un LUN et l'avons attaché à nos deux ESX. Lors de la création nous avons paramètré les différents objets. Nous avons créé un nouveau volume (Zvol) dans un pool "SAN Students" (point 2). Nous avons paramètré une authentification CHAP et l'avons lié avec un Portal et un Initiator Group déjà présent en un Target (point 3 et 4). Nous avons créé un Extent et l'avons lié à un Target pour créer un Associated Target et lui avons donné un LUN ID (point 5 et 6).
+
+Documentation TrueNAS sur lacérations de partages iSCSI : https://www.truenas.com/docs/core/coretutorials/sharing/iscsi/addingiscsishare/
 
 # 7. vSAN
 
