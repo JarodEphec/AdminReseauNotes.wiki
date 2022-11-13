@@ -50,6 +50,7 @@ Puis, on passe à l'onglet suivant qui se nomme **Dynamic discovery** et on ajou
 ![image](https://user-images.githubusercontent.com/71373221/198558508-e6ea02eb-4ffc-4e4d-81cb-262e269d6c1f.png)  
 
 **ATTENTION:** Nous avons eu un problème à cause de la **Dynamic Discovery**. Nous avons dû l'ajouter manuellement car sinon la connexion à truenas ne s'effectuait pas.  
+![image](https://user-images.githubusercontent.com/93135833/201533659-d10a63de-41e2-47ae-9e9c-300334abe09f.png)
 
 ![image](https://user-images.githubusercontent.com/93135833/200171920-c046a08d-99b3-43dd-93ce-943232634ed5.png)
 ![image](https://user-images.githubusercontent.com/93135833/200171928-bf9a0350-bbb5-4601-a287-5cb1dc8cd6e6.png)
