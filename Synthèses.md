@@ -93,3 +93,4 @@ https://fr.wikipedia.org/w/index.php?title=ISCSI&oldid=173954908
 https://fr.wikipedia.org/w/index.php?title=Small_Computer_System_Interface&oldid=195734580
 https://datatracker.ietf.org/doc/html/rfc3720
 https://docs.oracle.com/cd/E56338_01/html/E53884/pppsvrconfig.reference-21.html
+https://web.maths.unsw.edu.au/~lafaye/CCM/authentification/chap.htm
