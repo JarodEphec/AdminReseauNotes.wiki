@@ -84,13 +84,13 @@ Documentation TrueNAS sur la création de partages iSCSI : https://www.truenas.c
 
 # Bibliographie (à mettre en forme)
 
+| N°  | Auteur | Date de rédaction | Date de consultation | Titre | Lien | 
+|---|---|---|---|---|---|
+| 1 |Professeurs d'administration des réseaux de l'EPHEC | - | 9 Novembre 2022 | Administration des réseaux - Travaux pratiques - vCenter Clusters et iSCSI | https://moodle.ephec.be/pluginfile.php/458088/mod_resource/content/0/vCenter%20clusters%20et%20iSCSi.pdf |
+| 2 | Écrit et vérifié par la communauté | 28 octobre 2021 | 8 Novembre 2022 | Wikipedia - TrueNAS | https://fr.wikipedia.org/w/index.php?title=TrueNas&oldid=187517015 |
+| 3 |TechTarget -iSCSI | Mars 2016 | 8 Octobre 2022 | iSCSI | https://www.lemagit.fr/definition/iSCSI |
+| 4 |Écrit et vérifié par la communauté|19 août 2020| 8 Novembre 2022 | Wikipedia - iSCSI | https://fr.wikipedia.org/w/index.php?title=ISCSI&oldid=173954908 |
+| 5 |The internet society|Avril 2004| 13 Novembre 2022 | RFC 3720 - Internet Small Computer Systems Interface (iSCSI) | https://datatracker.ietf.org/doc/html/rfc3720 |
+| 6 |Documentation Oracle|Juillet 2014| 13 Novembre 2022 | Protocole CHAP (Challenge-Handshake Authentication Protocol) | https://docs.oracle.com/cd/E56338_01/html/E53884/pppsvrconfig.reference-21.html |
+| 7 |Encyclopédie informatique comment ça marche|-| 13 Novembre 2022 | Authentification - Le protocole CHAP | https://web.maths.unsw.edu.au/~lafaye/CCM/authentification/chap.htm |
 
-https://moodle.ephec.be/pluginfile.php/458088/mod_resource/content/0/vCenter%20clusters%20et%20iSCSi.pdf
-https://fr.wikipedia.org/w/index.php?title=TrueNas&oldid=187517015
-
-https://www.lemagit.fr/definition/iSCSI
-https://fr.wikipedia.org/w/index.php?title=ISCSI&oldid=173954908
-https://fr.wikipedia.org/w/index.php?title=Small_Computer_System_Interface&oldid=195734580
-https://datatracker.ietf.org/doc/html/rfc3720
-https://docs.oracle.com/cd/E56338_01/html/E53884/pppsvrconfig.reference-21.html
-https://web.maths.unsw.edu.au/~lafaye/CCM/authentification/chap.htm
