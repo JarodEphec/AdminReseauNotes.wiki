@@ -52,7 +52,7 @@ Documentation TrueNAS sur lacérations de partages iSCSI : https://www.truenas.c
 # 7. vSAN
 
 
-# Bibliographie
+# Bibliographie (à mettre en forme)
 
 
 https://moodle.ephec.be/pluginfile.php/458088/mod_resource/content/0/vCenter%20clusters%20et%20iSCSi.pdf
