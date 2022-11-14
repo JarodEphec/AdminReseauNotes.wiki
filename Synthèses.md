@@ -20,7 +20,7 @@ TrueNAS est un logiciel OpenSource offrant des fonctionnalités NAS et SAN que n
 
 iSCSI est un protocole de stockage en réseau qui permets de relier des stockages de données. C'est un protocole SAN permettant de représenter un ensemble de disque physiques distant comme étant un disque directement connecté à une machine. 
 
-iSCSI fonctionne directement au-dessus de TCP pour permettre de communiquer des commandes SCSI (Small Computer System Interface), un standard de bus informatique, sur des réseaux LAN, WAN ou via internet. Il transporte des blocs de données entre un initiateur et une cible. Dans le cas de nos labos, les initiateurs sont nos ESX et la cible est la TrueNAS sur lesquels on a mis en place des LUNs. 
+iSCSI est un protocole définissant une manière de transporter des paquets SCSI (Small Computer System Interface) directement au dessus de TCP/IP, sur des réseaux LAN, WAN ou via internet. Il transporte des commandes et des blocs de données entre un initiateur et une cible. Dans le cas de nos labos, les initiateurs sont nos ESX et la cible est la TrueNAS sur lesquels on a mis en place des LUNs. 
 
 ## Paramétrer une communication iSCSI dans TrueNAS
 
@@ -41,7 +41,37 @@ Ce paramètre se fait au moyens de plusieurs objets :
 
 ### CHAP
 
-/// expliquer
+CHAP ou Challenge-Handshake Authentication Protocol est un protocole d'authentification notamment utilisé par iSCSI pour que les membres d'une communication puissent s'authentifier. CHAP est un protocole d'authentification à base de challenges, les deux membres de la connexion possède un "secret", une clé unique qui va leur permettre de s'authentifier. Au tout début de la connexion l'un des deux envoie un "challenge" à l'autre. Le second doit répondre en envoyant une valeur calculée par hachage à l'aide du secret et du défi. Le premier compare la réponse avec la valeur qu'il à lui-même calculé. La procédure est répété régulièrement.
+
+Ce système permets de ne pas envoyer de mot de passe en clair sur le réseau (contrairement à on prédécesseur, PAP) et d'empêcher une autre personne sur le réseau de réutiliser l'échange. Le défi change constamment et il faut le secret pour le résoudre.
+
+Voici l'ordre de la communication CHAP fournie par la documentation Oracle : 
+
+![CHAP-auth-pro](https://user-images.githubusercontent.com/94830560/201767091-0e36c47e-48d0-4f21-8b3f-2857becfe3d9.jpg)
+
+Le pair (l'authentificateur) défie l'appelant (l'authentifié) de prouver son identité.
+
+1. Deux pairs sur le point d'initialiser la communication conviennent d'un secret à utiliser pour l'authentification lors de la négociation d'une liaison PPP.
+
+2. Les administrateurs des deux machines ajoutent le secret, les noms d'utilisateur CHAP et d'autres informations d'identification CHAP dans la base de données /etc/ppp/chap-secrets de leur machine respective.
+
+3. L'appelant (l'authentifié) appelle le pair distant (l'authentificateur).
+
+4. L'authentificateur génère un numéro aléatoire et un ID, et envoie ces données à l'authentifié sous forme de défi.
+
+5. L'authentifié recherche le nom et le secret du pair dans sa base de données /etc/ppp/chap-secrets.
+
+6. L'authentifié calcule une réponse en appliquant l'algorithme de calcul MD5 au secret et au défi de numéro aléatoire du pair. Ensuite, l'authentifié envoie pour réponse les résultats à l'authentificateur.
+
+7. L'authentificateur recherche le nom et le secret de l'authentifié dans sa base de données /etc/ppp/chap-secrets,
+
+8. L'authentificateur calcule son propre chiffre en appliquant MD5 au numéro généré en tant que défi et secret pour l'authentifié dans la base de données /etc/ppp/chap-secrets.
+
+9. L'authentificateur compare les résultats avec la réponse de l'appelant. Si les deux valeurs sont identiques, le pair a authentifié l'appelant et la négociation de liaison se poursuit. Dans le cas contraire, la liaison est interrompue.
+
+Question : Au début il y a un accord sur le secret à utiliser. Comment le partager sans que quelqu'un le récupères et se fasse passer pour l'un des deux ?
+
+
 
 ## Pendant le Labo
 
@@ -61,3 +91,5 @@ https://fr.wikipedia.org/w/index.php?title=TrueNas&oldid=187517015
 https://www.lemagit.fr/definition/iSCSI
 https://fr.wikipedia.org/w/index.php?title=ISCSI&oldid=173954908
 https://fr.wikipedia.org/w/index.php?title=Small_Computer_System_Interface&oldid=195734580
+https://datatracker.ietf.org/doc/html/rfc3720
+https://docs.oracle.com/cd/E56338_01/html/E53884/pppsvrconfig.reference-21.html
