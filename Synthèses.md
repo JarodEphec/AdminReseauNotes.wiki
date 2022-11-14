@@ -2,7 +2,11 @@
 
 # 2. HA : High Availability
 
+Permets de mettre différents hôtes physiques dans un même pool appelé Cluster. Si des VM sont interrompues dû à un problème, vSphere HA va les redémarrer sur un autre hôte physique du même cluster.
+
 # 3. DRS : Distributed Ressource Scheduler
+
+Gère le partage de ressources à travers un cluster. Il fait du load balancing d'hôtes en déplaçant les VM vers de nouveaux hôtes. Son but est d'avoir un équilibre entre l'utilisation des hôtes pour améliorer le fonctionnement de toutes les VM.
 
 # 4. SAN (Storage Area Network)
 
