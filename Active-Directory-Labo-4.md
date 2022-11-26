@@ -58,7 +58,6 @@ Tout d'abord, il faut créer la nouvelle VM dans laquelle il y aura Windows Serv
 ![Capture d'écran_20221109_142237](https://user-images.githubusercontent.com/92374656/200845992-d7f5e124-3e5f-4907-a883-48d7d9c51f54.png)
 ![Capture d'écran_20221109_135207](https://user-images.githubusercontent.com/92374656/200845995-5a51e272-dd9c-4740-aa99-e2f7acf5e411.png)
 ![Capture d'écran_20221109_135322](https://user-images.githubusercontent.com/92374656/200845997-70cd655f-58a0-46c6-a878-17351e476e55.png)
-![Capture d'écran_20221109_135514](https://user-images.githubusercontent.com/92374656/200845999-0a1899ee-a26a-4877-9424-e838c455f526.png)
 ![Capture d'écran_20221109_135654](https://user-images.githubusercontent.com/92374656/200846001-d44fd2de-67fe-4711-a6c9-c69ce4f46241.png)
 ![Capture d'écran_20221109_140113](https://user-images.githubusercontent.com/92374656/200846006-a98d9738-c98b-4e04-ae11-e95f24d8928c.png)
 ![Capture d'écran_20221109_140127](https://user-images.githubusercontent.com/92374656/200846007-184bdf7e-90dc-4085-ac27-77e607688f7a.png)
