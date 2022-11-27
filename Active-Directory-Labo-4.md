@@ -219,3 +219,4 @@ Redemarrer le serveur
 
 ![image](https://user-images.githubusercontent.com/71373221/204136949-737f0a5f-0c76-417d-9a46-63d83d8e464a.png)
 
+_A. Ikram, B. Jarod, D. Alexandre et K. Kevin_
