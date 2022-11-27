@@ -25,48 +25,197 @@ sélectionner ESXstudents -> réseau mis en mode truck par le prof. On mets l'ac
 ### Installation de la machine Windows Server
 Tout d'abord, il faut créer la nouvelle VM dans laquelle il y aura Windows Server 2022.  
 ![Capture d'écran_20221109_134814](https://user-images.githubusercontent.com/92374656/200834520-b77ee612-bab8-4e13-93b9-6e76637684dd.png)
+
 ![Capture d'écran_20221109_132900](https://user-images.githubusercontent.com/92374656/200833413-5a53f966-b527-4373-8fe3-5d2897cf98de.png)
 **ATTENTION:**  Dans la capture c'est noté "WinClient" mais le nom est "DC". Ceci est une faute de notre part.  
 ![Capture d'écran_20221109_133022](https://user-images.githubusercontent.com/92374656/200833416-f30e2368-0f15-4990-b7df-3d18c6da9b2c.png)
+
 ![Capture d'écran_20221109_133435](https://user-images.githubusercontent.com/92374656/200833417-56ad97a7-d507-4551-be21-7c36ec99181f.png)
+
 ![Capture d'écran_20221109_133539](https://user-images.githubusercontent.com/92374656/200833419-6194a75d-bf85-4376-8ca8-37a4a17a3043.png)
+
 ![Capture d'écran_20221109_133547](https://user-images.githubusercontent.com/92374656/200833421-eb56c203-317e-40a4-be88-f77031af5d98.png)
+
 ![Capture d'écran_20221109_133615](https://user-images.githubusercontent.com/92374656/200833422-a0ecd260-5019-453e-b7dd-6aab5ee41592.png)
+
 ![Capture d'écran_20221109_133658](https://user-images.githubusercontent.com/92374656/200833427-3c9bab87-f246-458c-b769-ff1eecf35cf6.png)
+
 ![Capture d'écran_20221109_133704](https://user-images.githubusercontent.com/92374656/200833429-efa43371-e93c-4bd5-9334-f2924b147840.png)
+
 ![Capture d'écran_20221109_133718](https://user-images.githubusercontent.com/92374656/200833430-72a6f455-ef5c-409a-a3af-c8e12278ad3f.png)
+
 ![Capture d'écran_20221109_133810](https://user-images.githubusercontent.com/92374656/200833432-a535706a-cf41-4a3e-b78e-d28500638e55.png)
+
 ![Capture d'écran_20221109_133832](https://user-images.githubusercontent.com/92374656/200833435-4901500b-c3fd-4142-b243-33820fc8462f.png)
+
 ![Capture d'écran_20221109_133844](https://user-images.githubusercontent.com/92374656/200833438-069d3ac4-09b8-4673-ad7f-d0cb8e4d57ab.png)
+
 ![Capture d'écran_20221109_133902](https://user-images.githubusercontent.com/92374656/200833441-1cf8f8b5-00f3-4c26-b138-053355e1138d.png)
+
 ![Capture d'écran_20221109_133913](https://user-images.githubusercontent.com/92374656/200833443-05bd1935-e3ff-42a2-b55f-9f63e3da7f24.png)
+
 ![Capture d'écran_20221109_133920](https://user-images.githubusercontent.com/92374656/200833444-f0687ef2-3463-497a-90f0-53a535355d39.png)
+
 ![Capture d'écran_20221109_133926](https://user-images.githubusercontent.com/92374656/200833446-41f50254-6b05-4387-9dab-c1aac89480b2.png)
 
 ![Capture d'écran_20221109_141221](https://user-images.githubusercontent.com/92374656/200845954-213c4399-6fdf-4aa5-a195-2aeb1526458c.png)
+
 ![Capture d'écran_20221109_141231](https://user-images.githubusercontent.com/92374656/200845959-87c13c13-b1b3-438f-a76f-4174f7e354cb.png)
+
 ![Capture d'écran_20221109_141237](https://user-images.githubusercontent.com/92374656/200845962-7c291b6c-7941-4411-92f6-3ae55c3c9d74.png)
+
 ![Capture d'écran_20221109_141259](https://user-images.githubusercontent.com/92374656/200845965-78b9f8f0-4607-489f-8b80-cc6767dd84bf.png)
+
 ![Capture d'écran_20221109_141323](https://user-images.githubusercontent.com/92374656/200845967-bd0fa8ea-63be-47a6-841e-375c7b8d5f5c.png)
+
 ![Capture d'écran_20221109_142043](https://user-images.githubusercontent.com/92374656/200845971-8e6a25f4-3a48-4689-9f98-1da243388410.png)
+
 ![Capture d'écran_20221109_142101](https://user-images.githubusercontent.com/92374656/200845975-4756d696-d1b4-4159-a58c-168835fd2762.png)
+
 ![Capture d'écran_20221109_142119](https://user-images.githubusercontent.com/92374656/200845977-9f157902-7611-4999-9fb6-d95fb339c0e3.png)
+
 ![Capture d'écran_20221109_142136](https://user-images.githubusercontent.com/92374656/200845981-2a458f6b-f573-4102-aef2-79aaf92b87d6.png)
+
 ![Capture d'écran_20221109_142214](https://user-images.githubusercontent.com/92374656/200845983-718f8e3d-9255-4851-b96e-a4003d61dfb8.png)
+
 ![Capture d'écran_20221109_142222](https://user-images.githubusercontent.com/92374656/200845984-39ca92ec-f2ef-4d46-a5c2-c3b6844ae588.png)
+
 ![Capture d'écran_20221109_142227](https://user-images.githubusercontent.com/92374656/200845989-d074af75-4798-4aba-a122-2b3e51ed293f.png)
+
 ![Capture d'écran_20221109_142237](https://user-images.githubusercontent.com/92374656/200845992-d7f5e124-3e5f-4907-a883-48d7d9c51f54.png)
+
 ![Capture d'écran_20221109_135207](https://user-images.githubusercontent.com/92374656/200845995-5a51e272-dd9c-4740-aa99-e2f7acf5e411.png)
+
 ![Capture d'écran_20221109_135322](https://user-images.githubusercontent.com/92374656/200845997-70cd655f-58a0-46c6-a878-17351e476e55.png)
+
 ![Capture d'écran_20221109_135654](https://user-images.githubusercontent.com/92374656/200846001-d44fd2de-67fe-4711-a6c9-c69ce4f46241.png)
+
 ![Capture d'écran_20221109_140113](https://user-images.githubusercontent.com/92374656/200846006-a98d9738-c98b-4e04-ae11-e95f24d8928c.png)
+
 ![Capture d'écran_20221109_140127](https://user-images.githubusercontent.com/92374656/200846007-184bdf7e-90dc-4085-ac27-77e607688f7a.png)
+
 ![Capture d'écran_20221109_140147](https://user-images.githubusercontent.com/92374656/200846008-4c6b9e95-3e3f-4dd1-a771-8410c147d3a8.png)
+
 ![Capture d'écran_20221109_140232](https://user-images.githubusercontent.com/92374656/200846011-ff2cd7aa-d69e-4161-8e7f-426ccd2eecb2.png)
+
 ![Capture d'écran_20221109_140308](https://user-images.githubusercontent.com/92374656/200846012-f52bfb9b-6027-4bb5-b154-ece9a163bdc3.png)
+
 ![Capture d'écran_20221109_140331](https://user-images.githubusercontent.com/92374656/200846015-b0a36645-e656-419e-8348-1f5571a37425.png)
+
 ![Capture d'écran_20221109_140436](https://user-images.githubusercontent.com/92374656/200846016-18c693aa-76af-4877-a580-83e99d005def.png)
+
 ![Capture d'écran_20221109_140443](https://user-images.githubusercontent.com/92374656/200846018-58a0ceb0-5b5b-488e-b20e-564ad0386dd1.png)
 
+## 3. Configuration d’un Domain Controller sur Windows Server
 
-## 3. Gestion de l'AD avec la console ADUC
+Après l'installation du serveur Windows , vous devez configurer le contrôleur de domain:
+Installation de l' « Active Directory Domain Services »:
+
+![image](https://user-images.githubusercontent.com/71373221/204136610-d918ec4c-a12b-4d66-a609-07ce5fe89af7.png)
+
+2
+
+![image](https://user-images.githubusercontent.com/71373221/204136676-0ae88007-d07f-404b-bbe8-f2567eb4bafb.png)
+
+3
+
+![image](https://user-images.githubusercontent.com/71373221/204136692-acb078b6-d1e5-47ce-a5da-7b09bb455d6e.png)
+
+4
+
+![image](https://user-images.githubusercontent.com/71373221/204136707-b91cce7e-f0e4-4b17-ac68-8ee08a985ef5.png)
+
+5
+
+![image](https://user-images.githubusercontent.com/71373221/204136712-0d8e2e31-0aaf-446b-9bcf-42c19d8cf432.png)
+
+6
+
+![image](https://user-images.githubusercontent.com/71373221/204136723-1a6d8563-a052-46d9-b4b1-aa6b778cc1f2.png)
+
+7
+
+![image](https://user-images.githubusercontent.com/71373221/204136736-7076a015-88fd-4e5f-915b-df70e7cbd55c.png)
+
+8
+
+![image](https://user-images.githubusercontent.com/71373221/204136749-9ec639ae-cf05-402b-a326-7328e351aed2.png)
+
+9
+
+![image](https://user-images.githubusercontent.com/71373221/204136753-ed32585f-9216-4fe3-a924-e87eecab6077.png)
+
+Promouvoir le serveur en tant que domain controller :
+
+![image](https://user-images.githubusercontent.com/71373221/204136764-1d3ab927-5d47-409b-8df7-73c4a6994a9d.png)
+
+11
+
+![image](https://user-images.githubusercontent.com/71373221/204136777-ec38568e-485a-4729-8eeb-3d8126e3bce2.png)
+
+12
+
+![image](https://user-images.githubusercontent.com/71373221/204136813-41b51d64-68a0-46d9-88e2-ae448e229dc1.png)
+
+Redemarrer le serveur
+
+
+13. Testez pour vérifier l'installation du contrôleur de domain
+
+
+![image](https://user-images.githubusercontent.com/71373221/204136822-ecffaefe-32b6-44aa-a9e3-39a0bed63331.png)
+
+14
+
+![image](https://user-images.githubusercontent.com/71373221/204136834-2bb1f21a-81b3-4e12-8fbd-61c44b703477.png)
+
+15.
+## 4. Gestion de l'AD avec la console ADUC
+ Gestion de l'AD, ajout des nouvelles OU (utilisateurs, groupes, ordinateurs)
+
+![image](https://user-images.githubusercontent.com/71373221/204136841-36670706-64d1-46df-b202-18fdecfade2f.png)
+
+16
+
+![image](https://user-images.githubusercontent.com/71373221/204136857-bf204572-a307-4e7a-89cc-11d7702d6f61.png)
+
+17
+
+![image](https://user-images.githubusercontent.com/71373221/204136869-66994b97-0a48-4379-9a4b-06cad60aa931.png)
+
+18
+
+![image](https://user-images.githubusercontent.com/71373221/204136875-a0b685c3-e02a-4aa1-b8a8-f0dbd961f60e.png)
+
+19
+
+![image](https://user-images.githubusercontent.com/71373221/204136882-8162295a-266e-43d1-8c0a-5a69b6b4642d.png)
+
+20. Création d'un utilisateur dans l'OU
+
+![image](https://user-images.githubusercontent.com/71373221/204136886-f57b2670-117f-4672-a705-a31471aae8d6.png)
+
+21
+
+![image](https://user-images.githubusercontent.com/71373221/204136894-8fcb310b-244f-49a2-ace5-f28f5adaa1d2.png)
+
+22.Création d'un groupe
+
+![image](https://user-images.githubusercontent.com/71373221/204136904-53df71ae-8a2c-435c-961c-69ac6f818678.png)
+
+23
+
+![image](https://user-images.githubusercontent.com/71373221/204136910-681c4d0f-9ea1-47f3-8870-6701af928557.png)
+
+24. Ajout de notre utilisateur dans le groupe 
+
+![image](https://user-images.githubusercontent.com/71373221/204136917-330c8676-eb33-4cc5-b829-87560dcc2e2f.png)
+
+25
+
+![image](https://user-images.githubusercontent.com/71373221/204136938-bd267111-8aa1-4ba1-88d2-61742e581c0a.png)
+
+26
+
+![image](https://user-images.githubusercontent.com/71373221/204136949-737f0a5f-0c76-417d-9a46-63d83d8e464a.png)
+
