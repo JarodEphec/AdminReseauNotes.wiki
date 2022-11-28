@@ -79,7 +79,18 @@ Maintenant, nous allons changer la date et l'heure. Cette étape est importante 
 
 ![Capture d'écran_20221109_142101](https://user-images.githubusercontent.com/92374656/200845975-4756d696-d1b4-4159-a58c-168835fd2762.png)
 
-![Capture d'écran_20221109_142119](https://user-images.githubusercontent.com/92374656/200845977-9f157902-7611-4999-9fb6-d95fb339c0e3.png)  
+![Capture d'écran_20221109_142119](https://user-images.githubusercontent.com/92374656/200845977-9f157902-7611-4999-9fb6-d95fb339c0e3.png) 
+Ensuite, nous allons mettre une adresse IP sur la machine. Pour cela, on va dans les paramètres et dans l'onglet **Network and Internet**.   
+![image](https://user-images.githubusercontent.com/93135833/204387566-3530abc8-276e-4946-ba62-0e71cf55fb3a.png)  
+On clique sur **Show available networks** et on arrive sur cette fenêtre: 
+![image](https://user-images.githubusercontent.com/93135833/204387842-7191f07f-66fd-4bee-b41d-d00a028ba867.png)  
+On fait un clic droit et on va dans **Properties**.  
+![image](https://user-images.githubusercontent.com/93135833/204387958-21611cac-534e-4f02-985b-df08eb1276c5.png)  
+Puis ici, on sélectionne le **Internet Protocol Version 4** et on clique sur **Properties**.  
+![image](https://user-images.githubusercontent.com/93135833/204388155-b8fdae71-7063-4839-99fc-4caff484f8b8.png)  
+Finalement, nous entrons les bonnes valeurs pour l'ip statique.  
+![image](https://user-images.githubusercontent.com/93135833/204388262-52fc4484-665f-4e95-b98c-a6525604beaa.png)  
+ 
 Maintenant, nous allons installer les VMWare Tools pour améliorer les performances de la machine virtuelle.  
 ![Capture d'écran_20221109_140113](https://user-images.githubusercontent.com/92374656/200846006-a98d9738-c98b-4e04-ae11-e95f24d8928c.png)  
 Pour ce faire, nous avons cliqué sur la boite de dialogue en bleu disant que les VMware Tools ne sont pas installés sur cette machine.  
