@@ -1,13 +1,12 @@
-Photos:
-
-
-
-Texte:
-
-
 # Labo 4
 
 ## 1. Prérequis
+### Modifiez votre vswitch pour autoriser les trois stratégies de sécurité
+Nous pouvons voir que, de base, les stratégies de sécurité ne sont pas activé ce qui n'est pas bon.  
+![image](https://user-images.githubusercontent.com/93135833/204386591-8d460ae6-a4ff-4193-8dd1-c75044b1c7fa.png)  
+Nous cliquons donc sur **Modifier les paramètres et nous acceptons les 3 stratégies.  
+![image](https://user-images.githubusercontent.com/93135833/204386719-cc739158-1217-4585-bd0a-f55c82a4caf1.png)  
+
 
 ## 2. Installation d'un Domain contrôler sur un windows server
 ### Changer en mode trunk
