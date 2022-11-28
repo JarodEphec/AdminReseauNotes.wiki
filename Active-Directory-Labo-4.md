@@ -1,6 +1,5 @@
-# Labo 4
 
-## But du labo
+# But du labo
 
 Le but de ce labo est de créer un Domain Contrôler (DC) et d'y installer un Active Directory (AD). Nous ferons cette installation sur un Windows server et mettrons en place plusieurs fonctionnalités sur cet AD : DNS, HTTP, ... Nous testerons ensuite si l'AD est fonctionnel en se connectant sur une VM avec un compte utilisateur administrateur stocké dans celui-ci.
 
@@ -8,7 +7,7 @@ Si certains termes vous sont inconnus ou que vous avez besoin d'explications con
 
 Les explications sont la plupart du temps accompagnées de captures d'écran explicatives. Elles ont très souvent été dissimulées pour ne pas encombrer le document. Pour les consulter, cliquez sur l'appareil photo (📷).
 
-## Prérequis
+# Prérequis
 
 Sur l'ESX du prof il y a toutes les VM contenant les ESX des différents groupes. Ces VM ont un accès au port groups en mode accès. Cela va poser problème car on utilisera deux port groups : 
 - port group 101 pour le management network
@@ -21,7 +20,7 @@ Voici un schéma reprenant la structure de l'ESX du prof et un de nos ESX :
 // Schéma à faire
 
 
-### 1. Changer le mode d'accès en mode trunk.
+## 1. Changer le mode d'accès en mode trunk.
 
 a) Dans vcenter, aller sur les machines virtuelles hébergent les ESX. 
 
@@ -42,7 +41,7 @@ d) Sélectionner le réseau "EsxStudents". C'est un Port Group  déjà configur�
 <br>
 </details> 
 
-### 2. Mettre le Management Network des hôtes ESX dans le Port Group 101.
+## 2. Mettre le Management Network des hôtes ESX dans le Port Group 101.
 
 C'est normalement déjà le cas par défaut. Mais si ça ne l'est pas, sur l'ESX : 
 
@@ -66,7 +65,7 @@ d) Modifier l'ID du VLAN et y mettre 101.
 <br>
 </details> 
 
-### 3. Créer un Port Group "ServersStudents" sur les hôtes ESX pour accueillir les VM. Il aura comme VLAN ID 103.
+## 3. Créer un Port Group "ServersStudents" sur les hôtes ESX pour accueillir les VM. Il aura comme VLAN ID 103.
 
 a) Aller dans le menu "Mise en réseau" dans le menu à droite.
 
@@ -74,7 +73,7 @@ b) Soit on supprimes le Port Group "VM network" et on recrée un Port Group "Ser
  
 
 
-### 4. Configurer le vswitch.
+## 4. Configurer le vswitch.
 
 Nous devons dans les vswitch des ESX autoriser les trois stratégies de sécurité : 
 - Mode Promiscuité
@@ -106,8 +105,8 @@ d) Accepter les trois (toutes) stratégies. Enregistrer les modifications.
 
 
 
-## 2. Installation d'un Domain contrôler sur un Windows server
-### Installation de la machine Windows Server
+# Installation d'un Domain contrôler sur un Windows server
+## Installation de la machine Windows Server
 Tout d'abord, il faut créer la nouvelle VM dans laquelle il y aura Windows Server 2022 (qui servira comme AD). Pour cela, on va dans un des deux ESXi. Une fois dedans, on fait un clic droit sur **Machine virtuelle** et on clique sur **Créer/Enregistrer une VM**.
 ![Capture d'écran_20221109_134814](https://user-images.githubusercontent.com/92374656/200834520-b77ee612-bab8-4e13-93b9-6e76637684dd.png)  
 Ensuite, on met différentes informations.
