@@ -89,16 +89,18 @@ Sur le menu déroulant qui apparait, nous avons cliqué sur **SE invité** puis 
 Ensuite, nous retournons dans le Windows Server. Dans l'explorateur Windows, nous pouvons à présent voir que le lecteur DVD contient les VMWare Tools. Nous double cliquons sur le lecteur DVD et l'installation se lance.  
 
 ![Capture d'écran_20221109_140147](https://user-images.githubusercontent.com/92374656/200846008-4c6b9e95-3e3f-4dd1-a771-8410c147d3a8.png)  
-Une boite de dialogue s'ouvre, nous souhaitant la bienvenue, nous avons cliqué sur **Suivant**.  
+Une boite de dialogue s'ouvre, nous souhaitant la bienvenue. Nous cliquons sur **Suivant**.  
 
-![Capture d'écran_20221109_140232](https://user-images.githubusercontent.com/92374656/200846011-ff2cd7aa-d69e-4161-8e7f-426ccd2eecb2.png)
+![Capture d'écran_20221109_140232](https://user-images.githubusercontent.com/92374656/200846011-ff2cd7aa-d69e-4161-8e7f-426ccd2eecb2.png)  
+Nous sélectionnons l'installation **typique** car c'est celle qui est conseillé. Puis, nous cliquons sur **Suivant**.  
 
-![Capture d'écran_20221109_140308](https://user-images.githubusercontent.com/92374656/200846012-f52bfb9b-6027-4bb5-b154-ece9a163bdc3.png)
+![Capture d'écran_20221109_140308](https://user-images.githubusercontent.com/92374656/200846012-f52bfb9b-6027-4bb5-b154-ece9a163bdc3.png)  
+L'installation se fait.  
 
-![Capture d'écran_20221109_140331](https://user-images.githubusercontent.com/92374656/200846015-b0a36645-e656-419e-8348-1f5571a37425.png)
-
-![Capture d'écran_20221109_140436](https://user-images.githubusercontent.com/92374656/200846016-18c693aa-76af-4877-a580-83e99d005def.png)
-
+![Capture d'écran_20221109_140331](https://user-images.githubusercontent.com/92374656/200846015-b0a36645-e656-419e-8348-1f5571a37425.png)  
+Et avec de la chance, tout se passe bien et l'installation se termine.  
+![Capture d'écran_20221109_140436](https://user-images.githubusercontent.com/92374656/200846016-18c693aa-76af-4877-a580-83e99d005def.png)  
+Pour finir, nous redémarrons le système pour que les modifications puissent s'appliquer.  
 ![Capture d'écran_20221109_140443](https://user-images.githubusercontent.com/92374656/200846018-58a0ceb0-5b5b-488e-b20e-564ad0386dd1.png)
 
 ## 3. Configuration d’un Domain Controller sur Windows Server
