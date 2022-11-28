@@ -4,7 +4,7 @@
 
 Le but de ce labo est de créer un Domain Contrôler (DC) et d'y installer un Active Directory (AD). Nous ferons cette installation sur un Windows server et mettrons en place plusieurs fonctionnalités sur cet AD : DNS, HTTP, ... Nous testerons ensuite si l'AD est fonctionnel en se connectant sur une VM avec un compte utilisateur administrateur stocké dans celui-ci.
 
-Si certains termes vous sont inconnus ou que vous avez besoin d'explications concernant certaines manipulations n'hésitez pas à parcourir les rapports des labos précédents ou la (page des synthèses)[https://github.com/JarodEphec/AdminReseauNotes/wiki/Synthèses] qui regroupe différentes explications.
+Si certains termes vous sont inconnus ou que vous avez besoin d'explications concernant certaines manipulations n'hésitez pas à parcourir les rapports des labos précédents ou la [page des synthèses](https://github.com/JarodEphec/AdminReseauNotes/wiki/Synthèses) qui regroupe différentes explications.
 
 Les explications sont la plupart du temps accompagnées de captures d'écran explicatives. Elles ont très souvent été dissimulées pour ne pas encombrer le document. Pour les consulter, cliquez sur l'appareil photo (📷).
 
@@ -17,9 +17,10 @@ Sur l'ESX du prof il y a toutes les VM contenant les ESX des différents groupes
 Il faut donc changer le mode d'accès en mode trunk et configurer le vswitch pour permettre la communication vers et depuis l'extérieur à l'AD et aux différentes machines virtuelles.
 
 Voici un schéma reprenant la structure de l'ESX du prof et un de nos ESX : 
+
 // Schéma à faire
 
-Différentes étapes : 
+
 ### 1. Changer le mode d'accès en mode trunk.
 
 a) Dans vcenter, aller sur les machines virtuelles hébergent les ESX. 
