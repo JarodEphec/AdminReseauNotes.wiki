@@ -81,12 +81,15 @@ Maintenant, nous allons changer la date et l'heure. Cette étape est importante 
 ![Capture d'écran_20221109_142101](https://user-images.githubusercontent.com/92374656/200845975-4756d696-d1b4-4159-a58c-168835fd2762.png)
 
 ![Capture d'écran_20221109_142119](https://user-images.githubusercontent.com/92374656/200845977-9f157902-7611-4999-9fb6-d95fb339c0e3.png)  
+Maintenant, nous allons installer les VMWare Tools pour améliorer les performances de la machine virtuelle.  
+![Capture d'écran_20221109_140113](https://user-images.githubusercontent.com/92374656/200846006-a98d9738-c98b-4e04-ae11-e95f24d8928c.png)  
+Pour ce faire, nous avons cliqué sur la boite de dialogue en bleu disant que les VMware Tools ne sont pas installés sur cette machine.  
+Sur le menu déroulant qui apparait, nous avons cliqué sur **SE invité** puis **Installer VMware Tools**.  
+![Capture d'écran_20221109_140127](https://user-images.githubusercontent.com/92374656/200846007-184bdf7e-90dc-4085-ac27-77e607688f7a.png)  
+Ensuite, nous retournons dans le Windows Server. Dans l'explorateur Windows, nous pouvons à présent voir que le lecteur DVD contient les VMWare Tools. Nous double cliquons sur le lecteur DVD et l'installation se lance.  
 
-![Capture d'écran_20221109_140113](https://user-images.githubusercontent.com/92374656/200846006-a98d9738-c98b-4e04-ae11-e95f24d8928c.png)
-
-![Capture d'écran_20221109_140127](https://user-images.githubusercontent.com/92374656/200846007-184bdf7e-90dc-4085-ac27-77e607688f7a.png)
-
-![Capture d'écran_20221109_140147](https://user-images.githubusercontent.com/92374656/200846008-4c6b9e95-3e3f-4dd1-a771-8410c147d3a8.png)
+![Capture d'écran_20221109_140147](https://user-images.githubusercontent.com/92374656/200846008-4c6b9e95-3e3f-4dd1-a771-8410c147d3a8.png)  
+Une boite de dialogue s'ouvre, nous souhaitant la bienvenue, nous avons cliqué sur **Suivant**.  
 
 ![Capture d'écran_20221109_140232](https://user-images.githubusercontent.com/92374656/200846011-ff2cd7aa-d69e-4161-8e7f-426ccd2eecb2.png)
 
@@ -100,8 +103,7 @@ Maintenant, nous allons changer la date et l'heure. Cette étape est importante 
 
 ## 3. Configuration d’un Domain Controller sur Windows Server
 
-Après l'installation du serveur Windows , vous devez configurer le contrôleur de domain:
-Installation de l' « Active Directory Domain Services »:
+Après l'installation du serveur Windows, nous devons configurer le contrôleur de domaine.  
 
 ![image](https://user-images.githubusercontent.com/71373221/204136610-d918ec4c-a12b-4d66-a609-07ce5fe89af7.png)
 
