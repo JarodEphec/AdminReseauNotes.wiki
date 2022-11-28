@@ -1,14 +1,6 @@
 # Labo 4
 
 ## 1. Prérequis
-### Modifiez votre vswitch pour autoriser les trois stratégies de sécurité
-Nous pouvons voir que, de base, les stratégies de sécurité ne sont pas activé ce qui n'est pas bon.  
-![image](https://user-images.githubusercontent.com/93135833/204386591-8d460ae6-a4ff-4193-8dd1-c75044b1c7fa.png)  
-Nous cliquons donc sur **Modifier les paramètres et nous acceptons les 3 stratégies.  
-![image](https://user-images.githubusercontent.com/93135833/204386719-cc739158-1217-4585-bd0a-f55c82a4caf1.png)  
-
-
-## 2. Installation d'un Domain contrôler sur un windows server
 ### Changer en mode trunk
 Nous devons changer le mode car sans ça on ne sait pas faire communiquer l'AD à Internet. Pour cela, allez sur l'ESX (ici ESX-L1.3-1) et cliquez sur **Action**.
 <img width="945" alt="Capture d’écran 2022-11-08 à 17 30 17" src="https://user-images.githubusercontent.com/94830560/200626099-20e74e13-7a29-455c-b8f4-20c13fe66e27.png">
@@ -19,8 +11,16 @@ Cliquez sur **Modifier les paramètres** et allez dans l'adaptateur réseau 1 po
 
 Puis, il faut sélectionner le **EsxStudents**. C'est un réseau mis en mode trunk.
 
-<img width="931" alt="Capture d’écran 2022-11-08 à 17 30 52" src="https://user-images.githubusercontent.com/94830560/200626120-9fd81e94-ad17-420f-8590-8e692a043313.png">
+<img width="931" alt="Capture d’écran 2022-11-08 à 17 30 52" src="https://user-images.githubusercontent.com/94830560/200626120-9fd81e94-ad17-420f-8590-8e692a043313.png">  
 
+### Modifiez votre vswitch pour autoriser les trois stratégies de sécurité
+Nous pouvons voir que, de base, les stratégies de sécurité ne sont pas activé ce qui n'est pas bon.  
+![image](https://user-images.githubusercontent.com/93135833/204386591-8d460ae6-a4ff-4193-8dd1-c75044b1c7fa.png)  
+Nous cliquons donc sur **Modifier les paramètres** et nous acceptons les 3 stratégies.  
+![image](https://user-images.githubusercontent.com/93135833/204386719-cc739158-1217-4585-bd0a-f55c82a4caf1.png)  
+
+
+## 2. Installation d'un Domain contrôler sur un Windows server
 ### Installation de la machine Windows Server
 Tout d'abord, il faut créer la nouvelle VM dans laquelle il y aura Windows Server 2022 (qui servira comme AD). Pour cela, on va dans un des deux ESXi. Une fois dedans, on fait un clic droit sur **Machine virtuelle** et on clique sur **Créer/Enregistrer une VM**.
 ![Capture d'écran_20221109_134814](https://user-images.githubusercontent.com/92374656/200834520-b77ee612-bab8-4e13-93b9-6e76637684dd.png)  
