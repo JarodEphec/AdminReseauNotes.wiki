@@ -6,7 +6,7 @@ Le but de ce labo est de créer un Domain Contrôler (DC) et d'y installer un Ac
 
 Si certains termes vous sont inconnus ou que vous avez besoin d'explications concernant certaines manipulations n'hésitez pas à parcourir les rapports des labos précédents ou la (page des synthèses)[https://github.com/JarodEphec/AdminReseauNotes/wiki/Synthèses] qui regroupe différentes explications.
 
-Les explications sont la plupart du temps accompagnées de captures d'écran explicatives. Elles ont très souvent été dissimulées pour ne pas encombrer le document. Pour les consulter, cliquer  .......
+Les explications sont la plupart du temps accompagnées de captures d'écran explicatives. Elles ont très souvent été dissimulées pour ne pas encombrer le document. Pour les consulter, cliquez sur l'appareil photo (📷).
 
 ## Prérequis
 
@@ -30,7 +30,16 @@ c) Au niveau de "Adaptateur virtuel" dérouler les choix et cliquer sur "Parcour
 
 d) Sélectionner le réseau "EsxStudents". C'est un Port Group  déjà configuré en trunk par le prof.
 
-// images déroulantes 
+<details>
+<summary>  <h1>📷</h1> </summary>
+<br>
+<img width="945" alt="Capture d’écran 2022-11-08 à 17 30 17" src="https://user-images.githubusercontent.com/94830560/200626099-20e74e13-7a29-455c-b8f4-20c13fe66e27.png">
+<br>
+<img width="964" alt="Capture d’écran 2022-11-08 à 17 30 29" src="https://user-images.githubusercontent.com/94830560/200626456-a72cd4c1-b388-40d1-888e-19f0ba5c6acf.png">
+<br>
+<img width="931" alt="Capture d’écran 2022-11-08 à 17 30 52" src="https://user-images.githubusercontent.com/94830560/200626120-9fd81e94-ad17-420f-8590-8e692a043313.png"> 
+<br>
+</details> 
 
 ### 2. Mettre le Management Network des hôtes ESX dans le Port Group 101.
 
@@ -45,7 +54,11 @@ c) Cliquer sur "Actions", puis "Modifier les paramètres".
 d) Modifier l'ID du VLAN et y mettre 101.
 
 
-// images déroulantes
+<details>
+<summary>  <h1>📷</h1> </summary>
+<br>
+...
+</details> 
 
 ### 3. Créer un Port Group "ServersStudents" sur les hôtes ESX pour accueillir les VM. Il aura comme VLAN ID 103.
 
@@ -75,29 +88,17 @@ c) Cliquer sur "Modifier les paramètres" et cliquer sur "Sécurité" pour déro
 d) Accepter les trois (toutes) stratégies. Enregistrer les modifications.
 
 
-// images déroulantes
-
-
-
-
-## 1. Prérequis
-### Changer en mode trunk
-Nous devons changer le mode car sans ça on ne sait pas faire communiquer l'AD à Internet. Pour cela, allez sur l'ESX (ici ESX-L1.3-1) et cliquez sur **Action**.
-<img width="945" alt="Capture d’écran 2022-11-08 à 17 30 17" src="https://user-images.githubusercontent.com/94830560/200626099-20e74e13-7a29-455c-b8f4-20c13fe66e27.png">
-
-Cliquez sur **Modifier les paramètres** et allez dans l'adaptateur réseau 1 pour le changer (de base, il est sur **Infrastructure**).
-
-<img width="964" alt="Capture d’écran 2022-11-08 à 17 30 29" src="https://user-images.githubusercontent.com/94830560/200626456-a72cd4c1-b388-40d1-888e-19f0ba5c6acf.png">
-
-Puis, il faut sélectionner le **EsxStudents**. C'est un réseau mis en mode trunk.
-
-<img width="931" alt="Capture d’écran 2022-11-08 à 17 30 52" src="https://user-images.githubusercontent.com/94830560/200626120-9fd81e94-ad17-420f-8590-8e692a043313.png">  
-
-### Modifiez votre vswitch pour autoriser les trois stratégies de sécurité
-Nous pouvons voir que, de base, les stratégies de sécurité ne sont pas activé ce qui n'est pas bon.  
+<details>
+<summary>  <h1>📷</h1> </summary>
+<br>
+<img width="1533" alt="Capture d’écran 2022-11-29 à 00 41 34" src="https://user-images.githubusercontent.com/94830560/204403741-5043e32f-c044-4435-8cc1-3c35d5995bae.png">
+<br>
 ![image](https://user-images.githubusercontent.com/93135833/204386591-8d460ae6-a4ff-4193-8dd1-c75044b1c7fa.png)  
-Nous cliquons donc sur **Modifier les paramètres** et nous acceptons les 3 stratégies.  
-![image](https://user-images.githubusercontent.com/93135833/204386719-cc739158-1217-4585-bd0a-f55c82a4caf1.png)  
+<br>
+![image](https://user-images.githubusercontent.com/93135833/204386719-cc739158-1217-4585-bd0a-f55c82a4caf1.png) 
+
+</details> 
+
 
 
 ## 2. Installation d'un Domain contrôler sur un Windows server
