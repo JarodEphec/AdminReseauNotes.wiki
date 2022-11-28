@@ -59,12 +59,11 @@ Puis l'installation se fait.
 ![Capture d'écran_20221109_133920](https://user-images.githubusercontent.com/92374656/200833444-f0687ef2-3463-497a-90f0-53a535355d39.png)  
 
 ![Capture d'écran_20221109_133926](https://user-images.githubusercontent.com/92374656/200833446-41f50254-6b05-4387-9dab-c1aac89480b2.png)   
+
+![Capture d'écran_20221109_135207](https://user-images.githubusercontent.com/92374656/200845995-5a51e272-dd9c-4740-aa99-e2f7acf5e411.png)  
 Il nous demande de créer un utilisateur. Ici nous créons l'utilisateur **Administrator**. 
-![Capture d'écran_20221109_142237](https://user-images.githubusercontent.com/92374656/200845992-d7f5e124-3e5f-4907-a883-48d7d9c51f54.png)
-
-![Capture d'écran_20221109_135207](https://user-images.githubusercontent.com/92374656/200845995-5a51e272-dd9c-4740-aa99-e2f7acf5e411.png)
-
 ![Capture d'écran_20221109_135322](https://user-images.githubusercontent.com/92374656/200845997-70cd655f-58a0-46c6-a878-17351e476e55.png)
+![Capture d'écran_20221109_135654](https://user-images.githubusercontent.com/92374656/200846001-d44fd2de-67fe-4711-a6c9-c69ce4f46241.png)  
 Une fois que tout est installé, nous allons changer le nom du PC. Pour cela, nous faisons un clic droit sur la barre de tâches et nous cliquons sur **System**.  
 ![Capture d'écran_20221109_141221](https://user-images.githubusercontent.com/92374656/200845954-213c4399-6fdf-4aa5-a195-2aeb1526458c.png)   
 
@@ -82,10 +81,6 @@ Maintenant, nous allons changer la date et l'heure. Cette étape est importante 
 ![Capture d'écran_20221109_142101](https://user-images.githubusercontent.com/92374656/200845975-4756d696-d1b4-4159-a58c-168835fd2762.png)
 
 ![Capture d'écran_20221109_142119](https://user-images.githubusercontent.com/92374656/200845977-9f157902-7611-4999-9fb6-d95fb339c0e3.png)  
-
-
-
-![Capture d'écran_20221109_135654](https://user-images.githubusercontent.com/92374656/200846001-d44fd2de-67fe-4711-a6c9-c69ce4f46241.png)
 
 ![Capture d'écran_20221109_140113](https://user-images.githubusercontent.com/92374656/200846006-a98d9738-c98b-4e04-ae11-e95f24d8928c.png)
 
