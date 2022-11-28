@@ -57,7 +57,12 @@ d) Modifier l'ID du VLAN et y mettre 101.
 <details>
 <summary>  <h1>📷</h1> </summary>
 <br>
-...
+<img width="1531" alt="Capture d’écran 2022-11-29 à 00 44 02" src="https://user-images.githubusercontent.com/94830560/204403993-3416d36e-0392-45da-8574-b9f91f625562.png">
+<br>
+<img width="555" alt="Capture d’écran 2022-11-29 à 00 44 47" src="https://user-images.githubusercontent.com/94830560/204404084-950d06b1-a08a-45d9-aa9f-1f9d6c114fa0.png">
+<br>
+<img width="792" alt="Capture d’écran 2022-11-29 à 00 45 17" src="https://user-images.githubusercontent.com/94830560/204404132-895b880e-7493-4413-a1dd-e64f06013bba.png">
+<br>
 </details> 
 
 ### 3. Créer un Port Group "ServersStudents" sur les hôtes ESX pour accueillir les VM. Il aura comme VLAN ID 103.
