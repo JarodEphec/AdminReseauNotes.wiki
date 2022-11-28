@@ -1,5 +1,85 @@
 # Labo 4
 
+## But du labo
+
+Le but de ce labo est de créer un Domain Contrôler (DC) et d'y installer un Active Directory (AD). Nous ferons cette installation sur un Windows server et mettrons en place plusieurs fonctionnalités sur cet AD : DNS, HTTP, ... Nous testerons ensuite si l'AD est fonctionnel en se connectant sur une VM avec un compte utilisateur administrateur stocké dans celui-ci.
+
+Si certains termes vous sont inconnus ou que vous avez besoin d'explications concernant certaines manipulations n'hésitez pas à parcourir les rapports des labos précédents ou la (page des synthèses)[https://github.com/JarodEphec/AdminReseauNotes/wiki/Synthèses] qui regroupe différentes explications.
+
+Les explications sont la plupart du temps accompagnées de captures d'écran explicatives. Elles ont très souvent été dissimulées pour ne pas encombrer le document. Pour les consulter, cliquer  .......
+
+## Prérequis
+
+Sur l'ESX du prof il y a toutes les VM contenant les ESX des différents groupes. Ces VM ont un accès au port groups en mode accès. Cela va poser problème car on utilisera deux port groups : 
+- port group 101 pour le management network
+- port Group 103 pour les différentes machines virtuelles sur notre ESX
+
+Il faut donc changer le mode d'accès en mode trunk et configurer le vswitch pour permettre la communication vers et depuis l'extérieur à l'AD et aux différentes machines virtuelles.
+
+Voici un schéma reprenant la structure de l'ESX du prof et un de nos ESX : 
+// Schéma à faire
+
+Différentes étapes : 
+### 1. Changer le mode d'accès en mode trunk.
+
+a) Dans vcenter, aller sur les machines virtuelles hébergent les ESX. 
+
+b) Cliquer sur "Actions", ensuite "Modifier les paramètres". 
+
+c) Au niveau de "Adaptateur virtuel" dérouler les choix et cliquer sur "Parcourir".
+
+d) Sélectionner le réseau "EsxStudents". C'est un Port Group  déjà configuré en trunk par le prof.
+
+// images déroulantes 
+
+### 2. Mettre le Management Network des hôtes ESX dans le Port Group 101.
+
+C'est normalement déjà le cas par défaut. Mais si ça ne l'est pas, sur l'ESX : 
+
+a) Aller dans le menu "Mise en réseau" dans le menu à droite.
+
+b) Cliquer sur "Management Network" dans la liste des Port Groups.
+
+c) Cliquer sur "Actions", puis "Modifier les paramètres".
+
+d) Modifier l'ID du VLAN et y mettre 101.
+
+
+// images déroulantes
+
+### 3. Créer un Port Group "ServersStudents" sur les hôtes ESX pour accueillir les VM. Il aura comme VLAN ID 103.
+
+a) Aller dans le menu "Mise en réseau" dans le menu à droite.
+
+b) Soit on supprimes le Port Group "VM network" et on recrée un Port Group "ServerStudents". Soit on modifie juste le nom et l'ID du VLAN. Pour la deuxième options, faites comme pour le point 2 et modifier le nom en plus de l'ID du VLAN.
+ 
+
+
+### 4. Configurer le vswitch.
+
+Nous devons dans les vswitch des ESX autoriser les trois stratégies de sécurité : 
+- Mode Promiscuité
+- Transmissons forgées
+- Modifications MAC
+
+// EXPLIQUER MODES ?
+
+Pour cela, sur l'ESX : 
+
+a) Aller dans le menu "Mise en réseau" dans le menu à droite.
+
+b) Aller dans l'onglet "Commutateurs virtuels" et sélectionner le vswitch déjà présent de base.
+
+c) Cliquer sur "Modifier les paramètres" et cliquer sur "Sécurité" pour dérouler les choix.
+
+d) Accepter les trois (toutes) stratégies. Enregistrer les modifications.
+
+
+// images déroulantes
+
+
+
+
 ## 1. Prérequis
 ### Changer en mode trunk
 Nous devons changer le mode car sans ça on ne sait pas faire communiquer l'AD à Internet. Pour cela, allez sur l'ESX (ici ESX-L1.3-1) et cliquez sur **Action**.
