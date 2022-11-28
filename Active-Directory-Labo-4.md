@@ -160,7 +160,7 @@ Promouvoir le serveur en tant que domain controller :
 Redemarrer le serveur
 
 
-13. Testez pour vérifier l'installation du contrôleur de domain
+13. Testez pour vérifier l'installation du contrôleur de domaine. On peut voir que les tests sont passés et que donc, tout est bien configuré.
 
 
 ![image](https://user-images.githubusercontent.com/71373221/204136822-ecffaefe-32b6-44aa-a9e3-39a0bed63331.png)
