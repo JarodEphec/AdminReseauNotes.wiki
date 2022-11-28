@@ -98,10 +98,9 @@ d) Accepter les trois (toutes) stratégies. Enregistrer les modifications.
 <br>
 <img width="1533" alt="Capture d’écran 2022-11-29 à 00 41 34" src="https://user-images.githubusercontent.com/94830560/204403741-5043e32f-c044-4435-8cc1-3c35d5995bae.png">
 <br>
-![image](https://user-images.githubusercontent.com/93135833/204386591-8d460ae6-a4ff-4193-8dd1-c75044b1c7fa.png)  
+![204386591-8d460ae6-a4ff-4193-8dd1-c75044b1c7fa](https://user-images.githubusercontent.com/94830560/204404421-c64822ed-18a8-447d-abd0-fe8acbba26f0.png)
 <br>
-![image](https://user-images.githubusercontent.com/93135833/204386719-cc739158-1217-4585-bd0a-f55c82a4caf1.png) 
-
+![204386719-cc739158-1217-4585-bd0a-f55c82a4caf1](https://user-images.githubusercontent.com/94830560/204404444-c7b2195d-e368-418e-a706-6228cc727410.png)
 </details> 
 
 
