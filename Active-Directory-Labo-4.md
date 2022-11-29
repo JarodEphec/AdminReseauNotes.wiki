@@ -289,7 +289,7 @@ Sur le panneau de configuration de la VM de l'interface web ESX, se trouve un me
 
 Après l'installation du serveur Windows, nous devons configurer le contrôleur de domaine.
 
-Pour ce faire, depuis l'application "Server Manager" cliquez sur "Manage" > "Add Roles And Features".
+Pour ce faire, depuis l'application "Server Manager", cliquez sur "Manage" > "Add Roles And Features".
 
 ![image](https://user-images.githubusercontent.com/71373221/204136610-d918ec4c-a12b-4d66-a609-07ce5fe89af7.png)
 
@@ -297,19 +297,19 @@ Dans notre cas, sélectionnez la première option car nous voulons un "Domain Co
 
 ![image](https://user-images.githubusercontent.com/71373221/204136676-0ae88007-d07f-404b-bbe8-f2567eb4bafb.png)
 
-Dans les serveurs roles choissez DNS Server car un DC est toujours un DNS et cliquez sur suivant.
+Dans les serveurs rôles, choisissez DNS Server car un DC est toujours un DNS et cliquez sur suivant.
 
 ![image](https://user-images.githubusercontent.com/71373221/204136692-acb078b6-d1e5-47ce-a5da-7b09bb455d6e.png)
 
-Une fenêtre va s'ouvrir, cocher la case qui inclus les outils de management, celle-ci nous permettra de plus facilement géré le serveur DNS. Cliquez sur "Add Features". 
+Une fenêtre va s'ouvrir, cochez la case qui inclue les outils de management, ceux-ci nous permettront de plus facilement gérer le serveur DNS. Cliquez sur "Add Features". 
 
 ![image](https://user-images.githubusercontent.com/71373221/204136707-b91cce7e-f0e4-4b17-ac68-8ee08a985ef5.png)
 
-Cochez la case "Active Directory Domain Services", c'est celle-ci qui va nous permmetre de mettre en place l'Active Directory.
+Cochez la case "Active Directory Domain Services", c'est celle-ci qui va nous permettre de mettre en place l'Active Directory.
 
 ![image](https://user-images.githubusercontent.com/71373221/204136712-0d8e2e31-0aaf-446b-9bcf-42c19d8cf432.png)
 
-Une fenêtre va s'ouvrir, cocher la case qui inclus les outils de management, celle-ci nous permettra de plus facilement géré le serveur d'Active Directory. Cliquez sur "Add Features". 
+Une fenêtre va s'ouvrir, cochez la case qui inclue les outils de management, celle-ci nous permettra de plus facilement géré le serveur d'Active Directory. Cliquez sur "Add Features". 
 
 ![image](https://user-images.githubusercontent.com/71373221/204136723-1a6d8563-a052-46d9-b4b1-aa6b778cc1f2.png)
 
@@ -317,31 +317,31 @@ Cochez la case "DHCP Server", celle-ci va de paire avec le DNS dans la mise en p
 
 ![image](https://user-images.githubusercontent.com/71373221/204136736-7076a015-88fd-4e5f-915b-df70e7cbd55c.png)
 
-Dans "File and Storage Services" > "File and iSCSI Services" cochez "DFS Namespaces" et "DFS Replication". 
+Dans "File and Storage Services" > "File and iSCSI Services", cochez "DFS Namespaces" et "DFS Replication". 
 
-DFS Namespaces va nous permettre de regroupper des fichiers partager sur plusieurs machine sous le même nom de domaine.
+**DFS Namespaces** va nous permettre de regrouper des fichiers partager sur plusieurs machines sous le même nom de domaine.
 
-DFS Replication va nous permettre de répliquer les dossiers d'un serveur sur plusieurs serveurs et domaines. 
+**DFS Replication** va nous permettre de répliquer les dossiers d'un serveur sur plusieurs serveurs et domaines. 
 
 ![image](https://user-images.githubusercontent.com/71373221/204136749-9ec639ae-cf05-402b-a326-7328e351aed2.png)
 
-Cliquez sur "Next" et cette fois si nous allons pouvoir installer tout ce que nous avons coché.
+Cliquez sur "Next" et, cette fois-ci, nous allons pouvoir installer tout ce que nous avons coché.
 
 ![image](https://user-images.githubusercontent.com/71373221/204136753-ed32585f-9216-4fe3-a924-e87eecab6077.png)
 
-Promouvoir le serveur en tant que domain controller en cliquant sur le drapeaux jaune et sur "Promote server to domain controller".
+Pour promouvoir le serveur en tant que **domain controller**, cliquez sur le drapeaux jaunes et sur "Promote server to domain controller".
 
 ![image](https://user-images.githubusercontent.com/71373221/204136764-1d3ab927-5d47-409b-8df7-73c4a6994a9d.png)
 
-Nous allons a présent ajouter une forêt en lui donnant le nom de domaine principale "L1-3.lab".
+Nous allons à présent ajouter une forêt en lui donnant le nom de domaine principale "L1-3.lab".
 
 ![image](https://user-images.githubusercontent.com/71373221/204136777-ec38568e-485a-4729-8eeb-3d8126e3bce2.png)
 
-Après avoir cliquez plusieurs foix sur "Next", cliquer sur "Install".
+Après avoir cliqué plusieurs fois sur "Next", cliquez sur "Install".
 
 ![image](https://user-images.githubusercontent.com/71373221/204136813-41b51d64-68a0-46d9-88e2-ae448e229dc1.png)
 
-Redémarrer le serveur
+Redémarrez le serveur.
 
 
 Testez pour vérifier l'installation du contrôleur de domaine. On peut voir que les tests sont passés et que donc, tout est bien configuré.
@@ -360,13 +360,13 @@ Testez pour vérifier l'installation du contrôleur de domaine. On peut voir que
 
 Ajoutez ces trois "Organizational Unit" : 
 
-Utilisateurs
+* **Utilisateurs**
 
-groupes
+* **groupes**
 
-ordinateurs
+* **ordinateurs**
 
-Pour ce faire, clique droit sur le domaine > New > Organizational Unit.
+Pour ce faire, faites un clic droit sur le domaine > **New** > **Organizational Unit**.
 
 ![image](https://user-images.githubusercontent.com/71373221/204136857-bf204572-a307-4e7a-89cc-11d7702d6f61.png)
 
