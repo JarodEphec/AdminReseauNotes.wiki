@@ -344,7 +344,7 @@ Après avoir cliquez plusieurs foix sur "Next", cliquer sur "Install".
 Redémarrer le serveur
 
 
-13. Testez pour vérifier l'installation du contrôleur de domaine. On peut voir que les tests sont passés et que donc, tout est bien configuré.
+Testez pour vérifier l'installation du contrôleur de domaine. On peut voir que les tests sont passés et que donc, tout est bien configuré.
 
 
 ![image](https://user-images.githubusercontent.com/71373221/204136822-ecffaefe-32b6-44aa-a9e3-39a0bed63331.png)
@@ -358,19 +358,25 @@ Redémarrer le serveur
 
 ![image](https://user-images.githubusercontent.com/71373221/204136841-36670706-64d1-46df-b202-18fdecfade2f.png)
 
-16
+Ajoutez ces trois "Organizational Unit" : 
+
+Utilisateurs
+
+groupes
+
+ordinateurs
+
+Pour ce faire, clique droit sur le domaine > New > Organizational Unit.
 
 ![image](https://user-images.githubusercontent.com/71373221/204136857-bf204572-a307-4e7a-89cc-11d7702d6f61.png)
 
-17
 
 ![image](https://user-images.githubusercontent.com/71373221/204136869-66994b97-0a48-4379-9a4b-06cad60aa931.png)
 
-18
 
 ![image](https://user-images.githubusercontent.com/71373221/204136875-a0b685c3-e02a-4aa1-b8a8-f0dbd961f60e.png)
 
-19
+
 
 ![image](https://user-images.githubusercontent.com/71373221/204136882-8162295a-266e-43d1-8c0a-5a69b6b4642d.png)
 
