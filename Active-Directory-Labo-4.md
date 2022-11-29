@@ -73,7 +73,7 @@ Nous devons dans les vswitch des ESX autoriser les trois stratégies de sécurit
 - Transmissons forgées
 - Modifications MAC
 
-// EXPLIQUER MODES ?
+Activer ces modes permettrons aux deux VM de communiquer ensemble à travers le réseau virtuel. 
 
 Pour cela, sur l'ESX : 
 
