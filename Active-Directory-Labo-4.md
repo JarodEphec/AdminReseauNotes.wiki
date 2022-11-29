@@ -219,16 +219,26 @@ Cette étape est très importante et peut poser de gros problèmes si pas fait c
 2) Cliquer sur "Show available Networks".
 3) Faire un clique-droit sur la connexion Ethernet disponible et cliquer sur "Properties".
 4) Sélectionner "Internet Protocole Version 4" et cliquer sur "Properties".
-// image non cachée
+
+![image](https://user-images.githubusercontent.com/93135833/204388155-b8fdae71-7063-4839-99fc-4caff484f8b8.png)
+
 5) Introduire l'adresse IP en respectant le document d'adressage qui nous a été fourni.
 6) Mettre comme passerelle par défaut 10.128.3.1.
 7) Mettre comme premier choix de serveur DNS l'adresse localhost (127.0.0.1). On fait ça car l'AD servira de DNS pour le domaine qu'il gère.
-// image non cachée
+
+![image](https://user-images.githubusercontent.com/93135833/204388262-52fc4484-665f-4e95-b98c-a6525604beaa.png) 
 
 <details>
 <summary>  <h1>📷</h1> </summary>
 <br>
-accéder aux Properties de la connexion Ethernet
+accéder aux Properties de la connexion Ethernet : 
+
+  
+![image](https://user-images.githubusercontent.com/93135833/204387566-3530abc8-276e-4946-ba62-0e71cf55fb3a.png)  
+
+![image](https://user-images.githubusercontent.com/93135833/204387842-7191f07f-66fd-4bee-b41d-d00a028ba867.png)  
+
+![image](https://user-images.githubusercontent.com/93135833/204387958-21611cac-534e-4f02-985b-df08eb1276c5.png)  
 
 </details> 
 
@@ -237,7 +247,8 @@ accéder aux Properties de la connexion Ethernet
 Nous installons VMware Tools pour améliorer les performances de la machine virtuelle.
 
 Sur notre panneau de configuration de la VM sur l'ESX on a un message nous avertissant que les Tools e sont pas installés.
-// image non cachée.
+
+![Capture d'écran_20221109_140113](https://user-images.githubusercontent.com/92374656/200846006-a98d9738-c98b-4e04-ae11-e95f24d8928c.png) 
 
 1) Cliquer sur "Actions" de ce message et cliquer sur "SE invité" et ensuite "Installer VMware Tools".
 2) Sur la machine Windows server, se rendre dans l'explorateur de fichier, dans "this PC". 
@@ -249,6 +260,19 @@ Sur notre panneau de configuration de la VM sur l'ESX on a un message nous avert
 <summary>  <h1>📷</h1> </summary>
 <br>
 
+![Capture d'écran_20221109_140127](https://user-images.githubusercontent.com/92374656/200846007-184bdf7e-90dc-4085-ac27-77e607688f7a.png)  
+
+![Capture d'écran_20221109_140147](https://user-images.githubusercontent.com/92374656/200846008-4c6b9e95-3e3f-4dd1-a771-8410c147d3a8.png)  
+
+![Capture d'écran_20221109_140232](https://user-images.githubusercontent.com/92374656/200846011-ff2cd7aa-d69e-4161-8e7f-426ccd2eecb2.png)  
+
+![Capture d'écran_20221109_140308](https://user-images.githubusercontent.com/92374656/200846012-f52bfb9b-6027-4bb5-b154-ece9a163bdc3.png)   
+
+![Capture d'écran_20221109_140331](https://user-images.githubusercontent.com/92374656/200846015-b0a36645-e656-419e-8348-1f5571a37425.png)  
+ 
+![Capture d'écran_20221109_140436](https://user-images.githubusercontent.com/92374656/200846016-18c693aa-76af-4877-a580-83e99d005def.png)  
+
+![Capture d'écran_20221109_140443](https://user-images.githubusercontent.com/92374656/200846018-58a0ceb0-5b5b-488e-b20e-564ad0386dd1.png)
 
 </details> 
 
@@ -256,38 +280,11 @@ Sur notre panneau de configuration de la VM sur l'ESX on a un message nous avert
 
 
 
-Ensuite, nous allons mettre une adresse IP sur la machine. Pour cela, on va dans les paramètres et dans l'onglet **Network and Internet**.   
-![image](https://user-images.githubusercontent.com/93135833/204387566-3530abc8-276e-4946-ba62-0e71cf55fb3a.png)  
-On clique sur **Show available networks** et on arrive sur cette fenêtre: 
-![image](https://user-images.githubusercontent.com/93135833/204387842-7191f07f-66fd-4bee-b41d-d00a028ba867.png)  
-On fait un clic droit et on va dans **Properties**.  
-![image](https://user-images.githubusercontent.com/93135833/204387958-21611cac-534e-4f02-985b-df08eb1276c5.png)  
-Puis ici, on sélectionne le **Internet Protocol Version 4** et on clique sur **Properties**.  
-![image](https://user-images.githubusercontent.com/93135833/204388155-b8fdae71-7063-4839-99fc-4caff484f8b8.png)  
-Finalement, nous entrons les bonnes valeurs pour l'ip statique.  
-![image](https://user-images.githubusercontent.com/93135833/204388262-52fc4484-665f-4e95-b98c-a6525604beaa.png)  
+
  
-Maintenant, nous allons installer les VMWare Tools pour améliorer les performances de la machine virtuelle.  
-![Capture d'écran_20221109_140113](https://user-images.githubusercontent.com/92374656/200846006-a98d9738-c98b-4e04-ae11-e95f24d8928c.png)  
-Pour ce faire, nous avons cliqué sur la boite de dialogue en bleu disant que les VMware Tools ne sont pas installés sur cette machine.  
-Sur le menu déroulant qui apparait, nous avons cliqué sur **SE invité** puis **Installer VMware Tools**.  
-![Capture d'écran_20221109_140127](https://user-images.githubusercontent.com/92374656/200846007-184bdf7e-90dc-4085-ac27-77e607688f7a.png)  
-Ensuite, nous retournons dans le Windows Server. Dans l'explorateur Windows, nous pouvons à présent voir que le lecteur DVD contient les VMWare Tools. Nous double cliquons sur le lecteur DVD et l'installation se lance.  
 
-![Capture d'écran_20221109_140147](https://user-images.githubusercontent.com/92374656/200846008-4c6b9e95-3e3f-4dd1-a771-8410c147d3a8.png)  
-Une boite de dialogue s'ouvre, nous souhaitant la bienvenue. Nous cliquons sur **Suivant**.  
+ 
 
-![Capture d'écran_20221109_140232](https://user-images.githubusercontent.com/92374656/200846011-ff2cd7aa-d69e-4161-8e7f-426ccd2eecb2.png)  
-Nous sélectionnons l'installation **typique** car c'est celle qui est conseillé. Puis, nous cliquons sur **Suivant**.  
-
-![Capture d'écran_20221109_140308](https://user-images.githubusercontent.com/92374656/200846012-f52bfb9b-6027-4bb5-b154-ece9a163bdc3.png)  
-L'installation se fait.  
-
-![Capture d'écran_20221109_140331](https://user-images.githubusercontent.com/92374656/200846015-b0a36645-e656-419e-8348-1f5571a37425.png)  
-Et avec de la chance, tout se passe bien et l'installation se termine.  
-![Capture d'écran_20221109_140436](https://user-images.githubusercontent.com/92374656/200846016-18c693aa-76af-4877-a580-83e99d005def.png)  
-Pour finir, nous redémarrons le système pour que les modifications puissent s'appliquer.  
-![Capture d'écran_20221109_140443](https://user-images.githubusercontent.com/92374656/200846018-58a0ceb0-5b5b-488e-b20e-564ad0386dd1.png)
 
 ## 3. Configuration d’un Domain Controller sur Windows Server
 
