@@ -378,31 +378,32 @@ Pour ce faire, faites un clic droit sur le domaine > **New** > **Organizational 
 
 ![image](https://user-images.githubusercontent.com/71373221/204136882-8162295a-266e-43d1-8c0a-5a69b6b4642d.png)
 
-20. Création d'un utilisateur dans l'OU
+Création d'un utilisateur dans l'OU, pour ce faire, dans votre domaine, faites un clic droit sur l'organisation **utilisateurs** > **New** > **User**.
 
 ![image](https://user-images.githubusercontent.com/71373221/204136886-f57b2670-117f-4672-a705-a31471aae8d6.png)
 
-21
+Entrez les données de l'utilisateur puis "Next".
 
 ![image](https://user-images.githubusercontent.com/71373221/204136894-8fcb310b-244f-49a2-ace5-f28f5adaa1d2.png)
 
-22.Création d'un groupe
+Création d'un groupe dans l'OU, pour ce faire, dans votre domaine, faites un clic droit sur l'organisation **groupes** > **New** > **Group**.
 
 ![image](https://user-images.githubusercontent.com/71373221/204136904-53df71ae-8a2c-435c-961c-69ac6f818678.png)
 
-23
+Entrez les données du groupes puis "Ok".
 
 ![image](https://user-images.githubusercontent.com/71373221/204136910-681c4d0f-9ea1-47f3-8870-6701af928557.png)
 
-24. Ajout de notre utilisateur dans le groupe 
+Ajout de notre utilisateur dans le groupe.
+
+Pour ce faire rendez-vous dans le groupe utilisateur puis selectionnez l'utilisateur et faite un clique droit > **Add to a group**.
 
 ![image](https://user-images.githubusercontent.com/71373221/204136917-330c8676-eb33-4cc5-b829-87560dcc2e2f.png)
 
-25
+Sélectionnez le groupe > **Ok**
 
 ![image](https://user-images.githubusercontent.com/71373221/204136938-bd267111-8aa1-4ba1-88d2-61742e581c0a.png)
 
-26
 
 ![image](https://user-images.githubusercontent.com/71373221/204136949-737f0a5f-0c76-417d-9a46-63d83d8e464a.png)
 
