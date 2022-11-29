@@ -281,7 +281,7 @@ Sur le panneau de configuration de la VM de l'interface web ESX, se trouve un me
 
 </details> 
 
-# Configuration du Domain Controller sur Windows Server // pas encore réorganisé à partir d'ici
+# Configuration du Domain Controller sur Windows Server 
 
 
 
