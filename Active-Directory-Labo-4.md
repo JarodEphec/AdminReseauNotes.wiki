@@ -276,7 +276,7 @@ Sur notre panneau de configuration de la VM sur l'ESX on a un message nous avert
 
 </details> 
 
-# Configuration du Domain Controller sur Windows Server
+# Configuration du Domain Controller sur Windows Server // pas encore réorganisé à partir d'ici
 
 
 
@@ -341,7 +341,8 @@ Redemarrer le serveur
 ![image](https://user-images.githubusercontent.com/71373221/204136834-2bb1f21a-81b3-4e12-8fbd-61c44b703477.png)
 
 15.
-## 4. Gestion de l'AD avec la console ADUC
+# Gestion de l'AD avec la console ADUC
+
  Gestion de l'AD, ajout des nouvelles OU (utilisateurs, groupes, ordinateurs)
 
 ![image](https://user-images.githubusercontent.com/71373221/204136841-36670706-64d1-46df-b202-18fdecfade2f.png)
@@ -389,5 +390,7 @@ Redemarrer le serveur
 26
 
 ![image](https://user-images.githubusercontent.com/71373221/204136949-737f0a5f-0c76-417d-9a46-63d83d8e464a.png)
+
+# Test de la configuration
 
 _A. Ikram, B. Jarod, D. Alexandre et K. Kevin_
