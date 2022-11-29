@@ -317,8 +317,6 @@ Cochez la case "DHCP Server", celle-ci va de paire avec le DNS dans la mise en p
 
 ![image](https://user-images.githubusercontent.com/71373221/204136736-7076a015-88fd-4e5f-915b-df70e7cbd55c.png)
 
-Répétez la même procédure d'acceptation que les deux service précédent.
-
 Dans "File and Storage Services" > "File and iSCSI Services" cochez "DFS Namespaces" et "DFS Replication". 
 
 DFS Namespaces va nous permettre de regroupper des fichiers partager sur plusieurs machine sous le même nom de domaine.
@@ -327,23 +325,23 @@ DFS Replication va nous permettre de répliquer les dossiers d'un serveur sur pl
 
 ![image](https://user-images.githubusercontent.com/71373221/204136749-9ec639ae-cf05-402b-a326-7328e351aed2.png)
 
-9
+Cliquez sur "Next" et cette fois si nous allons pouvoir installer tout ce que nous avons coché.
 
 ![image](https://user-images.githubusercontent.com/71373221/204136753-ed32585f-9216-4fe3-a924-e87eecab6077.png)
 
-Promouvoir le serveur en tant que domain controller :
+Promouvoir le serveur en tant que domain controller en cliquant sur le drapeaux jaune et sur "Promote server to domain controller".
 
 ![image](https://user-images.githubusercontent.com/71373221/204136764-1d3ab927-5d47-409b-8df7-73c4a6994a9d.png)
 
-11
+Nous allons a présent ajouter une forêt en lui donnant le nom de domaine principale "L1-3.lab".
 
 ![image](https://user-images.githubusercontent.com/71373221/204136777-ec38568e-485a-4729-8eeb-3d8126e3bce2.png)
 
-12
+Après avoir cliquez plusieurs foix sur "Next", cliquer sur "Install".
 
 ![image](https://user-images.githubusercontent.com/71373221/204136813-41b51d64-68a0-46d9-88e2-ae448e229dc1.png)
 
-Redemarrer le serveur
+Redémarrer le serveur
 
 
 13. Testez pour vérifier l'installation du contrôleur de domaine. On peut voir que les tests sont passés et que donc, tout est bien configuré.
@@ -351,11 +349,9 @@ Redemarrer le serveur
 
 ![image](https://user-images.githubusercontent.com/71373221/204136822-ecffaefe-32b6-44aa-a9e3-39a0bed63331.png)
 
-14
 
 ![image](https://user-images.githubusercontent.com/71373221/204136834-2bb1f21a-81b3-4e12-8fbd-61c44b703477.png)
 
-15.
 # Gestion de l'AD avec la console ADUC
 
  Gestion de l'AD, ajout des nouvelles OU (utilisateurs, groupes, ordinateurs)
