@@ -276,17 +276,9 @@ Sur notre panneau de configuration de la VM sur l'ESX on a un message nous avert
 
 </details> 
 
-# Configuration du Domain Controller
+# Configuration du Domain Controller sur Windows Server
 
 
-
-
- 
-
- 
-
-
-## 3. Configuration d’un Domain Controller sur Windows Server
 
 Après l'installation du serveur Windows, nous devons configurer le contrôleur de domaine.  
 
