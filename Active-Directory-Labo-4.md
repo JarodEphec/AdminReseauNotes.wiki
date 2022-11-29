@@ -15,9 +15,7 @@ Sur l'ESX du prof il y a toutes les VM contenant les ESX des différents groupes
 
 Il faut donc changer le mode d'accès en mode trunk et configurer le vswitch pour permettre la communication vers et depuis l'extérieur à l'AD et aux différentes machines virtuelles.
 
-Voici un schéma reprenant la structure de l'ESX du prof et un de nos ESX : 
 
-// Schéma à faire
 
 
 ## 1. Changer le mode d'accès en mode trunk.
