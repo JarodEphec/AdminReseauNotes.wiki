@@ -253,7 +253,7 @@ accéder aux Properties de la connexion Ethernet :
 
 Nous installons VMware Tools pour améliorer les performances de la machine virtuelle.
 
-Sur notre panneau de configuration de la VM sur l'ESX on a un message nous avertissant que les Tools e sont pas installés.
+Sur le panneau de configuration de la VM de l'interface web ESX, se trouve un message nous avertissant que les Tools ne sont pas installés.
 
 ![Capture d'écran_20221109_140113](https://user-images.githubusercontent.com/92374656/200846006-a98d9738-c98b-4e04-ae11-e95f24d8928c.png) 
 
