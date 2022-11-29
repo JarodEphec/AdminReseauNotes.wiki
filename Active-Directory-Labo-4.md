@@ -212,6 +212,11 @@ Cette étape est très importante et peut poser de gros problèmes si pas fait c
 <br>
 
  
+![Capture d'écran_20221109_142043](https://user-images.githubusercontent.com/92374656/204506291-5cc8eadb-eccb-415b-8424-1bfb69472148.png)
+![Capture d'écran_20221109_142101](https://user-images.githubusercontent.com/92374656/204506296-7d9378f2-f94b-478e-bbd7-a94793d23357.png)
+![Capture d'écran_20221109_142119](https://user-images.githubusercontent.com/92374656/204506298-d1657618-6d34-4c21-bcc3-1f7aa446a298.png)
+![Capture d'écran_20221109_142136](https://user-images.githubusercontent.com/92374656/204506299-63e09c34-dcd2-45aa-9408-6f93c5364c06.png)
+
 
 </details> 
 
