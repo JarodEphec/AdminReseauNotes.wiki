@@ -22,13 +22,10 @@ Voici un schéma reprenant la structure de l'ESX du prof et un de nos ESX :
 
 ## 1. Changer le mode d'accès en mode trunk.
 
-a) Dans vcenter, aller sur les machines virtuelles hébergent les ESX. 
-
-b) Cliquer sur "Actions", ensuite "Modifier les paramètres". 
-
-c) Au niveau de "Adaptateur virtuel" dérouler les choix et cliquer sur "Parcourir".
-
-d) Sélectionner le réseau "EsxStudents". C'est un Port Group  déjà configuré en trunk par le prof.
+1) Dans vcenter, aller sur les machines virtuelles hébergent les ESX. 
+2) Cliquer sur "Actions", ensuite "Modifier les paramètres". 
+3) Au niveau de "Adaptateur virtuel" dérouler les choix et cliquer sur "Parcourir".
+4) Sélectionner le réseau "EsxStudents". C'est un Port Group  déjà configuré en trunk par le prof.
 
 <details>
 <summary>  <h1>📷</h1> </summary>
@@ -45,13 +42,10 @@ d) Sélectionner le réseau "EsxStudents". C'est un Port Group  déjà configur�
 
 C'est normalement déjà le cas par défaut. Mais si ça ne l'est pas, sur l'ESX : 
 
-a) Aller dans le menu "Mise en réseau" dans le menu à droite.
-
-b) Cliquer sur "Management Network" dans la liste des Port Groups.
-
-c) Cliquer sur "Actions", puis "Modifier les paramètres".
-
-d) Modifier l'ID du VLAN et y mettre 101.
+1) Aller dans le menu "Mise en réseau" dans le menu à droite.
+2) Cliquer sur "Management Network" dans la liste des Port Groups.
+3) Cliquer sur "Actions", puis "Modifier les paramètres".
+4) Modifier l'ID du VLAN et y mettre 101.
 
 
 <details>
@@ -67,9 +61,8 @@ d) Modifier l'ID du VLAN et y mettre 101.
 
 ## 3. Créer un Port Group "ServersStudents" sur les hôtes ESX pour accueillir les VM. Il aura comme VLAN ID 103.
 
-a) Aller dans le menu "Mise en réseau" dans le menu à droite.
-
-b) Soit on supprimes le Port Group "VM network" et on recrée un Port Group "ServerStudents". Soit on modifie juste le nom et l'ID du VLAN. Pour la deuxième options, faites comme pour le point 2 et modifier le nom en plus de l'ID du VLAN.
+1) Aller dans le menu "Mise en réseau" dans le menu à droite.
+2) Soit on supprimes le Port Group "VM network" et on recrée un Port Group "ServerStudents". Soit on modifie juste le nom et l'ID du VLAN. Pour la deuxième options, faites comme pour le point 2 et modifier le nom en plus de l'ID du VLAN.
  
 
 
@@ -84,13 +77,10 @@ Nous devons dans les vswitch des ESX autoriser les trois stratégies de sécurit
 
 Pour cela, sur l'ESX : 
 
-a) Aller dans le menu "Mise en réseau" dans le menu à droite.
-
-b) Aller dans l'onglet "Commutateurs virtuels" et sélectionner le vswitch déjà présent de base.
-
-c) Cliquer sur "Modifier les paramètres" et cliquer sur "Sécurité" pour dérouler les choix.
-
-d) Accepter les trois (toutes) stratégies. Enregistrer les modifications.
+1) Aller dans le menu "Mise en réseau" dans le menu à droite.
+2) Aller dans l'onglet "Commutateurs virtuels" et sélectionner le vswitch déjà présent de base.
+3) Cliquer sur "Modifier les paramètres" et cliquer sur "Sécurité" pour dérouler les choix.
+4) Accepter les trois (toutes) stratégies. Enregistrer les modifications.
 
 
 <details>
