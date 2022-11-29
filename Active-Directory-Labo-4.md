@@ -95,6 +95,114 @@ Pour cela, sur l'ESX :
 
 
 
+
+
+# Installation d'un Domain contrôler sur un Windows Server
+
+## Installation de la machine Windows server
+
+On va installer notre AD sur une machine virtuelle Windows Server 2022. Pour cela : 
+
+1) Créer une nouvelle machine virtuelle sur notre ESX. Aller dans le menu "Machines virtuelles" et cliquer sur "créer/Enregistrer une machine virtuelle".
+2) Indiquer comme :
+ - compatibilité : Machine virtuelle ESXi 7.0 U2
+ - Famille d'OS invité : Windows
+ - Version de l'OS : Microsoft Windows Server 2022 (64 bits)
+3) Au suivant panel, sélectionner le datastore 3 (que nous avons créé dans un précédent labo).
+4) Sélectionner ensuite le fichier .iso "SERVER_EVAL_x64FRE_en-us.iso" qui se trouve dans le datastore ISO.
+5) Mettre comme paramètres de matériel virtuel : 2 CPU, 2Go de Mémoire et 60 Go de stockage. Veillez également à mettre la VM dans le réseau correct (Port Group 103).
+
+Après avoir vérifié les paramètres vous pouvez terminer la création. Lancez la VM et fournissez-lui la langue d'installation, le format de temps et de monnaie et la disposition du clavier. Démarrez ensuite l'installation.
+
+6) Sélectionnez l'OS Windows server 2022 standard avec "Desktop experience". Desktop experiencee nous permets d'avoir une interface graphique pour configurer notre machine.
+// Image non cachée (choix OS)
+
+7) Lisez et acceptez les conditions d'utilisations. Sélectionnez l'emplacement d'installation de l'OS.
+8) Après avoir attendu le temps d'installation, fournissez un mot de passe pour le compte administrateur de la machine.
+
+<details>
+<summary>  <h1>📷</h1> </summary>
+<br>
+
+</details> 
+
+
+## Configuration de la machine Windows server
+
+Une fois l'installation terminée nous devons : 
+- Changer le nom de la machine
+- Modifier la date et l'heure
+- Configurer l'adresse IPv4, la passerelle par défaut et le serveur DNS
+- Installer VMWare Tools
+
+### 1. Changer le nom de la machine
+
+1) Se connecter à la machine.
+2) Faire un clique-droit sur la barre de tâches et cliquer sur "System".
+3) Dans "About", cliquer sur "Rename this PC"
+4) Mettre le nom voulu (__rem__ : Les points ne sont pas autorisés dans les noms de PC).
+
+<details>
+<summary>  <h1>📷</h1> </summary>
+<br>
+
+</details> 
+
+### 2. Modifier la date et l'heure
+
+Cette étape est très importante et peut poser de gros problèmes si pas fait correctement. L'AD utilise un système de communication sécurisée avec Kerberos. Ce système utilise un "Ticket Granting Server" (TGS) qui utilise un timeout pour jeter les demandes trop anciennes (environs 5 minutes). En configurant l'heure et la date de manière différente sur les différentes machines les requêtes seront directement jetées. 
+
+1) Dans les paramètres Windows, aller dans "Date & time".
+2) Modifier le fuseau horaire selon notre choix. On devra utiliser ce même fuseau horaire pour les autres machines.
+
+<details>
+<summary>  <h1>📷</h1> </summary>
+<br>
+
+</details> 
+
+### 3. Configurer l'adresse IPv4, la passerelle par défaut et le serveur DNS.
+
+1) Dans les paramètres Windows, aller dans "Network and Internet".
+2) Cliquer sur "Show available Networks".
+3) Faire un clique-droit sur la connexion Ethernet disponible et cliquer sur "Properties".
+4) Sélectionner "Internet Protocole Version 4" et cliquer sur "Properties".
+// image non cachée
+5) Introduire l'adresse IP en respectant le document d'adressage qui nous a été fourni.
+6) Mettre comme passerelle par défaut 10.128.3.1.
+7) Mettre comme premier choix de serveur DNS l'adresse localhost (127.0.0.1). On fait ça car l'AD servira de DNS pour le domaine qu'il gère.
+// image non cachée
+
+<details>
+<summary>  <h1>📷</h1> </summary>
+<br>
+accéder aux Properties de la connexion Ethernet
+
+</details> 
+
+### 4. Installer VMware Tools
+
+Nous installons VMware Tools pour améliorer les performances de la machine virtuelle.
+
+Sur notre panneau de configuration de la VM sur l'ESX on a un message nous avertissant que les Tools e sont pas installés.
+// image non cachée.
+
+1) Cliquer sur "Actions" de ce message et cliquer sur "SE invité" et ensuite "Installer VMware Tools".
+2) Sur la machine Windows server, se rendre dans l'explorateur de fichier, dans "this PC". 
+3) Double-cliquer sur le drive DVD VMware Tools. Ça lancera l'installation.
+4) Continuer dans l'installation et sélectionner le type d'installation **Typique**.
+5) Après avoir attendu la fin de l'installation et un message de configuration, redémarrer la machine.
+
+<details>
+<summary>  <h1>📷</h1> </summary>
+<br>
+
+
+</details> 
+
+# Configuration du Domain Controller
+
+
 # Installation d'un Domain contrôler sur un Windows server
 ## Installation de la machine Windows Server
 Tout d'abord, il faut créer la nouvelle VM dans laquelle il y aura Windows Server 2022 (qui servira comme AD). Pour cela, on va dans un des deux ESXi. Une fois dedans, on fait un clic droit sur **Machine virtuelle** et on clique sur **Créer/Enregistrer une VM**.
