@@ -396,7 +396,7 @@ Entrez les données du groupes puis "Ok".
 
 Ajout de notre utilisateur dans le groupe.
 
-Pour ce faire rendez-vous dans le groupe utilisateur puis selectionnez l'utilisateur et faite un clique droit > **Add to a group**.
+Pour ce faire rendez-vous dans le groupe utilisateur puis selectionnez l'utilisateur et faite un clic droit > **Add to a group**.
 
 ![image](https://user-images.githubusercontent.com/71373221/204136917-330c8676-eb33-4cc5-b829-87560dcc2e2f.png)
 
@@ -407,6 +407,5 @@ Sélectionnez le groupe > **Ok**
 
 ![image](https://user-images.githubusercontent.com/71373221/204136949-737f0a5f-0c76-417d-9a46-63d83d8e464a.png)
 
-# Test de la configuration
 
 _A. Ikram, B. Jarod, D. Alexandre et K. Kevin_
