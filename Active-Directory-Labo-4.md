@@ -115,14 +115,56 @@ On va installer notre AD sur une machine virtuelle Windows Server 2022. Pour cel
 Après avoir vérifié les paramètres vous pouvez terminer la création. Lancez la VM et fournissez-lui la langue d'installation, le format de temps et de monnaie et la disposition du clavier. Démarrez ensuite l'installation.
 
 6) Sélectionnez l'OS Windows server 2022 standard avec "Desktop experience". Desktop experiencee nous permets d'avoir une interface graphique pour configurer notre machine.
-// Image non cachée (choix OS)
 
-7) Lisez et acceptez les conditions d'utilisations. Sélectionnez l'emplacement d'installation de l'OS.
+![Capture d'écran_20221109_133810](https://user-images.githubusercontent.com/92374656/200833432-a535706a-cf41-4a3e-b78e-d28500638e55.png)
+
+7) Lisez et acceptez les conditions d'utilisations. Choisissez "Upgrade" et sélectionnez l'emplacement d'installation de l'OS.
 8) Après avoir attendu le temps d'installation, fournissez un mot de passe pour le compte administrateur de la machine.
 
 <details>
 <summary>  <h1>📷</h1> </summary>
 <br>
+
+
+![Capture d'écran_20221109_134814](https://user-images.githubusercontent.com/92374656/200834520-b77ee612-bab8-4e13-93b9-6e76637684dd.png)  
+
+![Capture d'écran_20221109_132900](https://user-images.githubusercontent.com/92374656/200833413-5a53f966-b527-4373-8fe3-5d2897cf98de.png)   
+**ATTENTION:**  Dans la capture c'est noté "WinClient" mais le nom est "DC-13". Ceci est une faute de notre part.  
+
+  
+![Capture d'écran_20221109_133022](https://user-images.githubusercontent.com/92374656/200833416-f30e2368-0f15-4990-b7df-3d18c6da9b2c.png)  
+
+![Capture d'écran_20221109_133435](https://user-images.githubusercontent.com/92374656/200833417-56ad97a7-d507-4551-be21-7c36ec99181f.png)  
+
+![Capture d'écran_20221109_133539](https://user-images.githubusercontent.com/92374656/200833419-6194a75d-bf85-4376-8ca8-37a4a17a3043.png)  
+
+![Capture d'écran_20221109_133547](https://user-images.githubusercontent.com/92374656/200833421-eb56c203-317e-40a4-be88-f77031af5d98.png)  
+  
+![Capture d'écran_20221109_133615](https://user-images.githubusercontent.com/92374656/200833422-a0ecd260-5019-453e-b7dd-6aab5ee41592.png)  
+  
+![Capture d'écran_20221109_133658](https://user-images.githubusercontent.com/92374656/200833427-3c9bab87-f246-458c-b769-ff1eecf35cf6.png)  
+
+![Capture d'écran_20221109_133704](https://user-images.githubusercontent.com/92374656/200833429-efa43371-e93c-4bd5-9334-f2924b147840.png)  
+
+![Capture d'écran_20221109_133718](https://user-images.githubusercontent.com/92374656/200833430-72a6f455-ef5c-409a-a3af-c8e12278ad3f.png)  
+  
+![Capture d'écran_20221109_133832](https://user-images.githubusercontent.com/92374656/200833435-4901500b-c3fd-4142-b243-33820fc8462f.png)
+
+![Capture d'écran_20221109_133844](https://user-images.githubusercontent.com/92374656/200833438-069d3ac4-09b8-4673-ad7f-d0cb8e4d57ab.png)  
+ 
+![Capture d'écran_20221109_133902](https://user-images.githubusercontent.com/92374656/200833441-1cf8f8b5-00f3-4c26-b138-053355e1138d.png)  
+
+![Capture d'écran_20221109_133913](https://user-images.githubusercontent.com/92374656/200833443-05bd1935-e3ff-42a2-b55f-9f63e3da7f24.png)  
+  
+![Capture d'écran_20221109_133920](https://user-images.githubusercontent.com/92374656/200833444-f0687ef2-3463-497a-90f0-53a535355d39.png)  
+
+![Capture d'écran_20221109_133926](https://user-images.githubusercontent.com/92374656/200833446-41f50254-6b05-4387-9dab-c1aac89480b2.png)   
+
+![Capture d'écran_20221109_135207](https://user-images.githubusercontent.com/92374656/200845995-5a51e272-dd9c-4740-aa99-e2f7acf5e411.png)  
+
+![Capture d'écran_20221109_135322](https://user-images.githubusercontent.com/92374656/200845997-70cd655f-58a0-46c6-a878-17351e476e55.png)
+
+![Capture d'écran_20221109_135654](https://user-images.githubusercontent.com/92374656/200846001-d44fd2de-67fe-4711-a6c9-c69ce4f46241.png) 
 
 </details> 
 
