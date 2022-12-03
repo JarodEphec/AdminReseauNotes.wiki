@@ -434,6 +434,38 @@ Sélectionnez **Enabled** et changez la configuration en fonction de vos besoins
 ![image](https://user-images.githubusercontent.com/93135833/205447208-0d3eed3e-7aa5-4256-bc72-3af4e50e2f59.png)  
 Finalement, vous pouvez voir que tout est bien enabled.   
 ![image](https://user-images.githubusercontent.com/93135833/205447308-25741f6a-d33d-4667-a135-e5fd87473da9.png)  
+## Changez le règlement des mots de passe sur l'AD
+Ceci peut servir pour dire, par exemple, que l'utilisateur doit changer de mot de passe tout les x jours etc...  
+Pour ce faire, allez dans l'onglet de recherche et rechercher **gpmc.msc**.  
+![image](https://user-images.githubusercontent.com/93135833/205446870-a6b0ff51-a30e-451b-bc1b-0f94dd5caf6d.png)  
+Allez ensuite dans l'option **Group Policy Management > Forest: l1-3.lab  > Domains > l1-3.lab > Default Domain Policy** et faites un clic droit pour sélectionner **Edit**:  
+![image](https://user-images.githubusercontent.com/93135833/205447768-27e2b536-8875-4f58-8827-ac45ef715d55.png)  
+![image](https://user-images.githubusercontent.com/93135833/205447667-bdfa2152-3837-4ab7-a911-7bab04c7c1f2.png)  
+Allez ensuite dans **Policies > Windows Settings > Security Settings > Password Policy**.
+![image](https://user-images.githubusercontent.com/93135833/205447809-d4bcdd07-121c-4af7-aabe-f44dc9ad8818.png)  
+Depuis cet onglet, changez l'option que vous voulez en fonction de vos besoins.  
+
+## RDP
+![image](https://user-images.githubusercontent.com/93135833/205447990-aea912e1-937f-456a-9812-19f9e8f3a1cf.png)  
+![image](https://user-images.githubusercontent.com/93135833/205448022-3df7b16c-ba26-4445-8b2e-cef451f67db2.png)  
+![image](https://user-images.githubusercontent.com/93135833/205448032-bb0987da-4b15-4cfe-ba2e-672540f8ab86.png)  
+![image](https://user-images.githubusercontent.com/93135833/205448040-04626756-e32c-4dfe-ad77-a15a7fd8fc27.png)  
+![image](https://user-images.githubusercontent.com/93135833/205448122-0b89c3e3-af98-46b9-931e-6b5fd800bdad.png)  
+![image](https://user-images.githubusercontent.com/93135833/205448159-837a6379-10ed-4d5d-8ebd-2671031e97b6.png)  
+![image](https://user-images.githubusercontent.com/93135833/205448163-2df758e6-912e-44d8-b338-6ae182617bb5.png)  
+![image](https://user-images.githubusercontent.com/93135833/205448170-4d8fe6c7-f6fc-4553-b9d6-202490b072e2.png)  
+![image](https://user-images.githubusercontent.com/93135833/205448182-709b73a3-139d-4f4e-9a8b-f634d496b80e.png)  
+![image](https://user-images.githubusercontent.com/93135833/205448185-3ac0b3b7-a49e-4b70-b9db-a7357d7a5e46.png)  
+![image](https://user-images.githubusercontent.com/93135833/205448190-8b0a290a-bcc5-4efa-b02f-559efd2ad5ff.png)  
+![image](https://user-images.githubusercontent.com/93135833/205448219-37f658f2-26aa-41ed-b01d-f132cdbd6ebb.png)    
+![image](https://user-images.githubusercontent.com/93135833/205448339-21ab60eb-2318-417e-aabb-333ec05276de.png)  
+
+
+
+
+
+
+
 
 
 
