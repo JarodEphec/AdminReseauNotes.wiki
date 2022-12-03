@@ -456,16 +456,18 @@ Cela vous ouvre une nouvelle fenêtre. Allez dans l'onglet **Remote**. Vous pouv
 Par défaut, juste le compte **Administrator** a la possibilité de se connecter en RDP. Pour autoriser un autre compte, cliquez sur **Select Users**. Cliquez sur **Add**.  
 ![image](https://user-images.githubusercontent.com/93135833/205448122-0b89c3e3-af98-46b9-931e-6b5fd800bdad.png)  
 Entrez le nom de l'utilisateur (vous pouvez appuyez sur **Check Names** pour vérifier qu'il est bien reconnu dans l'AD. Une fois cela fini, appuyez sur **OK**.  
-![image](https://user-images.githubusercontent.com/93135833/205448159-837a6379-10ed-4d5d-8ebd-2671031e97b6.png)  
+![image](https://user-images.githubusercontent.com/93135833/205451571-b0d4daaa-ee00-4564-8204-1ad8a7805c9a.png)  
+![image](https://user-images.githubusercontent.com/93135833/205451588-db801c80-a0d2-4268-b6cb-ee884118fcce.png)  
+
 Nous pouvons voir ici que l'utilisateur est bien ajouté.  
-![image](https://user-images.githubusercontent.com/93135833/205448163-2df758e6-912e-44d8-b338-6ae182617bb5.png)  
+![image](https://user-images.githubusercontent.com/93135833/205451603-83320d07-001d-4dd4-8f30-d57dbcb984d1.png)  
 Sur votre ordinateur distant, activez votre VPN. Puis, allez dans la barre de recherche Windows (en bas à droite) et tapez **RDP**. Cela vous ouvre la fenêtre suivante:  
-![image](https://user-images.githubusercontent.com/93135833/205448170-4d8fe6c7-f6fc-4553-b9d6-202490b072e2.png)  
+![image](https://user-images.githubusercontent.com/93135833/205451615-69adf261-94ce-414f-875c-31c5c72bc10c.png)  
 Indiquez l'adresse du serveur distant et cliquez sur **Connexion**. De base, il va essayez de se connecter avec votre compte Microsoft.  
-![image](https://user-images.githubusercontent.com/93135833/205448182-709b73a3-139d-4f4e-9a8b-f634d496b80e.png)  
+![image](https://user-images.githubusercontent.com/93135833/205451635-dbed185c-8501-473e-b56f-10084f4e6293.png)  
 Pour changer cela, cliquez sur **Autres choix** et **Utiliser un autre compte**. Finalement entrez votre nom et mot de passe.  
-![image](https://user-images.githubusercontent.com/93135833/205448185-3ac0b3b7-a49e-4b70-b9db-a7357d7a5e46.png)  
-![image](https://user-images.githubusercontent.com/93135833/205448190-8b0a290a-bcc5-4efa-b02f-559efd2ad5ff.png)  
+![image](https://user-images.githubusercontent.com/93135833/205451644-0f40a400-4217-4e34-9d82-ff28bf48ff1e.png)  
+![image](https://user-images.githubusercontent.com/93135833/205451660-ebb957e6-6a1e-4aee-b06a-c291fbfd437b.png)  
 Il va vous être demander d'accepter le certificat. Cliquez sur **Oui**.  
 ![image](https://user-images.githubusercontent.com/93135833/205448219-37f658f2-26aa-41ed-b01d-f132cdbd6ebb.png)    
 Finalement, vous pouvez vous connecter à l'ordinateur distant.  
