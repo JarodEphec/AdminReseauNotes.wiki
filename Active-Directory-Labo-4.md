@@ -409,8 +409,8 @@ Sélectionnez le groupe > **Ok**
 
 ## Connecter un ordinateur à l'AD
 Pour connecter un ordinateur à l'Active Directory, allez dans les paramètres, puis dans **System** et cliquez sur **Advanced system settings**. Cliquez ensuite sur **Change**.  
-![image](https://user-images.githubusercontent.com/93135833/205443235-a307edc4-c2c9-4bec-9a0f-1e48fa0d3300.png)
-Ensuite, indiquez le bon domaine.  
+![image](https://user-images.githubusercontent.com/93135833/205443235-a307edc4-c2c9-4bec-9a0f-1e48fa0d3300.png)  
+Ensuite, indiquez le bon domaine.   
 ![image](https://user-images.githubusercontent.com/93135833/205443288-5bed3eab-45c2-4e57-a553-e3b88e860c43.png)  
 Il vous sera demandé de vous connecter:  
 ![image](https://user-images.githubusercontent.com/93135833/205443311-637c40c4-ab4e-4d48-945e-d2ee0ac928f6.png)  
