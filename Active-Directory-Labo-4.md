@@ -9,7 +9,7 @@ Les explications sont la plupart du temps accompagnées de captures d'écran exp
 
 # Prérequis
 
-Sur l'ESX du prof il y a toutes les VM contenant les ESX des différents groupes. Ces VM ont un accès au port groups en mode accès. Cela va poser problème car on utilisera deux port groups : 
+Sur l'ESX du professeur, il y a toutes les VM contenant les ESX des différents groupes. Ces VM ont un accès au port groups en mode accès. Cela va poser problème car on utilisera deux port groups : 
 - port group 101 pour le management network
 - port Group 103 pour les différentes machines virtuelles sur notre ESX
 
