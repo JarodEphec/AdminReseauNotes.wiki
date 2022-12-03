@@ -420,6 +420,25 @@ Après l'avoir fait, un joli petit message de bienvenue apparait suivi d'un mess
 ![image](https://user-images.githubusercontent.com/93135833/205443398-be847c67-5680-4b94-833b-9b40f38f20d2.png)  
 Une fois tout ceci fait, vous pouvez vous connecter avec le compte créé dans l'AD:  
 ![image](https://user-images.githubusercontent.com/93135833/205443434-b98be6f4-d4d5-422d-9dd7-6000b6f208f7.png)
+## NTP
+Un serveur NTP sur un AD permet de donner une même horloge aux utilisateurs connectés.  
+Pour mettre ceci en place, allez dans l'onglet de recherche et rechercher **gpmc.msc**    
+![image](https://user-images.githubusercontent.com/93135833/205446870-a6b0ff51-a30e-451b-bc1b-0f94dd5caf6d.png)  
+Allez ensuite dans l'option **Group Policy Management > Forest: l1-3.lab  > Domains > l1-3.lab > Domain Controllers > Default Domain Controllers Policy** et cliquez sur **Edit**:  
+![image](https://user-images.githubusercontent.com/93135833/205446968-4d1963db-2b0b-4060-9eb0-f5b8db0ff7bc.png)  
+Allez dans **Policies > Administrative Templates > System > Windows Time Service > Time Providers**.Vous verrez ensuite que rien n'est configuré par défaut:  
+![image](https://user-images.githubusercontent.com/93135833/205447116-139ed0f4-e295-4338-91f7-e87b0277cd99.png)  
+Cliquez sur une des options et puis dans **Edit**:  
+![image](https://user-images.githubusercontent.com/93135833/205447165-98f9caa2-5a62-4a28-a48a-6173f4ed0fec.png)  
+Appuyez sur **Enabled** et changez la configuration en fonction de vos besoins:  
+![image](https://user-images.githubusercontent.com/93135833/205447208-0d3eed3e-7aa5-4256-bc72-3af4e50e2f59.png)  
+Finalement, vous pouvez voir que tout est bien enabled.   
+![image](https://user-images.githubusercontent.com/93135833/205447308-25741f6a-d33d-4667-a135-e5fd87473da9.png)  
+
+
+
+
+
 
 
 
