@@ -446,36 +446,30 @@ Allez ensuite dans **Policies > Windows Settings > Security Settings > Password 
 Depuis cet onglet, changez l'option que vous voulez en fonction de vos besoins.  
 
 ## RDP
+RDP (Remote Desktop Protocol) va vous permettre de vous connectez depuis votre ordinateur (connecté avec un VPN) à l'ordinateur distant.  
+Quand nous sommes sur le **Serveur Manager** (sur l'AD), nous pouvons voir que le Remote Desktop est en **Disabled**. Pour l'activez, cliquez sur **Disabled**.  
 ![image](https://user-images.githubusercontent.com/93135833/205447990-aea912e1-937f-456a-9812-19f9e8f3a1cf.png)  
 ![image](https://user-images.githubusercontent.com/93135833/205448022-3df7b16c-ba26-4445-8b2e-cef451f67db2.png)  
+Cela vous ouvre une nouvelle fenêtre. Allez dans l'onglet **Remote**. Vous pouvez voir que de base, il est inscrit **Don't allow remote connections to this computer**. Cliquez sur **Allow remote connections to this computer** pour activer RDP.  
 ![image](https://user-images.githubusercontent.com/93135833/205448032-bb0987da-4b15-4cfe-ba2e-672540f8ab86.png)  
 ![image](https://user-images.githubusercontent.com/93135833/205448040-04626756-e32c-4dfe-ad77-a15a7fd8fc27.png)  
+Par défaut, juste le compte **Administrator** a la possibilité de se connecter en RDP. Pour autoriser un autre compte, cliquez sur **Select Users**. Cliquez sur **Add**.  
 ![image](https://user-images.githubusercontent.com/93135833/205448122-0b89c3e3-af98-46b9-931e-6b5fd800bdad.png)  
+Entrez le nom de l'utilisateur (vous pouvez appuyez sur **Check Names** pour vérifier qu'il est bien reconnu dans l'AD. Une fois cela fini, appuyez sur **OK**.  
 ![image](https://user-images.githubusercontent.com/93135833/205448159-837a6379-10ed-4d5d-8ebd-2671031e97b6.png)  
+Nous pouvons voir ici que l'utilisateur est bien ajouté.  
 ![image](https://user-images.githubusercontent.com/93135833/205448163-2df758e6-912e-44d8-b338-6ae182617bb5.png)  
+Sur votre ordinateur distant, activez votre VPN. Puis, allez dans la barre de recherche Windows (en bas à droite) et tapez **RDP**. Cela vous ouvre la fenêtre suivante:  
 ![image](https://user-images.githubusercontent.com/93135833/205448170-4d8fe6c7-f6fc-4553-b9d6-202490b072e2.png)  
+Indiquez l'adresse du serveur distant et cliquez sur **Connexion**. De base, il va essayez de se connecter avec votre compte Microsoft.  
 ![image](https://user-images.githubusercontent.com/93135833/205448182-709b73a3-139d-4f4e-9a8b-f634d496b80e.png)  
+Pour changer cela, cliquez sur **Autres choix** et **Utiliser un autre compte**. Finalement entrez votre nom et mot de passe.  
 ![image](https://user-images.githubusercontent.com/93135833/205448185-3ac0b3b7-a49e-4b70-b9db-a7357d7a5e46.png)  
 ![image](https://user-images.githubusercontent.com/93135833/205448190-8b0a290a-bcc5-4efa-b02f-559efd2ad5ff.png)  
+Il va vous être demander d'accepter le certificat. Cliquez sur **Oui**.  
 ![image](https://user-images.githubusercontent.com/93135833/205448219-37f658f2-26aa-41ed-b01d-f132cdbd6ebb.png)    
+Finalement, vous pouvez vous connecter à l'ordinateur distant.  
 ![image](https://user-images.githubusercontent.com/93135833/205448339-21ab60eb-2318-417e-aabb-333ec05276de.png)  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 _A. Ikram, B. Jarod, D. Alexandre et K. Kevin_
