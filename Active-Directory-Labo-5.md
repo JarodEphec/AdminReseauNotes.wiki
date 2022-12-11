@@ -89,7 +89,7 @@ Déroulement du script :
 3. On utilise une boucle "foreach" pour cibler les différents utilisateurs, présent dans ``$users``, à créer.
 4. On stocke les différentes données dans des variables pour pouvoir les réutiliser plus facilement plus tard.
 5. On vérifie si l'utilisateur qu'on veut créer n'existe pas déjà un vérifiant si un utilisateur possède déjà le nom d'utilisateur qu'on veut utiliser. On fait cela grâce à la commande ``Get-ADUser``. Cette commande nous permets de chercher un utilisateur de l'active directory. On ajoute un filtre à la recherche pour récupérer l'utilisateur avec le même nom d'utilisateur : ``Get-ADUser -Filter {samAccountName -eq $username}``. Si un utilisateur avec ce samAccountName existe on n'en crée pas un nouveau (si on essayait on aurait une erreur).
-> _rem : le samAccountName d'un utilisateur AD est unique_
+    >_rem : le samAccountName d'un utilisateur AD est unique_
 6. Si aucun utilisateur n'existe avec ce samAccountName on le crée avec la fonction ``New-ADUser``. On indique le nom du compte, prénom, nom de famille, samAccountName ainsi que : 
 - le DisplayName : Le nom du compte affiché sur l'écran de connexion.
 - le fait qu'il soit activé : ``ps1 -Enabled $true``
