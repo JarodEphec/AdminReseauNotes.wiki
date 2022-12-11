@@ -1,0 +1,241 @@
+# But du labo
+
+Le but du labo est de mettre en place 4 scripts PowerShell pour automatiser des taches en lien avec l'Active Directory. Les scripts sont les suivants : 
+
+> 1. Sur base d’un CSV dont vous définissez et documentez la structure, créer automatiquement des comptes utilisateurs Active Directory.
+> 2. Sur base d’un CSV dont vous définissez et documentez la structure, désactiver automatiquement des comptes utilisateurs AD.
+> 3. Débloquer facilement le compte d’un utilisateur ayant dépassé le nombre de tentatives de login erroné.
+> 4. Sur base d’un CSV dont vous définissez et documentez la structure, modifier automatiquement des informations sur des comptes utilisateur.
+>
+> _[1] Consignes tirées du document Moodle pour le labo 5_
+
+Nous devons également automatiser l'utilisation du script 1 pour faire en sorte qu'il tourne toutes les heures. Il gèrera automatiquement la création d'utilisateurs en allant chercher les informations dans un fichier .csv à un endroit précis.
+
+# Prérequis
+
+Pour mettre en place ce labo nous avons besoin du Domain Controller sur lequel est installé un Active Directory. Ces points sont abordés lors du [laboratoire précédent](https://github.com/JarodEphec/AdminReseauNotes/wiki/Active-Directory-Labo-4).
+
+# Ressources
+
+Si des termes vous sont inconnus ou pour vous renseigner sur les manipulations effectués par l'équipe au préalable, n'hésitez pas à vous référer aux différents documents : 
+- [[Active Directory Labo 4]] : manipulations sur la création d'un AD et sa gestion.
+- [[Synthèses]] : explications concernant certains termes précis, technologies, etc. Cette page de synthèses est agrémentée de manière continue au fil des laboratoires.
+
+
+# 1. Script 1 : Ajout d'utilisateurs
+
+<details>
+<summary>  <h2>Script 1 </h2> </summary>
+
+```ps1
+
+#Dans le path des scripts : powershell ./addUsers.ps1 'C:\Scripts_et_csv_TP\csvScripts\addUsers.csv'
+
+# import du module Active Directory pour pouvoir lancer des commandes AD 
+Import-Module ActiveDirectory
+
+
+$users = Import-Csv -Path $args[0] -Header "username","firstname","lastname","password"
+
+ 
+# Boucle qui, pour chque utilisateur défini dans le csv ....
+foreach($user in $users){
+
+    # On récupère les différentes données, arrive pas à accéder
+    $username = $user.username
+    $firstname = $user.firstname
+    $lastname = $user.lastname
+    $password = $user.password
+
+
+    # On vérifie si il n'y a pas déjà un utilisateur existant avec ce nom
+    if(Get-ADUser -Filter {samAccountName -eq $username}){
+        Write-Host "Il existe déjà unutilisateur $username"
+    }
+
+    # Si aucun utilisateur avec ce nom d'utilisateur existe
+    else{
+        New-ADUser `
+            -Name "$lastname $firstname" `
+            -SamAccountName $username `
+            -GivenName $firstname `
+            -SurName $lastname `
+            -Enabled $true `
+            -DisplayName "$lastname $firstname" `
+            -Path "OU=utilisateurs, DC=l1-3, DC=lab" `
+            -AccountPassword (ConvertTo-SecureString $password -AsPlainText -Force) `
+            -PasswordNeverExpires $true `
+            -ChangePasswordAtLogon $false
+
+        Write-Host "L'utilisateur $username a été créé."
+
+    }
+}
+
+```
+
+</details> 
+
+Ce script va chercher des données concernant des des utilisateurs dans un fichier .csv et les utilisera pour créer de nouveaux utilisateurs dans l'AD. Dans ce script nous mettons dans le fichier .csv le nom d'utilisateur, le prénom, nom de famille et le mot de passe utilisé pour se connecter au compte.
+
+On lance ce script dans l'invite de commande en indiquant le path du fichier .csv à utiliser en tant que paramètre. : 
+```ms-dos
+powershell ./<PATH-SCRIPT> <PATH-CSV>
+```
+
+Déroulement du script : 
+1. On importe le module ``activedirectory`` pour pouvoir utiliser des commandes AD dans le script.
+2. On récupères les données dans le fichier .csv en utilisant `Ìmport-CSV``. On fourni son path via le premier (et seul) paramètre de la commande. On indique également les headers via le paramètre ``-Headers`` à utiliser pour repérer qu'elle donnée correspond à quoi. On stocke les données dans une variable ``$users``.
+3. On utilise une boucle "foreach" pour cibler les différents utilisateurs, présent dans ``$users``, à créer.
+4. On stocke les différentes données dans des variables pour pouvoir les réutiliser plus facilement plus tard.
+5. On vérifie si l'utilisateur qu'on veut créer n'existe pas déjà un vérifiant si un utilisateur possède déjà le nom d'utilisateur qu'on veut utiliser. On fait cela grâce à la commande ``Get-ADUser``. Cette commande nous permets de chercher un utilisateur de l'active directory. On ajoute un filtre à la recherche pour récupérer l'utilisateur avec le même nom d'utilisateur : ``Get-ADUser -Filter {samAccountName -eq $username}``. Si un utilisateur avec ce samAccountName existe on n'en crée pas un nouveau (si on essayait on aurait une erreur).
+> _rem : le samAccountName d'un utilisateur AD est unique_
+6. Si aucun utilisateur n'existe avec ce samAccountName on le crée avec la fonction ``New-ADUser``. On indique le nom du compte, prénom, nom de famille, samAccountName ainsi que : 
+- le DisplayName : Le nom du compte affiché sur l'écran de connexion.
+- le fait qu'il soit activé : ``ps1 -Enabled $true``
+- le fait que l'utilisateur ne devra pas modifier son mot de passe la première fois qu'il se connecte : ``ps1 -ChangePasswordAtLogon $false ``
+- le fait que le mot de passe n'expire pas : ``ps1 PasswordNeverExpires $true ``
+- l'endroit où doit être créé l'utilisateur : ``ps1 -Path "OU=utilisateurs, DC=l1-3, DC=lab" ``. Ici on crée l'utilisateur dans l'Organizational Unit "utilisateurs" dans le domaine "l1-3.lab".
+- le mot de passe qu'on convertit d'un String vers un SecureString : ``ps1  -AccountPassword (ConvertTo-SecureString $password -AsPlainText -Force) ``
+
+<details>
+<summary>  <h2>exemple de fichier .csv pour le script 1 </h2> </summary>
+
+```csv
+"jLeblanc","Juste","Leblanc","LePetitChevalDeManege123"
+"Doneux","Alexandre","Doneux","User123"
+"jFlemal","Jarod","Flemal","User123"
+
+```
+
+On définit une ligne par utilisateur qu'on veut créer. On indique dans l'ordre : le nom d'utilisateur qu'on veut utiliser, le prénom puis le nom de famille et ensuite le mot de passe.
+
+
+</details> 
+
+# 2. Script 2 : Désactivation de comptes utilisateurs
+
+<details>
+<summary>  <h2>Script 2 </h2> </summary>
+
+```ps1
+#Dans le path des scripts : powershell ./disableUsers.ps1 'C:\Scripts_et_csv_TP\csvScripts\disableUsers.csv'
+
+# import du module Active Directory pour pouvoir lancer des commandes AD 
+Import-Module ActiveDirectory
+
+
+$users = Import-Csv -Path $args[0] -Header "username"
+
+foreach($user in $users){
+
+    # On récupère les différentes données
+    $username = $user.username
+
+
+    # On vérifie si il y a un utilisateur existant aevc ce nom. ATTENTION : ne vérifie pas si le compte est déjà désactivé
+    if(Get-ADUser -Filter {samAccountName -eq $username} -SearchBase "OU=utilisateurs,DC=l1-3,DC=lab"){
+        Disable-ADAccount $username
+
+        Write-Host "Compte $username désactivé."
+    }
+
+    # Si l'utilisateur n'existe pas on préviens.
+    else{
+        Write-Host "L'utilisateur $username n'existe pas."
+
+    }
+
+}
+
+```
+
+</details> 
+
+
+
+<details>
+<summary>  <h2>exemple de fichier .csv pour le script 2 </h2> </summary>
+
+```csv
+aDoneux
+jFlemal
+jLeblanc
+
+```
+
+</details> 
+
+# 3. Script 3 : Déblocage d'un compte utilisateur bloqué par tentatives de mot de passe
+
+## Activer le blocage par échec de mot de passe
+
+Pour pouvoir avoir une utilité à ce script il faut d'abord mettre en place un blocage de session lorsqu'un certain nombre de tentatives de mot de passe ont échoué.
+
+[EXPLIQUER DEMARCHE] + captures
+
+
+<details>
+<summary>  <h2>Script 3 </h2> </summary>
+
+```ps1
+#Dans le path des scripts : powershell ./unblockUser.ps1 aDoneux
+
+# import du module Active Directory pour pouvoir lancer des commandes AD 
+Import-Module ActiveDirectory
+
+# On utilise pas de csv. On indique directement comme paramètre le compte qu'on veut débloquer.
+$username = $args[0] 
+
+# On vérifie si il y a un utilisateur existant aevc ce nom. ATTENTION : ne vérifie pas si le compte est bloqué
+if(Get-ADUser -Filter {samAccountName -eq $username} -SearchBase "OU=utilisateurs,DC=l1-3,DC=lab"){
+    Unlock-ADAccount $username
+
+    Write-Host "Compte $username débloqué."
+}
+# Si l'utilisateur n'existe pas on préviens.
+
+else{
+    Write-Host "L'utilisateur $username n'existe pas."
+
+}
+
+```
+
+</details> 
+
+
+
+# 4. Script 4 : Modification d'informations sur des comptes utilisateurs
+
+
+<details>
+<summary>  <h2>Script 4 </h2> </summary>
+
+```ps1
+
+
+```
+
+</details> 
+
+
+
+<details>
+<summary>  <h2>exemple de fichier .csv pour le script 4 </h2> </summary>
+
+```csv
+
+
+```
+
+
+
+
+</details> 
+
+# 5. Automatisation du script 1
+
+
+# Bibliographie
+
