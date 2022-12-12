@@ -50,7 +50,7 @@ foreach($user in $users){
 
     # On vérifie si il n'y a pas déjà un utilisateur existant avec ce nom
     if(Get-ADUser -Filter {samAccountName -eq $username}){
-        Write-Host "Il existe déjà unutilisateur $username"
+        Write-Host "Il existe déjà un utilisateur $username"
     }
 
     # Si aucun utilisateur avec ce nom d'utilisateur existe
@@ -85,7 +85,7 @@ powershell ./<PATH-SCRIPT> <PATH-CSV>
 
 Déroulement du script : 
 1. On importe le module ``activedirectory`` pour pouvoir utiliser des commandes AD dans le script.
-2. On récupères les données dans le fichier .csv en utilisant `Ìmport-CSV``. On fourni son path via le premier (et seul) paramètre de la commande. On indique également les headers via le paramètre ``-Headers`` à utiliser pour repérer qu'elle donnée correspond à quoi. On stocke les données dans une variable ``$users``.
+2. On récupères les données dans le fichier .csv en utilisant ``Import-CSV``. On fourni son path via le premier (et seul) paramètre de la commande. On indique également les headers via le paramètre ``-Headers`` à utiliser pour repérer qu'elle donnée correspond à quoi. On stocke les données dans une variable ``$users``.
 3. On utilise une boucle "foreach" pour cibler les différents utilisateurs, présent dans ``$users``, à créer.
 4. On stocke les différentes données dans des variables pour pouvoir les réutiliser plus facilement plus tard.
 5. On vérifie si l'utilisateur qu'on veut créer n'existe pas déjà un vérifiant si un utilisateur possède déjà le nom d'utilisateur qu'on veut utiliser. On fait cela grâce à la commande ``Get-ADUser``. Cette commande nous permets de chercher un utilisateur de l'active directory. On ajoute un filtre à la recherche pour récupérer l'utilisateur avec le même nom d'utilisateur : ``Get-ADUser -Filter {samAccountName -eq $username}``. Si un utilisateur avec ce samAccountName existe on n'en crée pas un nouveau (si on essayait on aurait une erreur).
@@ -158,9 +158,9 @@ foreach($user in $users){
 <summary>  <h2>exemple de fichier .csv pour le script 2 </h2> </summary>
 
 ```csv
-aDoneux
-jFlemal
-jLeblanc
+"aDoneux"
+"jFlemal"
+"jLeblanc"
 
 ```
 
