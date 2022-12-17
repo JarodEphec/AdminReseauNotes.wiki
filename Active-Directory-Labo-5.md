@@ -152,7 +152,21 @@ foreach($user in $users){
 
 </details> 
 
+Ce script va chercher chercher un ensemble d'utilisateurs présent dans le csv donnée en paramètres. Il désactivera ces utilisateurs si ils existent. Nous mettons dans le fichier csv uniquement les noms d'utilisateurs.
 
+On lance ce script dans l'invite de commande en indiquant le path du fichier .csv à utiliser en tant que paramètre. : 
+```ms-dos
+powershell ./<PATH-SCRIPT> <PATH-CSV>
+```
+
+Déroulement du script : 
+1. On importe le module ``activedirectory`` pour pouvoir utiliser des commandes AD dans le script.
+2. On récupères les données dans le fichier .csv en utilisant ``Import-CSV``. On fourni son path via le premier (et seul) paramètre de la commande. On indique également les headers via le paramètre ``-Headers`` à utiliser pour repérer qu'elle donnée correspond à quoi. Ici on aura à chaque fois une seule donnée : le nom d'utilisateur. On stocke les données dans une variable ``$users``.
+3. On utilise une boucle "foreach" pour cibler les différents utilisateurs, présent dans ``$users``, à désactiver.
+4. On stocke le nom d'utilisateur dans une variable pour pouvoir y accéder de manière plus claire.
+5. Comme pour le script précédent on vérifie si l'utilisateur existe avec la commande ``Get-ADUser`` pour vérifier que l'utilisateur qu'on veut désactiver existe bien. On indique dans le paramètre ``-SearchBase`` l'endroit où il doit chercher (dans quelle OU).
+6. Si l'utilisateur existe on le désactive avec la commande ``Disable-ADAccount`` et on affiche un message pour nous prévenir.
+7. Si l'utilisateur n'existe pas on ne fait rien et on affiche un message pour prévenir que l'utilisateur n'existe pas.
 
 <details>
 <summary>  <h2>exemple de fichier .csv pour le script 2 </h2> </summary>
