@@ -184,9 +184,15 @@ Déroulement du script :
 
 ## Activer le blocage par échec de mot de passe
 
-Pour pouvoir avoir une utilité à ce script il faut d'abord mettre en place un blocage de session lorsqu'un certain nombre de tentatives de mot de passe ont échoué.
+Pour pouvoir avoir une utilité à ce script il faut d'abord mettre en place un blocage de session lorsqu'un certain nombre de tentatives de mot de passe ont échoué. Si cette fonctionnalité n'est pas mise en place aucun utilisateur ne se bloquera jamais.
 
-[EXPLIQUER DEMARCHE] + captures
+1. Dans le Domain Controller, cliquer sur le Menu ``Tools`` et aller dans `Group Policy Management`.
+2. Aller dans ``Default Domain Policy ... > Computer Configuration > Policies > Windows Settings > Security Settings > Account Policies > Account Lockout Policy ``.
+3. Faire un clique droit sur ``Àccount lockout threshold`` et indiquer le nombre de tentative de mots de passe autorisées. On peut aussi modifier ``Accoutn lockout duration`` et ``Reset account lockout couter after`` mais le temps seront mis de base à 30 minutes.
+
+<img width="413" alt="Capture d’écran 2022-12-11 à 17 15 13" src="https://user-images.githubusercontent.com/94830560/208242095-e8175fb4-16c4-4e39-a9eb-a3981b6b8397.png">
+
+<img width="799" alt="Capture d’écran 2022-12-11 à 17 14 54" src="https://user-images.githubusercontent.com/94830560/208242099-e9afee4c-5b79-4fc7-b7c4-44c61454b4d7.png">
 
 
 <details>
@@ -218,6 +224,20 @@ else{
 
 </details> 
 
+
+Ce script va débloquer un utilisateur qui aurait été bloqué après un nombre trop important de tentatives mot de passe échouées. Le script utilise un seul paramètre : le nom d'utilisateur de l'utilisateur ciblé.
+
+On lance ce script dans l'invite de commande en indiquant le nom d'utilisateur en tant que paramètre. : 
+```ms-dos
+powershell ./<PATH-SCRIPT> <USERNAME>
+```
+
+Déroulement du script : 
+1. On importe le module ``activedirectory`` pour pouvoir utiliser des commandes AD dans le script.
+2. On récupères le nom d'utilisateur de l'utilisateur qu'on veut débloquer en récupérant le premier argument dans la ligne de commande (``$args[0]``).
+3. Comme pour les scripts précédent on vérifie si l'utilisateur existe avec la commande ``Get-ADUser`` pour vérifier que l'utilisateur qu'on veut débloquer existe bien. On indique dans le paramètre ``-SearchBase`` l'endroit où il doit chercher (dans quelle OU).
+4. Si l'utilisateur existe on le débloque avec la commande ``Unlock-ADAccount`` et on affiche un message pour nous prévenir.
+5. Si l'utilisateur n'existe pas on ne fait rien et on affiche un message pour prévenir que l'utilisateur n'existe pas.
 
 
 # 4. Script 4 : Modification d'informations sur des comptes utilisateurs
