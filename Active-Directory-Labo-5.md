@@ -243,26 +243,25 @@ Déroulement du script :
 
 # 4. Script 4 : Modification d'informations sur des comptes utilisateurs
 
+Pour mettre à jour les attributs, nous cherchons d’abord l’utilisateur avec les propriétés requises, puis nous définissons les nouvelles valeurs et mettons à jour l’utilisateur avec Set-ADUser. Si le champ est vide dans le fichier CSV, nous l’ignorons.
+Avec le paramètre Instance, seules les valeurs modifiées seront mises à jour. Cela nous permet également de gérer les valeurs vides dans le fichier CSV.
 
 <details>
 <summary>  <h2>Script 4 </h2> </summary>
 
-```ps1
+![image](https://user-images.githubusercontent.com/71373221/210284379-6c5d2323-1b7e-4024-9c06-387d7d775396.png)
 
-
-```
 
 </details> 
 
+Nous avons créé un fichier CSV ayant dans la première colonne les noms des utilisateurs et dans la deuxième colonne le nom du département, dans la troisième colonne le nom de leurs villes et dans la quatrième colonne leurs nouveaux numéros de téléphones. 
 
 
 <details>
 <summary>  <h2>exemple de fichier .csv pour le script 4 </h2> </summary>
 
-```csv
+![image](https://user-images.githubusercontent.com/71373221/210284551-0cc63cfe-5f08-453d-8bc4-59fb0f71d090.png)
 
-
-```
 
 
 
