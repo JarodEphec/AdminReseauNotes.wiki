@@ -1,5 +1,109 @@
-Monitoring
+![image](https://user-images.githubusercontent.com/93135833/208246405-747adc8f-d3e8-4a4f-b57a-90527b904ee9.png)
 
 
-et non, vous ne pourrez pas copier cette fois-ci :)  (PS : on a réussi NOUS)
-![image](https://user-images.githubusercontent.com/93135833/208246457-4b75cdfa-8121-45c7-b402-3f7cd0758443.png)
+
+installer snmp
+```
+apt install snmpd snmp libsnmp-dev
+```
+
+installer les librairies 
+```
+apt-get install snmp-mibs-downloader
+```  
+snmpwalk ne diffère pas beaucoup de snmpget pour ce qui est de l’interrogation des données. La différence réside principalement dans l’exécution des commandes : alors que snmpget renvoie uniquement une valeur concernant l’Obect-ID demandé ou affiche un message d’erreur lorsqu’aucun objet n’est disponible pour le numéro d’identification, snmpwalk passe également par l’ensemble des sous-nœuds. Ceci permet notamment d’afficher une liste détaillée des informations système pertinentes lorsque le numéro d’identification est connu de la base MIB correspondante.   
+
+![image](https://user-images.githubusercontent.com/93135833/208247129-9caeb9ba-e7f4-4eb8-ac73-93f841986676.png)   
+```
+useradd librenms -d /opt/librenms -M -r -s "$bash"
+```  
+![image](https://user-images.githubusercontent.com/93135833/208247683-bc95d232-9b62-4177-9025-63079549f487.png)   
+```  
+nano /etc/php/8.1/fpm/php.ini
+nano /etc/php/8.1/cli/php.ini
+```  
+
+![image](https://user-images.githubusercontent.com/93135833/208248289-e9479b94-bdc5-47f5-89cb-99bcf121ec2b.png)   
+![image](https://user-images.githubusercontent.com/93135833/208248520-3288ac6f-f0c3-4e60-8c08-e388d97775fd.png)  
+![image](https://user-images.githubusercontent.com/93135833/208248606-ba05322c-996a-4829-b684-028d0d21cd2f.png)  
+![image](https://user-images.githubusercontent.com/93135833/208248669-d96c6c1e-b8c1-4561-bfdb-54ba6c77c126.png)  
+![image](https://user-images.githubusercontent.com/93135833/208250494-68f899e1-f4b7-4928-b8b9-f1a93e4a2886.png)  
+![image](https://user-images.githubusercontent.com/93135833/208248871-2630e455-eaa5-48b7-9e13-0a0a4abaaefe.png)  
+PHP 8.2 not supported !!!
+
+Nous avons donc due installer php 8.1. Pour ce faire nous avons installer tout les paquets requis de php mais en spécifiant la version 8.1.
+
+```
+sudo apt install php8.1
+sudo apt install php8.1-mysql php8.1-mbstring php8.1-xml php8.1-curl php8.1-gd
+
+php8.1-cli php8.1-curl php8.1-fpm php8.1-gd php8.1-gmp php8.1-json php8.1-mbstring php8.1-mysql php8.1-snmp php8.1-xml php8.1-zip
+
+libapache2-mod-php8.1
+
+libphp8.1-embed
+
+php8.1-cgi
+
+php8.1-cli
+
+php8.1-fpm
+
+php8.1-phpdbg
+```
+![image](https://user-images.githubusercontent.com/93135833/208249604-f2fd0119-e203-40a9-8656-d52c14c5aac9.png)  
+sudo a2enmod php8.1  
+sudo update-alternatives --set php /usr/bin/php8.1   
+https://fedingo.com/how-to-change-php-version-in-ubuntu/  
+
+## LibreNMS
+![image](https://user-images.githubusercontent.com/93135833/208250617-d45f3296-82d1-43e1-9f51-6441ff6977b2.png)  
+![image](https://user-images.githubusercontent.com/93135833/208250734-2535cff8-724a-41bb-8cc3-a8742722987d.png)  
+![image](https://user-images.githubusercontent.com/93135833/208250770-657f0e88-813e-4ffd-9037-e443a8c4288f.png)  
+![image](https://user-images.githubusercontent.com/93135833/208250814-16ba0253-56d2-4525-8189-aa9b12732eff.png)  
+![image](https://user-images.githubusercontent.com/93135833/208250848-a0c24955-0051-4edd-84ce-d1f9893798ab.png)  
+![image](https://user-images.githubusercontent.com/93135833/208250878-fb0b01a1-ed9b-490b-a6e0-886554c5c788.png)  
+![image](https://user-images.githubusercontent.com/93135833/208250930-41b7dd24-f42f-49d9-9989-33ff78cb37b5.png)  
+![image](https://user-images.githubusercontent.com/93135833/208251004-cbc65fbe-5637-4338-9e2a-11bed248beab.png)  
+![image](https://user-images.githubusercontent.com/93135833/208251055-238a3066-6557-4b61-a2c0-c0ee4cc525bd.png)  
+![image](https://user-images.githubusercontent.com/93135833/208251179-9aaf66b2-6f72-4983-b9a6-34172525d087.png)  
+![image](https://user-images.githubusercontent.com/93135833/208251194-0b2e498f-fddc-4673-bba9-27f7afaaaa37.png) 
+
+
+
+![image](https://user-images.githubusercontent.com/93135833/208251323-499ac9bf-1478-415d-a7a3-7941c35bbb75.png)  
+![image](https://user-images.githubusercontent.com/93135833/208251341-2dd87a62-d636-4ed2-8486-6022bb6fa675.png)  
+
+Problème
+![image](https://user-images.githubusercontent.com/93135833/208251304-df1496a4-7eee-488f-b073-864f8c4c2a10.png)   
+![image](https://user-images.githubusercontent.com/93135833/208251288-f3326571-c5de-406e-bbb8-da9f726e3efb.png)  
+
+![image](https://user-images.githubusercontent.com/93135833/208251279-8811f09e-ace9-4a96-9416-67b36282eedf.png)   
+[Pour les alertes](http://10.128.3.21/device/device=1/tab=edit/section=alert-rules/)
+
+
+
+
+
+## Mise en place d'une alerte vérifiant la mémoire vive
+
+On nous demande de d'envoyer une alerte si on vérifie que la mémoire vive dépasse 60% de la mémoire vive totale, et ce pendant au moins une minute. Nous utilisons `mempools.mempool_perc` pour mesurer le pourcentage de mémoire utilisée. On mets "1m" dans le Delay pour vérifier que cette règle reste vraie pendant pendant une minute. "Interval" permets de mettre en place un délai entre les alertes.
+
+<img width="908" alt="Capture d’écran 2022-12-17 à 18 01 55" src="https://user-images.githubusercontent.com/94830560/208253466-85163181-f3f9-432f-b6e2-a96358606210.png">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
