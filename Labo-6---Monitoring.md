@@ -32,7 +32,23 @@ apt install snmp-mibs-downloader
 ```  
 snmpwalk ne diffère pas beaucoup de snmpget pour ce qui est de l’interrogation des données. La différence réside principalement dans l’exécution des commandes : alors que snmpget renvoie uniquement une valeur concernant l’Obect-ID demandé ou affiche un message d’erreur lorsqu’aucun objet n’est disponible pour le numéro d’identification, snmpwalk passe également par l’ensemble des sous-nœuds. Ceci permet notamment d’afficher une liste détaillée des informations système pertinentes lorsque le numéro d’identification est connu de la base MIB correspondante.   
 
-![image](https://user-images.githubusercontent.com/93135833/208247129-9caeb9ba-e7f4-4eb8-ac73-93f841986676.png)   
+![image](https://user-images.githubusercontent.com/93135833/208247129-9caeb9ba-e7f4-4eb8-ac73-93f841986676.png)
+## Commande pour déduction d'information sur l’hôte 10.0.0.201
+
+* Type de device
+* Modèle
+* Personne de contact
+```
+snmpget -v2c -c public -O fT 10.0.0.201 sysContact.0
+```
+* Emplacement
+```
+snmpget -v2c -c public -O fT 10.0.0.201 sysLocation.0
+```
+* Nombre de PSU (Power Supply Unit)
+
+# LibreNMS
+   
 ```
 useradd librenms -d /opt/librenms -M -r -s "$bash"
 ```  
