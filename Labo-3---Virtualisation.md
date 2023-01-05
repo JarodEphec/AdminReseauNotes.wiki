@@ -1,6 +1,6 @@
 # Labo 3
 
-Le but du labo est de créer et paramétrer un répertoire partagé sur un SAN à l'aide du logiciel TrueNAS et d'ensuite lier nos ESX à ce répertoire partagé. Si certains principes vous sont étranges n'hésitez pas à consultez les rapports des labos précédents et la page des synthèses. Une autre rapport du labo 1 est disponible [ici](https://github.com/AlexandreDoneux/Wiki-TP-Admin3/wiki/TP1-:-Installation-et-découverte-de-l'hyperviseur-ESXi). Il est plus complet et explique également certains principes en plus.  La page des [synthèses](https://github.com/JarodEphec/AdminReseauNotes/wiki/Synthèses) sera complété petit à petit par chaque membre.
+Le but du labo est de créer et paramétrer un répertoire partagé sur un SAN à l'aide du logiciel TrueNAS et d'ensuite lier nos ESX à ce répertoire partagé. Si certains principes vous sont étranges n'hésitez pas à consultez les rapports des labos précédents et la page des synthèses. Un autre rapport du labo 1 est disponible [ici](https://github.com/AlexandreDoneux/Wiki-TP-Admin3/wiki/TP1-:-Installation-et-découverte-de-l'hyperviseur-ESXi). Il est plus complet et explique également certains principes en plus.  La page des [synthèses](https://github.com/JarodEphec/AdminReseauNotes/wiki/Synthèses) sera complété petit à petit par chaque membre.
 
 ## 1. Désactiver DRS et HA sur le cluster
 Pour faire ceci, nous avons cliqué sur le cluster puis dans Configure et puis nous avons dû aller dans DRS et HA et entrer en mode d'édition pour les désactiver.
