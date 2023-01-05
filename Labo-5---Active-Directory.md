@@ -247,8 +247,10 @@ Pour mettre à jour les attributs, nous cherchons d’abord l’utilisateur avec
 Avec le paramètre Instance, seules les valeurs modifiées seront mises à jour. Cela nous permet également de gérer les valeurs vides dans le fichier CSV.
 
 <details>
-<summary>  <h2>Script 4 </h2> </summary>
-```
+<summary>  <h2>Script 4 </h2> </summary>  
+
+```ps1
+
 #Dans le path des scripts : powershell ./updateUsersProperties.ps1 'C:\Scripts_et_csv_TP\csvScripts\updateUsersProperties.csv'
 
 # import du module Active Directory pour pouvoir lancer des commandes AD 
@@ -296,10 +298,14 @@ Nous avons créé un fichier CSV ayant dans la première colonne les noms des ut
 <details>
 <summary>  <h2>exemple de fichier .csv pour le script 4 </h2> </summary>
 
-![image](https://user-images.githubusercontent.com/71373221/210284551-0cc63cfe-5f08-453d-8bc4-59fb0f71d090.png)
 
+```csv
+# On indique pour chaque utilisateur : nom d'utilisateur, Department, City, Mobilephone.
 
+"IA","IT",,"0412365545"
+"aDoneux","Sales","Nivelles","0412365543"
 
+```
 
 
 </details> 
