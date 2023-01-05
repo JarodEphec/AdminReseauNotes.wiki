@@ -311,6 +311,37 @@ Nous avons créé un fichier CSV ayant dans la première colonne les noms des ut
 </details> 
 
 # 5. Automatisation du script 1
+Nous allons mettre une automatisation pour la création d'utilisateurs. Nous allons faire en sorte que le script 1 se lance toutes les heures en allant chercher chercher le fichier .csv et en créant les utilisateurs présents pas encore créés.
+
+1. Rendez-vous dans le planificateur de taches Windows ("Task Scheduler") et cliquez sur "Create task" à droite de la fenêtre.
+
+<img width="389" alt="Capture d’écran 2023-01-05 à 14 01 54" src="https://user-images.githubusercontent.com/94830560/210815671-67656a40-fc9a-4e36-aa1e-65fb36261575.png">
+
+2. Dans l'onglet "General" donnez un nom et une description à la tache et choisissez ``Windows Server 2022`` pour l'option "configure for".
+
+<img width="626" alt="Capture d’écran 2023-01-05 à 13 44 43" src="https://user-images.githubusercontent.com/94830560/210816014-e8ee9fe9-3758-4254-98e8-e666dd66bbc1.png">
+
+3. Dans l'onglet "Triggers" créer un nouveau trigger/déclencheur. Par défaut le trigger est le moment présent. On n'y touche pas. Cochez "Repeat task every :" et choisir une heure.
+
+<img width="588" alt="Capture d’écran 2023-01-05 à 13 48 28" src="https://user-images.githubusercontent.com/94830560/210816187-8e86fa79-2f82-4bd2-922c-cd6ddee12bd3.png">
+
+4. Dans l'onglet "Actions" créer une nouvelle action. On choisit de lancer un programme : le PowerShell. On va donc dans la première case aller chercher l'exécutable de PowerShell (``C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe``). Dans la case "And arguments" on va mettre la commande Powershell qu'on veut lancer : `` <path du script> <path du fichier csv>``. Référez-vous à la partie plus haut concernant le script 1.
+
+<img width="445" alt="Capture d’écran 2023-01-05 à 15 32 29" src="https://user-images.githubusercontent.com/94830560/210818493-6cdd297a-9994-41d0-b479-91a248dea084.png">
+
+5. Dans l'onglet "Conditions" cochez "Start only if the following network connection is available:" et sélectionnez le domaine adéquat. Vous pouvez laisser le reste comme il est. 
+
+<img width="622" alt="Capture d’écran 2023-01-05 à 13 57 35" src="https://user-images.githubusercontent.com/94830560/210819495-cd61f178-e3b9-44d9-aac4-856a59a62cff.png">
+
+6. Dans l'onglet "Settings" cochez "Stop the task if it runs longer than:" et sélectionnez une heure. Cela évitera qu'une tache reste bloquée alors qu'une nouvelle instance de a tache est démarrée. Vous pouvez laisser le reste comme il est.
+
+<img width="627" alt="Capture d’écran 2023-01-05 à 13 56 40" src="https://user-images.githubusercontent.com/94830560/210820312-8bd4cb1b-f12d-4632-9f30-08706f592bb4.png">
+
+
+Terminez ensuite la configuration. Vous pourrez voir dans la liste des taches définies quand est la prochaine fois qu'elle est sensée être lancée. Vous pouvez tester la tache en sélectionnant la tache dans la liste et cliquer sur "Run" dans la liste d'actions à droite de la fenêtre.
+
+<img width="1127" alt="Capture d’écran 2023-01-05 à 16 44 35" src="https://user-images.githubusercontent.com/94830560/210821650-05dedf34-0416-4722-aefe-72ea469fff68.png">
+
 
 
 # Bibliographie
