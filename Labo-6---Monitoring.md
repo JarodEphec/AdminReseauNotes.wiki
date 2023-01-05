@@ -35,21 +35,7 @@ Nous avons donc due installer php 8.1. Pour ce faire nous avons installer tout l
 
 ```
 sudo apt install php8.1
-sudo apt install php8.1-mysql php8.1-mbstring php8.1-xml php8.1-curl php8.1-gd
-
-php8.1-cli php8.1-curl php8.1-fpm php8.1-gd php8.1-gmp php8.1-json php8.1-mbstring php8.1-mysql php8.1-snmp php8.1-xml php8.1-zip
-
-libapache2-mod-php8.1
-
-libphp8.1-embed
-
-php8.1-cgi
-
-php8.1-cli
-
-php8.1-fpm
-
-php8.1-phpdbg
+sudo apt install php8.1-mysql php8.1-mbstring php8.1-xml php8.1-curl php8.1-gd php8.1-cli php8.1-curl php8.1-fpm php8.1-gd php8.1-gmp php8.1-json php8.1-mbstring php8.1-mysql php8.1-snmp php8.1-xml php8.1-zip php8.1-cgi php8.1-fpm php8.1-phpdbg libapache2-mod-php8.1 libphp8.1-embed
 ```
 ![image](https://user-images.githubusercontent.com/93135833/208249604-f2fd0119-e203-40a9-8656-d52c14c5aac9.png)  
 sudo a2enmod php8.1  
