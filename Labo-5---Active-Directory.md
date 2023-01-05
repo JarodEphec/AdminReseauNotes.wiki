@@ -346,3 +346,12 @@ Terminez ensuite la configuration. Vous pourrez voir dans la liste des taches d√
 
 # Bibliographie
 
+https://openclassrooms.com/fr/courses/6344196-planifiez-vos-taches-avec-des-scripts-powershell-sur-windows-server/6527998-automatisez-la-configuration-d-active-directory-avec-powershell
+
+https://openclassrooms.com/fr/courses/6344196-planifiez-vos-taches-avec-des-scripts-powershell-sur-windows-server/6528122-automatisez-des-taches-de-sauvegarde-avec-des-scripts-powershell
+
+https://www.it-connect.fr/cours/administrer-active-directory-avec-powershell/
+
+https://blog.kaniski.eu/2017/04/scheduling-a-powershell-script-with-arguments/
+
+
