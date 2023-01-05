@@ -13,7 +13,7 @@ Nous devons également automatiser l'utilisation du script 1 pour faire en sorte
 
 # Prérequis
 
-Pour mettre en place ce labo nous avons besoin du Domain Controller sur lequel est installé un Active Directory. Ces points sont abordés lors du [laboratoire précédent](https://github.com/JarodEphec/AdminReseauNotes/wiki/Labo-4-Active-Directory).
+Pour mettre en place ce labo nous avons besoin du Domain Controller sur lequel est installé un Active Directory. Ces points sont abordés lors du [laboratoire précédent](https://github.com/JarodEphec/AdminReseauNotes/wiki/Labo-4---Active-Directory).
 
 # Ressources
 
