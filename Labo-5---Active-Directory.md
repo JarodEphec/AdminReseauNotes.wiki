@@ -18,7 +18,7 @@ Pour mettre en place ce labo nous avons besoin du Domain Controller sur lequel e
 # Ressources
 
 Si des termes vous sont inconnus ou pour vous renseigner sur les manipulations effectués par l'équipe au préalable, n'hésitez pas à vous référer aux différents documents : 
-- [[Active Directory Labo 4]] : manipulations sur la création d'un AD et sa gestion.
+- [[Labo 4 Active Directory]] : manipulations sur la création d'un AD et sa gestion.
 - [[Synthèses]] : explications concernant certains termes précis, technologies, etc. Cette page de synthèses est agrémentée de manière continue au fil des laboratoires.
 
 
