@@ -1,8 +1,16 @@
-Avant de commencer, petit noté par apport a l'exécution des commandes.
+Avant de commencer, petit note par apport a l'exécution des commandes.
 
-* Nous supposons que l'utilisateur `root` quand celui-ci n'est pas spécifié.
+* Nous supposons que l'utilisateur `root` quand celui-ci n'est pas spécifié. Pour changer d'utilisateur vous pouvez : 
+ 1. Utiliser la commande `sudo` avant chaque commande si votre utilisateur actuel fait partie du groupe `wheel` et que la commande `sudo` est installée.
+ 2. Faire la commande `su` pour se connecter en tant que `root`.
+```
+su
+```
 
-* Nous supposons que l'utilisateur utilise `ubuntu 20.04 lts server`.
+* Nous supposons que l'utilisateur utilise `ubuntu 20.04 lts server`, ceci peut-être vérifier avec la commande : 
+```
+uname -a
+```
 
 * Nous supposons que l'utilisateur son cache `apt` à jour grâce à la commande : 
 ```
