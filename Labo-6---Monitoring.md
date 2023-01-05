@@ -1,3 +1,14 @@
+Avant de commencer, petit noté par apport a l'exécution des commandes.
+
+* Nous supposons que l'utilisateur `root` quand celui-ci n'est pas spécifié.
+
+* Nous supposons que l'utilisateur utilise `ubuntu 20.04 lts server`.
+
+* Nous supposons que l'utilisateur son cache `apt` à jour grâce à la commande : 
+```
+apt update
+``` 
+
 ![image](https://user-images.githubusercontent.com/93135833/208246405-747adc8f-d3e8-4a4f-b57a-90527b904ee9.png)
 
 
@@ -9,7 +20,7 @@ apt install snmpd snmp libsnmp-dev
 
 installer les librairies 
 ```
-apt-get install snmp-mibs-downloader
+apt install snmp-mibs-downloader
 ```  
 snmpwalk ne diffère pas beaucoup de snmpget pour ce qui est de l’interrogation des données. La différence réside principalement dans l’exécution des commandes : alors que snmpget renvoie uniquement une valeur concernant l’Obect-ID demandé ou affiche un message d’erreur lorsqu’aucun objet n’est disponible pour le numéro d’identification, snmpwalk passe également par l’ensemble des sous-nœuds. Ceci permet notamment d’afficher une liste détaillée des informations système pertinentes lorsque le numéro d’identification est connu de la base MIB correspondante.   
 
@@ -34,8 +45,8 @@ PHP 8.2 not supported !!!
 Nous avons donc due installer php 8.1. Pour ce faire nous avons installer tout les paquets requis de php mais en spécifiant la version 8.1.
 
 ```
-sudo apt install php8.1
-sudo apt install php8.1-mysql php8.1-mbstring php8.1-xml php8.1-curl php8.1-gd php8.1-cli php8.1-curl php8.1-fpm php8.1-gd php8.1-gmp php8.1-json php8.1-mbstring php8.1-mysql php8.1-snmp php8.1-xml php8.1-zip php8.1-cgi php8.1-fpm php8.1-phpdbg libapache2-mod-php8.1 libphp8.1-embed
+apt install php8.1
+apt install php8.1-mysql php8.1-mbstring php8.1-xml php8.1-curl php8.1-gd php8.1-cli php8.1-curl php8.1-fpm php8.1-gd php8.1-gmp php8.1-json php8.1-mbstring php8.1-mysql php8.1-snmp php8.1-xml php8.1-zip php8.1-cgi php8.1-fpm php8.1-phpdbg libapache2-mod-php8.1 libphp8.1-embed
 ```
 ![image](https://user-images.githubusercontent.com/93135833/208249604-f2fd0119-e203-40a9-8656-d52c14c5aac9.png)  
 sudo a2enmod php8.1  
