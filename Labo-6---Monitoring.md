@@ -77,7 +77,29 @@ sudo a2enmod php8.1
 sudo update-alternatives --set php /usr/bin/php8.1   
 https://fedingo.com/how-to-change-php-version-in-ubuntu/  
 
-## LibreNMS
+## Installation avec docker
+
+Pendant le blocus, notre serveur ubuntu à rencontrer des problèmes critique qui a rendu des paquets comme `nginx` et `php` inutilisable.
+
+Nous devions de ce fait réinstaller librenms mais ne voulions plus retomber dans l'enfer des dépendences, c'est pourquoi nous avons opter pour la méthode `docker`.
+
+
+![Capture d’écran du 2023-01-07 12-50-31](https://user-images.githubusercontent.com/92374656/211150873-7e5c4a22-6e1d-4953-9e2b-bd1d6e39f9a3.png)
+![Capture d’écran du 2023-01-07 12-54-35](https://user-images.githubusercontent.com/92374656/211150877-004ab349-e9a9-4173-af72-9489c54b275e.png)
+![Capture d’écran du 2023-01-07 12-55-17](https://user-images.githubusercontent.com/92374656/211150885-55d6162d-feef-4949-b05d-9210eb86780b.png)
+![Capture d’écran du 2023-01-07 13-37-51](https://user-images.githubusercontent.com/92374656/211151038-278dee1a-18e4-49a6-9d26-34c8af4a3e87.png)
+![Capture d’écran du 2023-01-07 13-01-04](https://user-images.githubusercontent.com/92374656/211150896-c656f506-e842-4d7e-9f29-5b4e43dffa40.png)
+![Capture d’écran du 2023-01-07 13-31-54](https://user-images.githubusercontent.com/92374656/211150918-7f741916-4f3e-43c7-8c78-1fb16f0ddb6e.png)
+![Capture d’écran du 2023-01-07 13-32-57](https://user-images.githubusercontent.com/92374656/211150922-41199dba-ad19-4de5-95d1-2052a9c88822.png)
+![Capture d’écran du 2023-01-07 13-33-27](https://user-images.githubusercontent.com/92374656/211150925-c13937b3-d0ec-42e2-836d-bd3abed315f3.png)
+![Capture d’écran du 2023-01-07 13-33-49](https://user-images.githubusercontent.com/92374656/211150928-5fe3d887-523d-4b8a-9062-d7c09e6bd32f.png)
+![Capture d’écran du 2023-01-07 13-23-15](https://user-images.githubusercontent.com/92374656/211150931-92c568bc-398e-46de-8049-e5fb949de001.png)
+![Capture d’écran du 2023-01-07 13-24-31](https://user-images.githubusercontent.com/92374656/211150934-5e2d2a78-acb6-40e7-9e07-6353ecc58609.png)
+
+
+
+
+## Interface web LibreNMS 
 ![image](https://user-images.githubusercontent.com/93135833/208250617-d45f3296-82d1-43e1-9f51-6441ff6977b2.png)  
 ![image](https://user-images.githubusercontent.com/93135833/208250734-2535cff8-724a-41bb-8cc3-a8742722987d.png)  
 ![image](https://user-images.githubusercontent.com/93135833/208250770-657f0e88-813e-4ffd-9037-e443a8c4288f.png)  
