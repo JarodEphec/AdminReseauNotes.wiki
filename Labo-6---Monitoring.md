@@ -85,7 +85,6 @@ Nous devions de ce fait réinstaller librenms mais ne voulions plus retomber dan
 
 
 ![Capture d’écran du 2023-01-07 12-50-31](https://user-images.githubusercontent.com/92374656/211150873-7e5c4a22-6e1d-4953-9e2b-bd1d6e39f9a3.png)
-![Capture d’écran du 2023-01-07 12-54-35](https://user-images.githubusercontent.com/92374656/211150877-004ab349-e9a9-4173-af72-9489c54b275e.png)
 ![Capture d’écran du 2023-01-07 12-55-17](https://user-images.githubusercontent.com/92374656/211150885-55d6162d-feef-4949-b05d-9210eb86780b.png)
 ![Capture d’écran du 2023-01-07 13-37-51](https://user-images.githubusercontent.com/92374656/211151038-278dee1a-18e4-49a6-9d26-34c8af4a3e87.png)
 ![Capture d’écran du 2023-01-07 13-01-04](https://user-images.githubusercontent.com/92374656/211150896-c656f506-e842-4d7e-9f29-5b4e43dffa40.png)
