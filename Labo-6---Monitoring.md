@@ -57,7 +57,7 @@ snmpget -v2c -c public -O fT 10.0.0.201 sysLocation.0
 ```
 * Nombre de PSU (Power Supply Unit)
 ```
-snmpwalk -v2c -c public 10.0.0.201 | grep -o -i 'Power Supply' | wc -l
+snmpwalk -v2c -c public 10.0.0.201 | grep -o 'Power Supply' | wc -l
 ```
 # LibreNMS
 ## Installation à la main  
@@ -101,38 +101,22 @@ Nous devons ensuite créer la base de données qui va contenir les informations 
 Finalement, dans le fichier **librenms.conf**, il faut enlever le commentaire devant le **listen** et il faut aussi bien le configurer car sinon LibreNMS n'écoutera jamais au bon endroit:  
 ![image](https://user-images.githubusercontent.com/93135833/208250494-68f899e1-f4b7-4928-b8b9-f1a93e4a2886.png)  
 ![image](https://user-images.githubusercontent.com/93135833/208248871-2630e455-eaa5-48b7-9e13-0a0a4abaaefe.png)  
-
-## Installation avec docker
-
-Pendant le blocus, notre serveur ubuntu à rencontrer des problèmes critique qui a rendu des paquets comme `nginx` et `php` inutilisable.
-
-Nous devions de ce fait réinstaller librenms mais ne voulions plus retomber dans l'enfer des dépendences, c'est pourquoi nous avons opter pour la méthode `docker`.
-
-
-![Capture d’écran du 2023-01-07 12-50-31](https://user-images.githubusercontent.com/92374656/211150873-7e5c4a22-6e1d-4953-9e2b-bd1d6e39f9a3.png)
-![Capture d’écran du 2023-01-07 12-55-17](https://user-images.githubusercontent.com/92374656/211150885-55d6162d-feef-4949-b05d-9210eb86780b.png)
-![Capture d’écran du 2023-01-07 13-37-51](https://user-images.githubusercontent.com/92374656/211151038-278dee1a-18e4-49a6-9d26-34c8af4a3e87.png)
-![Capture d’écran du 2023-01-07 13-01-04](https://user-images.githubusercontent.com/92374656/211150896-c656f506-e842-4d7e-9f29-5b4e43dffa40.png)
-![Capture d’écran du 2023-01-07 13-31-54](https://user-images.githubusercontent.com/92374656/211150918-7f741916-4f3e-43c7-8c78-1fb16f0ddb6e.png)
-![Capture d’écran du 2023-01-07 13-32-57](https://user-images.githubusercontent.com/92374656/211150922-41199dba-ad19-4de5-95d1-2052a9c88822.png)
-![Capture d’écran du 2023-01-07 13-33-27](https://user-images.githubusercontent.com/92374656/211150925-c13937b3-d0ec-42e2-836d-bd3abed315f3.png)
-![Capture d’écran du 2023-01-07 13-33-49](https://user-images.githubusercontent.com/92374656/211150928-5fe3d887-523d-4b8a-9062-d7c09e6bd32f.png)
-![Capture d’écran du 2023-01-07 13-23-15](https://user-images.githubusercontent.com/92374656/211150931-92c568bc-398e-46de-8049-e5fb949de001.png)
-![Capture d’écran du 2023-01-07 13-24-31](https://user-images.githubusercontent.com/92374656/211150934-5e2d2a78-acb6-40e7-9e07-6353ecc58609.png)
-
-
-
-
-## Interface web LibreNMS 
+###  Configuration
+Nous allons sur l'interface web:  
 ![image](https://user-images.githubusercontent.com/93135833/208250617-d45f3296-82d1-43e1-9f51-6441ff6977b2.png)  
+Nous configurons les quelques options pour la base de données:  
 ![image](https://user-images.githubusercontent.com/93135833/208250734-2535cff8-724a-41bb-8cc3-a8742722987d.png)  
-![image](https://user-images.githubusercontent.com/93135833/208250770-657f0e88-813e-4ffd-9037-e443a8c4288f.png)  
+Nous créons l'utilisateur admin:   
 ![image](https://user-images.githubusercontent.com/93135833/208250814-16ba0253-56d2-4525-8189-aa9b12732eff.png)  
+Finalement, LibreNMS nous propose quelques dernières préférences:  
 ![image](https://user-images.githubusercontent.com/93135833/208250848-a0c24955-0051-4edd-84ce-d1f9893798ab.png)  
 ![image](https://user-images.githubusercontent.com/93135833/208250878-fb0b01a1-ed9b-490b-a6e0-886554c5c788.png)  
+Nous pouvons donc ensuite nous connecter avec l'utilisateur que l'on vient de créer
 ![image](https://user-images.githubusercontent.com/93135833/208250930-41b7dd24-f42f-49d9-9989-33ff78cb37b5.png)  
-![image](https://user-images.githubusercontent.com/93135833/208251004-cbc65fbe-5637-4338-9e2a-11bed248beab.png)  
+Maintenant, nous allons pouvoir ajouter une machine à monitorer. Pour ce faire, on va dans **Devices>Add Device**.    
 ![image](https://user-images.githubusercontent.com/93135833/208251055-238a3066-6557-4b61-a2c0-c0ee4cc525bd.png)  
+
+![Capture d’écran du 2023-01-07 13-23-15](https://user-images.githubusercontent.com/92374656/211150931-92c568bc-398e-46de-8049-e5fb949de001.png)
 ![image](https://user-images.githubusercontent.com/93135833/208251179-9aaf66b2-6f72-4983-b9a6-34172525d087.png)  
 ![image](https://user-images.githubusercontent.com/93135833/208251194-0b2e498f-fddc-4673-bba9-27f7afaaaa37.png) 
 
@@ -148,9 +132,51 @@ Problème
 ![image](https://user-images.githubusercontent.com/93135833/208251279-8811f09e-ace9-4a96-9416-67b36282eedf.png)   
 [Pour les alertes](http://10.128.3.21/device/device=1/tab=edit/section=alert-rules/)
 
+## Installation avec docker
 
+Pendant le blocus, notre serveur ubuntu a rencontré des problèmes critiques qui ont rendu des paquets comme `nginx` et `php` inutilisable.
 
-
+Nous avons dus de ce fait réinstaller librenms mais ne voulions plus retomber dans les problèmes de dépendances, c'est pourquoi nous avons opté pour la méthode `docker`.  
+Pour ce faire, nous devons créer un dossier librenms dans lequel nous allons installer LibreNMS:  
+```  
+mkdir librenms  
+cd librenms  
+``` 
+Ensuite, nous allons télécharger les fichiers de configuration docker et le décompresser:  
+```  
+wget https://github.com/librenms/docker/archive/refs/heads/master.zip  
+unzip master.zip  
+``` 
+![Capture d’écran du 2023-01-07 12-50-31](https://user-images.githubusercontent.com/92374656/211150873-7e5c4a22-6e1d-4953-9e2b-bd1d6e39f9a3.png)  
+Nous pouvons donc voir que nous avons bien les bons fichiers: 
+```  
+cd ./docker-master/examples/compose  
+ls -a  
+``` 
+![Capture d’écran du 2023-01-07 12-55-17](https://user-images.githubusercontent.com/92374656/211150885-55d6162d-feef-4949-b05d-9210eb86780b.png)  
+**ATTENTION:** n'oubliez pas de changer le mot de passe de MYSQL dans le `.env`.  
+![Capture d’écran du 2023-01-07 13-37-51](https://user-images.githubusercontent.com/92374656/211151038-278dee1a-18e4-49a6-9d26-34c8af4a3e87.png)  
+**ATTENTION:** nous avons eu un problème. La version de Docker que nous utilisons n'était pas la même version que celle attendue par LibreNMS. Nous avons  dû donc adapter certaines choses.  
+![Capture d’écran du 2023-01-07 13-01-04](https://user-images.githubusercontent.com/92374656/211150896-c656f506-e842-4d7e-9f29-5b4e43dffa40.png)  
+Tout d'abord, nous avons dû exporter le nom du projet:   
+```  
+export COMPOSE_PROJECT_NAME=librenms  
+``` 
+![Capture d’écran du 2023-01-07 13-31-54](https://user-images.githubusercontent.com/92374656/211150918-7f741916-4f3e-43c7-8c78-1fb16f0ddb6e.png)  
+Nous avons dû renommer le dossier dans lequel ce trouve le docker-compose:  
+```  
+mv compose librenms  
+```   
+![Capture d’écran du 2023-01-07 13-32-57](https://user-images.githubusercontent.com/92374656/211150922-41199dba-ad19-4de5-95d1-2052a9c88822.png)  
+Nous avons dû enlever la première ligne du `docker-compose.yml` qui était `name: librenms` :  
+![Capture d’écran du 2023-01-07 13-33-27](https://user-images.githubusercontent.com/92374656/211150925-c13937b3-d0ec-42e2-836d-bd3abed315f3.png)  
+Finalement, nous avons lancé le Docker:  
+``` 
+docker-compose up -d  
+``` 
+![Capture d’écran du 2023-01-07 13-33-49](https://user-images.githubusercontent.com/92374656/211150928-5fe3d887-523d-4b8a-9062-d7c09e6bd32f.png)  
+Une fois tout ceci fait, nous allons sur l'interface web de la machine (http://10.128.3.21:8000/). Contrairement à la façon de le faire à la main, ici, nous devons juste configurer l'utilisateur.  
+![Capture d’écran du 2023-01-07 13-24-31](https://user-images.githubusercontent.com/92374656/211150934-5e2d2a78-acb6-40e7-9e07-6353ecc58609.png)  
 
 ## Mise en place d'une alerte vérifiant la mémoire vive
 
