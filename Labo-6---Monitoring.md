@@ -60,34 +60,47 @@ snmpget -v2c -c public -O fT 10.0.0.201 sysLocation.0
 snmpget -v2c -c public -O fT 10.0.0.201 sysContact.0
 ```
 # LibreNMS
-   
-```
-useradd librenms -d /opt/librenms -M -r -s "$bash"
-```  
-![image](https://user-images.githubusercontent.com/93135833/208247683-bc95d232-9b62-4177-9025-63079549f487.png)   
-```  
-nano /etc/php/8.1/fpm/php.ini
-nano /etc/php/8.1/cli/php.ini
-```  
-
-![image](https://user-images.githubusercontent.com/93135833/208248289-e9479b94-bdc5-47f5-89cb-99bcf121ec2b.png)   
-![image](https://user-images.githubusercontent.com/93135833/208248520-3288ac6f-f0c3-4e60-8c08-e388d97775fd.png)  
-![image](https://user-images.githubusercontent.com/93135833/208248606-ba05322c-996a-4829-b684-028d0d21cd2f.png)  
-![image](https://user-images.githubusercontent.com/93135833/208248669-d96c6c1e-b8c1-4561-bfdb-54ba6c77c126.png)  
-![image](https://user-images.githubusercontent.com/93135833/208250494-68f899e1-f4b7-4928-b8b9-f1a93e4a2886.png)  
-![image](https://user-images.githubusercontent.com/93135833/208248871-2630e455-eaa5-48b7-9e13-0a0a4abaaefe.png)  
-PHP 8.2 not supported !!!
-
-Nous avons donc due installer php 8.1. Pour ce faire nous avons installer tout les paquets requis de php mais en spécifiant la version 8.1.
-
+## Installation à la main  
+### Problème version PHP 
+**ATTENTION:** Nous avons eu un problème. Durant toute l'installation, nous avons utilisé PHP 8.2 . C'est seulement à la fin que nous avons réalisé que PHP 8.2 n'est pas supporté par LibreNMS.  
+![image](https://user-images.githubusercontent.com/93135833/208249604-f2fd0119-e203-40a9-8656-d52c14c5aac9.png)  
+Nous avons donc dû installer PHP 8.1. Pour ce faire, nous avons installé tout les paquets requis de PHP mais en spécifiant la version 8.1:  
 ```
 apt install php8.1
 apt install php8.1-mysql php8.1-mbstring php8.1-xml php8.1-curl php8.1-gd php8.1-cli php8.1-curl php8.1-fpm php8.1-gd php8.1-gmp php8.1-json php8.1-mbstring php8.1-mysql php8.1-snmp php8.1-xml php8.1-zip php8.1-cgi php8.1-fpm php8.1-phpdbg libapache2-mod-php8.1 libphp8.1-embed
 ```
-![image](https://user-images.githubusercontent.com/93135833/208249604-f2fd0119-e203-40a9-8656-d52c14c5aac9.png)  
+Une fois ceci fait, on a dû changer la version de PHP qu'on utilisait:  
+```
 sudo a2enmod php8.1  
 sudo update-alternatives --set php /usr/bin/php8.1   
-https://fedingo.com/how-to-change-php-version-in-ubuntu/  
+```
+Source: https://fedingo.com/how-to-change-php-version-in-ubuntu/  
+Durant toute l'installation, il faudra donc comprendre qu'il faut écrire PHP8.1 au lieu de PHP8.2
+### Installation
+Tout d'abord, il faut ajouter un utilisateur qui pourra accéder à LibreNMS:  
+```
+useradd librenms -d /opt/librenms -M -r -s "$bash"
+```  
+
+Il faut aussi mettre le bon fuseau horaire. Pour cela, il faut le changer dans les fichiers de PHP:  
+```  
+nano /etc/php/8.1/fpm/php.ini
+nano /etc/php/8.1/cli/php.ini
+```  
+Dans notre cas, nous allons mettre **Europe/Brussels**.  
+![image](https://user-images.githubusercontent.com/93135833/208248289-e9479b94-bdc5-47f5-89cb-99bcf121ec2b.png)   
+Il faut aussi taper une commande:
+```  
+timedatectl set-timezone Europe/Brussels
+``` 
+![image](https://user-images.githubusercontent.com/93135833/208248520-3288ac6f-f0c3-4e60-8c08-e388d97775fd.png)  
+Veillez à bien avoir votre fichier 50-server.cnf configuré comme le nôtre:  
+![image](https://user-images.githubusercontent.com/93135833/208248606-ba05322c-996a-4829-b684-028d0d21cd2f.png)  
+Nous devons ensuite créer la base de données qui va contenir les informations concernant les rapports le LibreNMS. Pour cela, nous utilisons mariadb:  
+![image](https://user-images.githubusercontent.com/93135833/208248669-d96c6c1e-b8c1-4561-bfdb-54ba6c77c126.png)  
+Finalement, dans le fichier **librenms.conf**, il faut enlever le commentaire devant le **listen** et il faut aussi bien le configurer car sinon LibreNMS n'écoutera jamais au bon endroit:  
+![image](https://user-images.githubusercontent.com/93135833/208250494-68f899e1-f4b7-4928-b8b9-f1a93e4a2886.png)  
+![image](https://user-images.githubusercontent.com/93135833/208248871-2630e455-eaa5-48b7-9e13-0a0a4abaaefe.png)  
 
 ## Installation avec docker
 
