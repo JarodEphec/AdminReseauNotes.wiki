@@ -1,42 +1,52 @@
-Avant de commencer, petit note par apport a l'exécution des commandes.
+# Prérequis
+Pour faire ce labo, il faut avoir une VM Ubuntu 20.04 lts server.
+# Informations générales 
+Avant de commencer, petit note par rapport à l'exécution des commandes.
 
-* Nous supposons que l'utilisateur `root` quand celui-ci n'est pas spécifié. Pour changer d'utilisateur vous pouvez : 
+* Nous supposons que l'utilisateur est `root` quand celui-ci n'est pas spécifié. Pour changer d'utilisateur vous pouvez : 
  1. Utiliser la commande `sudo` avant chaque commande si votre utilisateur actuel fait partie du groupe `wheel` et que la commande `sudo` est installée.
  2. Faire la commande `su` pour se connecter en tant que `root`.
 ```
 su
 ```
 
-* Nous supposons que l'utilisateur utilise `ubuntu 20.04 lts server`, ceci peut-être vérifier avec la commande : 
+* Nous supposons que l'utilisateur utilise `ubuntu 20.04 lts server`, ceci peut-être vérifié avec la commande : 
 ```
 uname -a
 ```
 
-* Nous supposons que l'utilisateur son cache `apt` à jour grâce à la commande : 
+* Nous supposons que l'utilisateur a son cache `apt` à jour grâce à la commande : 
 ```
 apt update
 ``` 
-
-![image](https://user-images.githubusercontent.com/93135833/208246405-747adc8f-d3e8-4a4f-b57a-90527b904ee9.png)
-
-
-
-installer snmp
+# Installation des packages nécessaires 
+Nous allons tout d'abord installer SNMP
 ```
 apt install snmpd snmp libsnmp-dev
 ```
 
-installer les librairies 
+Installer les librairies pour bien faire fonctionner SNMP
 ```
 apt install snmp-mibs-downloader
 ```  
-snmpwalk ne diffère pas beaucoup de snmpget pour ce qui est de l’interrogation des données. La différence réside principalement dans l’exécution des commandes : alors que snmpget renvoie uniquement une valeur concernant l’Obect-ID demandé ou affiche un message d’erreur lorsqu’aucun objet n’est disponible pour le numéro d’identification, snmpwalk passe également par l’ensemble des sous-nœuds. Ceci permet notamment d’afficher une liste détaillée des informations système pertinentes lorsque le numéro d’identification est connu de la base MIB correspondante.   
+# Visualiser des informations grâce à SNMP
+snmpwalk ne diffère pas beaucoup de snmpget pour ce qui est de l’interrogation des données. La différence réside principalement dans l’exécution des commandes : alors que snmpget renvoie uniquement une valeur concernant l’Obect-ID demandé ou affiche un message d’erreur lorsqu’aucun objet n’est disponible pour le numéro d’identification, snmpwalk passe également par l’ensemble des sous-nœuds. Ceci permet notamment d’afficher une liste détaillée des informations système pertinentes lorsque le numéro d’identification est connu de la base MIB correspondante.    
+**Exemples:**  
+* Avec snmpwalk  
+![image](https://user-images.githubusercontent.com/93135833/208247129-9caeb9ba-e7f4-4eb8-ac73-93f841986676.png)  
+* Avec snmpget  
+![image](https://user-images.githubusercontent.com/93135833/208246405-747adc8f-d3e8-4a4f-b57a-90527b904ee9.png)  
 
-![image](https://user-images.githubusercontent.com/93135833/208247129-9caeb9ba-e7f4-4eb8-ac73-93f841986676.png)
-## Commande pour déduction d'information sur l’hôte 10.0.0.201
+Voici quelques commandes pour avoir des informations précises sur l’hôte 10.0.0.201:  
 
 * Type de device
+```
+snmpget -v2c -c public -O fT 10.0.0.201 sysDescr.0
+```
 * Modèle
+```
+snmpget -v2c -c public -O fT 10.0.0.201 sysDescr.0
+```
 * Personne de contact
 ```
 snmpget -v2c -c public -O fT 10.0.0.201 sysContact.0
@@ -46,7 +56,9 @@ snmpget -v2c -c public -O fT 10.0.0.201 sysContact.0
 snmpget -v2c -c public -O fT 10.0.0.201 sysLocation.0
 ```
 * Nombre de PSU (Power Supply Unit)
-
+```
+snmpget -v2c -c public -O fT 10.0.0.201 sysContact.0
+```
 # LibreNMS
    
 ```
