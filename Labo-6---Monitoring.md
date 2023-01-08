@@ -190,6 +190,19 @@ On nous demande d'envoyer une alerte quand la mémoire vive dépasse 60% de la m
 
 <img width="908" alt="Capture d’écran 2022-12-17 à 18 01 55" src="https://user-images.githubusercontent.com/94830560/208253466-85163181-f3f9-432f-b6e2-a96358606210.png">
 
+# Bibliographie
+## snmp
+* https://www.ionos.com/digitalguide/server/know-how/snmp-tutorial/
+* https://www.dpstele.com/snmp/what-does-oid-network-elements.php
+* https://docs.oracle.com/cd/E19201-01/820-6413-13/SNMP_commands_reference_appendix.html
+* https://ubuntu.pkgs.org/20.04/ubuntu-multiverse-amd64/snmp-mibs-downloader_1.2_all.deb.html
+## LibreNMS
+* https://docs.librenms.org/Installation/Install-LibreNMS/#install-required-packages
+* https://docs.librenms.org/Installation/Install-LibreNMS/
+* https://docs.librenms.org/Installation/Docker/
+* https://community.librenms.org/t/alert-for-cpu-and-memory-usage/12582/2
+
+
 
 
 
