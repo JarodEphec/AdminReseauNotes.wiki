@@ -138,8 +138,12 @@ et changer le server-name en mettant l'IP:
 
 Pendant le blocus, notre serveur ubuntu a rencontré des problèmes critiques qui ont rendu des paquets comme `nginx` et `php` inutilisable.
 
-Nous avons dus de ce fait réinstaller librenms mais ne voulions plus retomber dans les problèmes de dépendances, c'est pourquoi nous avons opté pour la méthode `docker`.  
-Pour ce faire, nous devons créer un dossier librenms dans lequel nous allons installer LibreNMS:  
+Nous avons dus de ce fait réinstaller librenms mais ne voulions plus retomber dans des problèmes de dépendances, c'est pourquoi nous avons opté pour la méthode `docker`.  
+Pour ce faire, nous avons installer `docker` avec la commande : 
+```
+snap install docker
+```
+Nous avons créer un dossier librenms dans lequel nous allons placer les fichiers de LibreNMS:  
 ```  
 mkdir librenms  
 cd librenms  
