@@ -115,22 +115,24 @@ Nous pouvons donc ensuite nous connecter avec l'utilisateur que l'on vient de cr
 ![image](https://user-images.githubusercontent.com/93135833/208250930-41b7dd24-f42f-49d9-9989-33ff78cb37b5.png)  
 Maintenant, nous allons pouvoir ajouter une machine à monitorer. Pour ce faire, on va dans **Devices>Add Device**.    
 ![image](https://user-images.githubusercontent.com/93135833/208251055-238a3066-6557-4b61-a2c0-c0ee4cc525bd.png)  
-
-![Capture d’écran du 2023-01-07 13-23-15](https://user-images.githubusercontent.com/92374656/211150931-92c568bc-398e-46de-8049-e5fb949de001.png)
-![image](https://user-images.githubusercontent.com/93135833/208251179-9aaf66b2-6f72-4983-b9a6-34172525d087.png)  
+Nous pouvons indiquer les différents paramètres:  
+![image](https://user-images.githubusercontent.com/93135833/208251179-9aaf66b2-6f72-4983-b9a6-34172525d087.png) 
+![Capture d’écran du 2023-01-07 13-23-15](https://user-images.githubusercontent.com/92374656/211150931-92c568bc-398e-46de-8049-e5fb949de001.png)  
+Et voilà, l'appareil a été enregistré.  
 ![image](https://user-images.githubusercontent.com/93135833/208251194-0b2e498f-fddc-4673-bba9-27f7afaaaa37.png) 
 
-
-
-![image](https://user-images.githubusercontent.com/93135833/208251323-499ac9bf-1478-415d-a7a3-7941c35bbb75.png)  
-![image](https://user-images.githubusercontent.com/93135833/208251341-2dd87a62-d636-4ed2-8486-6022bb6fa675.png)  
-
-Problème
-![image](https://user-images.githubusercontent.com/93135833/208251304-df1496a4-7eee-488f-b073-864f8c4c2a10.png)   
+**ATTENTION:** Nous avons eu un problème. Quand on changeait de page, NGINX nous redirigeait avec **librenms.example.com** ce qui ne fonctionnait pas:  
+Fonctionne pas  
+![image](https://user-images.githubusercontent.com/93135833/208251304-df1496a4-7eee-488f-b073-864f8c4c2a10.png)     
+Fonctionne  
 ![image](https://user-images.githubusercontent.com/93135833/208251288-f3326571-c5de-406e-bbb8-da9f726e3efb.png)  
-
+Pour régler ce soucis, il faut aller ici:  
+```  
+nano /etc/nginx/sites-available/default  
+```  
+et changer le server-name en mettant l'IP:  
 ![image](https://user-images.githubusercontent.com/93135833/208251279-8811f09e-ace9-4a96-9416-67b36282eedf.png)   
-[Pour les alertes](http://10.128.3.21/device/device=1/tab=edit/section=alert-rules/)
+
 
 ## Installation avec docker
 
@@ -178,7 +180,11 @@ docker-compose up -d
 Une fois tout ceci fait, nous allons sur l'interface web de la machine (http://10.128.3.21:8000/). Contrairement à la façon de le faire à la main, ici, nous devons juste configurer l'utilisateur.  
 ![Capture d’écran du 2023-01-07 13-24-31](https://user-images.githubusercontent.com/92374656/211150934-5e2d2a78-acb6-40e7-9e07-6353ecc58609.png)  
 
-## Mise en place d'une alerte vérifiant la mémoire vive
+# Mise en place d'une alerte vérifiant la mémoire vive
+Pour configurer une alerte, allez sur l'appareil voulu et appuyez sur le petit engrenage:  
+![image](https://user-images.githubusercontent.com/93135833/208251323-499ac9bf-1478-415d-a7a3-7941c35bbb75.png)  
+Cliquez ici sur **Alert Rules**
+![image](https://user-images.githubusercontent.com/93135833/208251341-2dd87a62-d636-4ed2-8486-6022bb6fa675.png)  
 
 On nous demande d'envoyer une alerte quand la mémoire vive dépasse 60% de la mémoire vive totale, et ce pendant au moins une minute. Nous utilisons `mempools.mempool_perc` pour mesurer le pourcentage de mémoire utilisée. On met "1m" dans le Delay pour vérifier que cette règle reste vraie pendant une minute. "Interval" permets de mettre en place un délai entre les alertes.
 
