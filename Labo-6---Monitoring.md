@@ -57,7 +57,7 @@ snmpget -v2c -c public -O fT 10.0.0.201 sysLocation.0
 ```
 * Nombre de PSU (Power Supply Unit)
 ```
-snmpget -v2c -c public -O fT 10.0.0.201 sysContact.0
+snmpwalk -v2c -c public 10.0.0.201 | grep -o -i 'Power Supply' | wc -l
 ```
 # LibreNMS
 ## Installation à la main  
@@ -154,7 +154,7 @@ Problème
 
 ## Mise en place d'une alerte vérifiant la mémoire vive
 
-On nous demande de d'envoyer une alerte si on vérifie que la mémoire vive dépasse 60% de la mémoire vive totale, et ce pendant au moins une minute. Nous utilisons `mempools.mempool_perc` pour mesurer le pourcentage de mémoire utilisée. On mets "1m" dans le Delay pour vérifier que cette règle reste vraie pendant pendant une minute. "Interval" permets de mettre en place un délai entre les alertes.
+On nous demande d'envoyer une alerte quand la mémoire vive dépasse 60% de la mémoire vive totale, et ce pendant au moins une minute. Nous utilisons `mempools.mempool_perc` pour mesurer le pourcentage de mémoire utilisée. On met "1m" dans le Delay pour vérifier que cette règle reste vraie pendant une minute. "Interval" permets de mettre en place un délai entre les alertes.
 
 <img width="908" alt="Capture d’écran 2022-12-17 à 18 01 55" src="https://user-images.githubusercontent.com/94830560/208253466-85163181-f3f9-432f-b6e2-a96358606210.png">
 
