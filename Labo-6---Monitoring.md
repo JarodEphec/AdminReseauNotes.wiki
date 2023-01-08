@@ -131,7 +131,7 @@ Pour régler ce soucis, il faut aller ici:
 nano /etc/nginx/sites-available/default  
 ```  
 et changer le server-name en mettant l'IP:  
-![image](https://user-images.githubusercontent.com/93135833/208251279-8811f09e-ace9-4a96-9416-67b36282eedf.png)   
+![image](https://user-images.githubusercontent.com/93135833/211202767-17c53a2a-8bec-4018-aef6-0d89a0caafcd.png)   
 
 
 ## Installation avec docker
