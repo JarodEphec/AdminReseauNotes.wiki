@@ -77,11 +77,28 @@ sudo update-alternatives --set php /usr/bin/php8.1
 Source: https://fedingo.com/how-to-change-php-version-in-ubuntu/  
 Durant toute l'installation, il faudra donc comprendre qu'il faut écrire PHP8.1 au lieu de PHP8.2
 ### Installation
-Tout d'abord, il faut ajouter un utilisateur qui pourra accéder à LibreNMS:  
+Tout d'abord, il faut installer les dépendences (hors php car expliquer ci-dessus):
+
+```
+apt install acl curl fping git graphviz imagemagick mariadb-client mariadb-server mtr-tiny nginx-full nmap rrdtool snmp snmpd whois unzip python3-pymysql python3-dotenv python3-redis python3-setuptools python3-systemd python3-pip
+```
+
+Ajouter un utilisateur qui pourra accéder à LibreNMS:  
 ```
 useradd librenms -d /opt/librenms -M -r -s "$bash"
 ```  
-
+Téléchargé LibreNMS:
+```
+cd /opt
+git clone https://github.com/librenms/librenms.git
+```
+Donner a l'utilisateur librenms les permissions de lectures, d'écritures et d'execution requis pour le fonctionnement de LibreNMS:
+```
+chown -R librenms:librenms /opt/librenms
+chmod 771 /opt/librenms
+setfacl -d -m g::rwx /opt/librenms/rrd /opt/librenms/logs /opt/librenms/bootstrap/cache/ /opt/librenms/storage/
+setfacl -R -m g::rwx /opt/librenms/rrd /opt/librenms/logs /opt/librenms/bootstrap/cache/ /opt/librenms/storage/
+```
 Il faut aussi mettre le bon fuseau horaire. Pour cela, il faut le changer dans les fichiers de PHP:  
 ```  
 nano /etc/php/8.1/fpm/php.ini
@@ -89,12 +106,20 @@ nano /etc/php/8.1/cli/php.ini
 ```  
 Dans notre cas, nous allons mettre **Europe/Brussels**.  
 ![image](https://user-images.githubusercontent.com/93135833/208248289-e9479b94-bdc5-47f5-89cb-99bcf121ec2b.png)   
-Il faut aussi taper une commande:
+Il faut aussi s'assurer que le fuseau horaire est le bon sur notre le system Ubuntu, excécutée cette commande:
 ```  
 timedatectl set-timezone Europe/Brussels
 ``` 
 ![image](https://user-images.githubusercontent.com/93135833/208248520-3288ac6f-f0c3-4e60-8c08-e388d97775fd.png)  
-Veillez à bien avoir votre fichier 50-server.cnf configuré comme le nôtre:  
+Veillez à présent éditer le fichier `50-server.cnf`:
+```
+nano /etc/mysql/mariadb.conf.d/50-server.cnf
+```
+Dans la section `[mysql]` ajouté les lignes:
+```
+innodb_file_per_table=1
+lower_case_table_names=0
+``` 
 ![image](https://user-images.githubusercontent.com/93135833/208248606-ba05322c-996a-4829-b684-028d0d21cd2f.png)  
 Nous devons ensuite créer la base de données qui va contenir les informations concernant les rapports le LibreNMS. Pour cela, nous utilisons mariadb:  
 ![image](https://user-images.githubusercontent.com/93135833/208248669-d96c6c1e-b8c1-4561-bfdb-54ba6c77c126.png)  
