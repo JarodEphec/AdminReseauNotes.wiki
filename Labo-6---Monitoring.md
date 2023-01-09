@@ -111,7 +111,9 @@ Il faut aussi s'assurer que le fuseau horaire est le bon sur notre le system Ubu
 timedatectl set-timezone Europe/Brussels
 ``` 
 ![image](https://user-images.githubusercontent.com/93135833/208248520-3288ac6f-f0c3-4e60-8c08-e388d97775fd.png)  
-Veillez à présent éditer le fichier `50-server.cnf`:
+
+#### MariaDB
+Veuiller à présent éditer le fichier `50-server.cnf`:
 ```
 nano /etc/mysql/mariadb.conf.d/50-server.cnf
 ```
@@ -121,11 +123,86 @@ innodb_file_per_table=1
 lower_case_table_names=0
 ``` 
 ![image](https://user-images.githubusercontent.com/93135833/208248606-ba05322c-996a-4829-b684-028d0d21cd2f.png)  
-Nous devons ensuite créer la base de données qui va contenir les informations concernant les rapports le LibreNMS. Pour cela, nous utilisons mariadb:  
+
+Nous devons ensuite créer la base de données qui va contenir les informations concernant les rapports le LibreNMS. Pour cela, nous utilisons mariadb.
+
+Activer et lancer mariaDB:
+```
+systemctl enable mariadb
+systemctl restart mariadb
+```
+
+Lancer le shell mariaDB pour y créer la base de donnée et l'utilisateur requis pour le fonctionnement de LibreNMS: 
+
+```
+mysql -u root
+```
+Creer la base de donnée:
+```
+CREATE DATABASE librenms CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+```
+Creer l'utilisateur librenms pour la base de donnée en remplacant bien **password** par votre mot de passe:
+```
+CREATE USER 'librenms'@'localhost' IDENTIFIED BY 'password';
+```
+Donner lui les bons privilèges et quitter le shell mariaDB:
+```
+GRANT ALL PRIVILEGES ON librenms.* TO 'librenms'@'localhost';
+FLUSH PRIVILEGES;
+exit
+```
 ![image](https://user-images.githubusercontent.com/93135833/208248669-d96c6c1e-b8c1-4561-bfdb-54ba6c77c126.png)  
-Finalement, dans le fichier **librenms.conf**, il faut enlever le commentaire devant le **listen** et il faut aussi bien le configurer car sinon LibreNMS n'écoutera jamais au bon endroit:  
+#### PHP
+Copier le fichier PHP `www.conf` pour créer le fichier `librenms.conf`:
+```
+cp /etc/php/8.1/fpm/pool.d/www.conf /etc/php/8.1/fpm/pool.d/librenms.conf
+vi /etc/php/8.1/fpm/pool.d/librenms.conf
+```
+Dans ce fichier:
+* Changer `[www]` par `[librenms]`.
+* Changer la valeur de `user` et `groupe` pour `librenms`.
+* Mettre un nom unique pour `listen`:
+```
+listen = /run/php-fpm-librenms.sock
+``` 
 ![image](https://user-images.githubusercontent.com/93135833/208250494-68f899e1-f4b7-4928-b8b9-f1a93e4a2886.png)  
 ![image](https://user-images.githubusercontent.com/93135833/208248871-2630e455-eaa5-48b7-9e13-0a0a4abaaefe.png)  
+
+#### NGINX
+Éditer le fichier `librenms.conf`:
+```
+nano /etc/nginx/conf.d/librenms.conf
+```
+Coller cette configuration en changeant bien le `server_name` avec l'ip du serveur:
+```
+server {
+ listen      80;
+ server_name *changer moi*;
+ root        /opt/librenms/html;
+ index       index.php;
+
+ charset utf-8;
+ gzip on;
+ gzip_types text/css application/javascript text/javascript application/x-javascript image/svg+xml text/plain text/xsd text/xsl text/xml image/x-icon;
+ location / {
+  try_files $uri $uri/ /index.php?$query_string;
+ }
+ location ~ [^/]\.php(/|$) {
+  fastcgi_pass unix:/run/php-fpm-librenms.sock;
+  fastcgi_split_path_info ^(.+\.php)(/.+)$;
+  include fastcgi.conf;
+ }
+ location ~ /\.(?!well-known).* {
+  deny all;
+ }
+}
+```
+Enfin, supprimer la page par défaut de NGNIX pour qu'elle ne fasse pas d'interférance avec la page LibreNMS et redémarrer NGNIX et PHP:
+```
+rm /etc/nginx/sites-enabled/default
+systemctl restart nginx
+systemctl restart php8.1-fpm
+```
 ###  Configuration
 Nous allons sur l'interface web:  
 ![image](https://user-images.githubusercontent.com/93135833/208250617-d45f3296-82d1-43e1-9f51-6441ff6977b2.png)  
@@ -153,11 +230,13 @@ Fonctionne
 ![image](https://user-images.githubusercontent.com/93135833/208251288-f3326571-c5de-406e-bbb8-da9f726e3efb.png)  
 Pour régler ce soucis, il faut aller ici:  
 ```  
-nano /etc/nginx/sites-available/default  
+nano /etc/nginx/conf.d/librenms.conf 
 ```  
 et changer le server-name en mettant l'IP:  
-![image](https://user-images.githubusercontent.com/93135833/211202767-17c53a2a-8bec-4018-aef6-0d89a0caafcd.png)   
-
+ 
+```
+server_name *changer moi*;
+```
 
 ## Installation avec docker
 
