@@ -83,16 +83,16 @@ Tout d'abord, il faut installer les dépendences (hors php car expliquer ci-dess
 apt install acl curl fping git graphviz imagemagick mariadb-client mariadb-server mtr-tiny nginx-full nmap rrdtool snmp snmpd whois unzip python3-pymysql python3-dotenv python3-redis python3-setuptools python3-systemd python3-pip
 ```
 
-Ajouter un utilisateur qui pourra accéder à LibreNMS:  
+Ajoutez un utilisateur qui pourra accéder à LibreNMS:  
 ```
 useradd librenms -d /opt/librenms -M -r -s "$bash"
 ```  
-Téléchargé LibreNMS:
+Téléchargez LibreNMS:
 ```
 cd /opt
 git clone https://github.com/librenms/librenms.git
 ```
-Donner a l'utilisateur librenms les permissions de lectures, d'écritures et d'execution requis pour le fonctionnement de LibreNMS:
+Donnez à l'utilisateur librenms les permissions de lecture, d'écritures et d'exécution requis pour le fonctionnement de LibreNMS:
 ```
 chown -R librenms:librenms /opt/librenms
 chmod 771 /opt/librenms
@@ -106,18 +106,18 @@ nano /etc/php/8.1/cli/php.ini
 ```  
 Dans notre cas, nous allons mettre **Europe/Brussels**.  
 ![image](https://user-images.githubusercontent.com/93135833/208248289-e9479b94-bdc5-47f5-89cb-99bcf121ec2b.png)   
-Il faut aussi s'assurer que le fuseau horaire est le bon sur notre le system Ubuntu, excécutée cette commande:
+Il faut aussi s'assurer que le fuseau horaire est le bon sur notre le system Ubuntu, exécutez cette commande:
 ```  
 timedatectl set-timezone Europe/Brussels
 ``` 
 ![image](https://user-images.githubusercontent.com/93135833/208248520-3288ac6f-f0c3-4e60-8c08-e388d97775fd.png)  
 
 #### MariaDB
-Veuiller à présent éditer le fichier `50-server.cnf`:
+Veuillez à présent éditer le fichier `50-server.cnf`:
 ```
 nano /etc/mysql/mariadb.conf.d/50-server.cnf
 ```
-Dans la section `[mysql]` ajouté les lignes:
+Dans la section `[mysql]` ajoutez les lignes:
 ```
 innodb_file_per_table=1
 lower_case_table_names=0
@@ -126,26 +126,26 @@ lower_case_table_names=0
 
 Nous devons ensuite créer la base de données qui va contenir les informations concernant les rapports le LibreNMS. Pour cela, nous utilisons mariadb.
 
-Activer et lancer mariaDB:
+Activez et lancez mariaDB:
 ```
 systemctl enable mariadb
 systemctl restart mariadb
 ```
 
-Lancer le shell mariaDB pour y créer la base de donnée et l'utilisateur requis pour le fonctionnement de LibreNMS: 
+Lancez le shell mariaDB pour y créer la base de donnée et l'utilisateur requis pour le fonctionnement de LibreNMS: 
 
 ```
 mysql -u root
 ```
-Creer la base de donnée:
+Créez la base de donnée:
 ```
 CREATE DATABASE librenms CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 ```
-Creer l'utilisateur librenms pour la base de donnée en remplacant bien **password** par votre mot de passe:
+Créez l'utilisateur librenms pour la base de donnée en remplaçant bien **password** par votre mot de passe:
 ```
 CREATE USER 'librenms'@'localhost' IDENTIFIED BY 'password';
 ```
-Donner lui les bons privilèges et quitter le shell mariaDB:
+Donnez lui les bons privilèges et quittez le shell mariaDB:
 ```
 GRANT ALL PRIVILEGES ON librenms.* TO 'librenms'@'localhost';
 FLUSH PRIVILEGES;
@@ -153,15 +153,15 @@ exit
 ```
 ![image](https://user-images.githubusercontent.com/93135833/208248669-d96c6c1e-b8c1-4561-bfdb-54ba6c77c126.png)  
 #### PHP
-Copier le fichier PHP `www.conf` pour créer le fichier `librenms.conf`:
+Copiez le fichier PHP `www.conf` pour créez le fichier `librenms.conf`:
 ```
 cp /etc/php/8.1/fpm/pool.d/www.conf /etc/php/8.1/fpm/pool.d/librenms.conf
 vi /etc/php/8.1/fpm/pool.d/librenms.conf
 ```
 Dans ce fichier:
-* Changer `[www]` par `[librenms]`.
-* Changer la valeur de `user` et `groupe` pour `librenms`.
-* Mettre un nom unique pour `listen`:
+* Changez `[www]` par `[librenms]`.
+* Changez la valeur de `user` et `groupe` pour `librenms`.
+* Mettez un nom unique pour `listen`:
 ```
 listen = /run/php-fpm-librenms.sock
 ``` 
@@ -169,11 +169,11 @@ listen = /run/php-fpm-librenms.sock
 ![image](https://user-images.githubusercontent.com/93135833/208248871-2630e455-eaa5-48b7-9e13-0a0a4abaaefe.png)  
 
 #### NGINX
-Éditer le fichier `librenms.conf`:
+Éditez le fichier `librenms.conf`:
 ```
 nano /etc/nginx/conf.d/librenms.conf
 ```
-Coller cette configuration en changeant bien le `server_name` avec l'ip du serveur:
+Collez cette configuration en changeant bien le `server_name` avec l'IP du serveur:
 ```
 server {
  listen      80;
@@ -197,7 +197,7 @@ server {
  }
 }
 ```
-Enfin, supprimer la page par défaut de NGNIX pour qu'elle ne fasse pas d'interférance avec la page LibreNMS et redémarrer NGNIX et PHP:
+Enfin, supprimez la page par défaut de NGNIX pour qu'elle ne fasse pas d'interférence avec la page LibreNMS et redémarrez NGNIX et PHP:
 ```
 rm /etc/nginx/sites-enabled/default
 systemctl restart nginx
